@@ -27,7 +27,7 @@ test.describe('Accessibility and Privacy pages', () => {
       .getByRole('link', { name: 'display settings' })
       .click();
 
-    await expect(page).toHaveURL(/\/display-settings$/);
+    await expect(page).toHaveURL(/\/display-settings\/$/);
     await expect(page.getByRole('heading', { level: 1, name: 'Display settings' })).toBeVisible();
   });
 });

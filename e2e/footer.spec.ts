@@ -6,7 +6,7 @@ test.describe('Footer', () => {
 
     await page.getByRole('contentinfo').getByRole('link', { name: 'About' }).click();
 
-    await expect(page).toHaveURL('/about');
+    await expect(page).toHaveURL('/about/');
     await expect(
       page.getByText(/first made the Inclusion Toolkit for giffgaff and HAND/),
     ).toBeVisible();

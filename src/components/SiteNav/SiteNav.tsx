@@ -1,14 +1,12 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { NavLink, useLocation } from 'react-router';
 
+import { withTrailingSlash } from '../../build/trailingSlash';
 import { MAIN_NAV } from '../../content/navigation';
 import { ThemeSwitcher } from '../ThemeSwitcher';
 import styles from './SiteNav.module.css';
 
-/**
- * Whether 2 paths are the same page. Prerendering gives paths a slash at the end, such as
- * /neurodiversity/, and React keeps the prerendered attributes when the page loads
- */
+/** Whether 2 paths are the same page. Page addresses end in a slash, but the menu's paths don't */
 function samePath(a: string, b: string): boolean {
   const trimmed = (path: string) => path.replace(/(.)\/$/, '$1');
   return trimmed(a) === trimmed(b);
@@ -77,7 +75,7 @@ export function SiteNav() {
                 {/* On a page inside a section, the section's link is current, but isn't the page
                     itself (WCAG 2.4.8) */}
                 <NavLink
-                  to={item.to}
+                  to={withTrailingSlash(item.to)}
                   end={item.to === '/'}
                   aria-current={samePath(pathname, item.to) ? 'page' : 'true'}
                   className={styles.link}

@@ -1,4 +1,4 @@
-import { readFile, readdir, rename, rm, rmdir, stat, writeFile } from 'node:fs/promises';
+import { copyFile, readFile, readdir, rename, rm, rmdir, stat, writeFile } from 'node:fs/promises';
 import { setDefaultAutoSelectFamily } from 'node:net';
 import { join } from 'node:path';
 
@@ -6,6 +6,7 @@ import type { Config } from '@react-router/dev/config';
 
 import { BASE_PATH, SITE_URL } from './build-constants.ts';
 import { withoutRepeatedHtml } from './src/build/repeatedHtml.ts';
+import { slashDataFile } from './src/build/trailingSlash.ts';
 import { toolkitLastChanged, unpublishedToolkitFiles } from './src/content/toolkit.ts';
 import { withContentSecurityPolicy } from './src/security/contentSecurityPolicy.ts';
 import { pagePaths, robotsTxt, sitemapXml } from './src/seo/sitemap.ts';
@@ -62,6 +63,16 @@ async function writeSeoFiles(client: string, htmlFiles: readonly string[]): Prom
   await writeFile(join(client, 'robots.txt'), robotsTxt(SITE_URL));
 }
 
+async function addSlashDataFiles(client: string): Promise<void> {
+  const files = await readdir(client, { recursive: true });
+  await Promise.all(
+    files.flatMap((file) => {
+      const copy = slashDataFile(file);
+      return copy ? [copyFile(join(client, file), join(client, copy))] : [];
+    }),
+  );
+}
+
 /** GitHub Pages can't send headers, so each page gets its own policy as a meta tag */
 async function addSecurityPolicies(client: string, htmlFiles: readonly string[]): Promise<void> {
   await Promise.all(
@@ -85,6 +96,7 @@ export default {
     await moveOutOfBasePath(client);
     await removeUnpublishedFiles(client);
     await moveNotFoundPage(client);
+    await addSlashDataFiles(client);
 
     const htmlFiles = (await readdir(client, { recursive: true })).filter((file) =>
       file.endsWith('.html'),

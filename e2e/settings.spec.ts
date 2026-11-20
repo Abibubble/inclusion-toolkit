@@ -42,7 +42,7 @@ test.describe('Theme switcher in the header', () => {
 
     await page.getByRole('link', { name: 'More display settings' }).click();
 
-    await expect(page).toHaveURL('/display-settings');
+    await expect(page).toHaveURL('/display-settings/');
     await expect(page.getByRole('heading', { level: 1, name: 'Display settings' })).toBeVisible();
   });
 });

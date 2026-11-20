@@ -44,13 +44,13 @@ describe('Accessibility statement', () => {
 
     expect(screen.getByRole('link', { name: 'Change the display settings' })).toHaveAttribute(
       'href',
-      '/display-settings',
+      '/display-settings/',
     );
     expect(screen.getByRole('link', { name: 'list of abbreviations' })).toHaveAttribute(
       'href',
-      '/glossary#abbreviations',
+      '/glossary/#abbreviations',
     );
-    expect(screen.getByRole('link', { name: 'glossary' })).toHaveAttribute('href', '/glossary');
+    expect(screen.getByRole('link', { name: 'glossary' })).toHaveAttribute('href', '/glossary/');
   });
 
   it('says how to report a problem, and that it needs a GitHub account', () => {

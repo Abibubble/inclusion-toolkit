@@ -13,7 +13,6 @@ import {
 } from 'react-router';
 
 import type { Route } from './+types/root';
-import { withoutTrailingSlashScript } from './build/trailingSlash';
 import { AbbreviationScope } from './components/Abbr';
 import { ErrorPage } from './components/ErrorPage';
 import { NotFoundPage } from './components/NotFoundPage';
@@ -57,7 +56,6 @@ export function Layout({ children }: { children: ReactNode }) {
         {/* The same as --blue-50 and --blue-950, the light and dark page backgrounds */}
         <meta name="theme-color" content="#eff5fb" media="(prefers-color-scheme: light)" />
         <meta name="theme-color" content="#0b1422" media="(prefers-color-scheme: dark)" />
-        <script dangerouslySetInnerHTML={{ __html: withoutTrailingSlashScript(BASE_URL) }} />
         <script dangerouslySetInnerHTML={{ __html: BEFORE_PAINT_SCRIPT }} />
         <Meta />
         <Links />

@@ -1,5 +1,6 @@
 import { Marked, type RendererObject } from 'marked';
 
+import { withTrailingSlash } from '../build/trailingSlash';
 import {
   ABBREVIATION_PATTERN,
   ABBREVIATIONS,
@@ -20,7 +21,7 @@ const EXTERNAL_ICON =
 const linkRenderer: RendererObject = {
   link({ href, tokens }) {
     const inner = this.parser.parseInline(tokens);
-    const safeHref = href.replaceAll('"', '&quot;');
+    const safeHref = withTrailingSlash(href).replaceAll('"', '&quot;');
     if (!/^https?:\/\//.test(href)) return `<a href="${safeHref}">${inner}</a>`;
 
     return `<a href="${safeHref}">${inner} ${EXTERNAL_ICON}<span class="screenReaderOnly">(external site)</span></a>`;
@@ -182,7 +183,7 @@ export function linkGlossaryTerms(html: string): string {
       const term = LINKED_TERMS.find(({ pattern }) => pattern.test(match))?.entry;
       if (!term || linked.has(term.term)) return match;
       linked.add(term.term);
-      return `<a href="${GLOSSARY_PATH}#${glossaryId(term.term)}" aria-label="${match}, in the glossary">${match}</a>`;
+      return `<a href="${withTrailingSlash(`${GLOSSARY_PATH}#${glossaryId(term.term)}`)}" aria-label="${match}, in the glossary">${match}</a>`;
     });
   });
 }

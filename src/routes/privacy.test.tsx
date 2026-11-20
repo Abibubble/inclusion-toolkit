@@ -28,7 +28,7 @@ describe('Privacy page', () => {
 
     expect(storage.getByRole('link', { name: 'display settings' })).toHaveAttribute(
       'href',
-      '/display-settings',
+      '/display-settings/',
     );
     expect(storage.getByText(/Reset to defaults/)).toBeInTheDocument();
   });

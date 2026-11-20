@@ -1,6 +1,7 @@
 import { screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 
+import { withTrailingSlash } from '../../build/trailingSlash';
 import { ABOUT_PATH, FOOTER_NAV } from '../../content/navigation';
 import { expectNoAxeViolations } from '../../test/axe';
 import { renderWithRouter } from '../../test/render';
@@ -20,7 +21,7 @@ describe('SiteFooter', () => {
     for (const item of FOOTER_NAV) {
       expect(within(footerNav).getByRole('link', { name: item.label })).toHaveAttribute(
         'href',
-        item.to,
+        withTrailingSlash(item.to),
       );
     }
   });
@@ -28,7 +29,10 @@ describe('SiteFooter', () => {
   it('links to the About page on every page, as the licence credit is there', () => {
     renderWithRouter(<SiteFooter />);
 
-    expect(screen.getByRole('link', { name: 'About' })).toHaveAttribute('href', ABOUT_PATH);
+    expect(screen.getByRole('link', { name: 'About' })).toHaveAttribute(
+      'href',
+      withTrailingSlash(ABOUT_PATH),
+    );
   });
 
   it('has no detectable accessibility issues', async () => {

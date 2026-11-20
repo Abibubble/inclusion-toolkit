@@ -175,12 +175,12 @@ describe('ToolkitPage', () => {
       within(screen.getByRole('region', { name: 'Start here' }))
         .getAllByRole('link')
         .map((link) => link.getAttribute('href')),
-    ).toEqual(['/meeting-checklist', '/neurodiversity/highlights/dark-mode']);
+    ).toEqual(['/meeting-checklist/', '/neurodiversity/highlights/dark-mode/']);
     expect(
       within(screen.getByRole('region', { name: 'Templates and checklists' })).getByRole('link', {
         name: 'Meeting checklist',
       }),
-    ).toHaveAttribute('href', '/meeting-checklist');
+    ).toHaveAttribute('href', '/meeting-checklist/');
   });
 
   it('says how many of each kind of resource a section has, and what each kind is', () => {
@@ -196,7 +196,7 @@ describe('ToolkitPage', () => {
     );
     expect(
       section.getByRole('link', { name: 'Browse all 3 neurodiversity resources' }),
-    ).toHaveAttribute('href', '/neurodiversity');
+    ).toHaveAttribute('href', '/neurodiversity/');
   });
 
   it('links to each section’s list for a topic or who it’s for, naming the section (WCAG 2.4.9)', async () => {
@@ -206,12 +206,12 @@ describe('ToolkitPage', () => {
     await user.click(screen.getByText('Browse by topic'));
     expect(
       screen.getByRole('link', { name: 'Neurodivergent conditions (2), Neurodiversity' }),
-    ).toHaveAttribute('href', '/neurodiversity?topic=neurodivergent-conditions');
+    ).toHaveAttribute('href', '/neurodiversity/?topic=neurodivergent-conditions');
 
     await user.click(screen.getByText('Browse by who it’s for'));
     expect(screen.getByRole('link', { name: 'Designers (1), Neurodiversity' })).toHaveAttribute(
       'href',
-      '/neurodiversity?for=designers',
+      '/neurodiversity/?for=designers',
     );
   });
 
@@ -244,7 +244,7 @@ describe('ToolkitPage', () => {
     const results = within(screen.getByRole('list', { name: 'Search results' }));
     expect(results.getByRole('link', { name: 'Head pointer' })).toHaveAttribute(
       'href',
-      '/highlights/head-pointer',
+      '/highlights/head-pointer/',
     );
     expect(screen.getByRole('status')).toHaveTextContent('1 result found.');
 
@@ -318,10 +318,10 @@ describe('ToolkitPage', () => {
 
     expect(
       screen.getByRole('link', { name: 'Meetings (Accessibility Highlights)' }),
-    ).toHaveAttribute('href', '/a/meetings');
+    ).toHaveAttribute('href', '/a/meetings/');
     expect(
       screen.getByRole('link', { name: 'Meetings (Neurodiversity Highlights)' }),
-    ).toHaveAttribute('href', '/n/meetings');
+    ).toHaveAttribute('href', '/n/meetings/');
   });
 
   it('marks file sizes as abbreviations, without adding a stop for each one (WCAG 3.1.4)', () => {
@@ -367,7 +367,7 @@ describe('ToolkitPage', () => {
     const files = within(screen.getByRole('region', { name: 'Resources' }));
     expect(files.getByRole('link', { name: 'Dark mode' })).toHaveAttribute(
       'href',
-      '/highlights/dark-mode',
+      '/highlights/dark-mode/',
     );
     expect(files.getByText(/^Topics:/)).toHaveTextContent('Topics: Design, Colour and vision');
     expect(files.getByText(/^Who it’s for:/)).toHaveTextContent(
@@ -514,7 +514,7 @@ describe('ToolkitPage', () => {
     const next = within(screen.getByRole('region', { name: 'Read next' }));
     expect(next.getByRole('link', { name: 'ADHD, Neurodiversity Infographics' })).toHaveAttribute(
       'href',
-      '/neurodiversity/infographics/adhd',
+      '/neurodiversity/infographics/adhd/',
     );
     expect(next.getByText('Type: Neurodiversity Infographics')).toBeInTheDocument();
   });
@@ -627,12 +627,12 @@ describe('ToolkitPage', () => {
     const allInOne = within(screen.getByRole('region', { name: 'Everything in one file' }));
     expect(allInOne.getByRole('link', { name: 'All highlights' })).toHaveAttribute(
       'href',
-      '/neurodiversity/highlights/neurodiversity-highlights',
+      '/neurodiversity/highlights/neurodiversity-highlights/',
     );
     expect(resourceLinks()).toEqual([
-      '/neurodiversity/highlights/adhd',
-      '/neurodiversity/infographics/adhd',
-      '/neurodiversity/highlights/dark-mode',
+      '/neurodiversity/highlights/adhd/',
+      '/neurodiversity/infographics/adhd/',
+      '/neurodiversity/highlights/dark-mode/',
     ]);
     expect(screen.getByRole('status')).toHaveTextContent('Showing all 3 resources.');
   });
@@ -660,13 +660,13 @@ describe('ToolkitPage', () => {
 
     await user.click(screen.getByRole('checkbox', { name: 'Neurodivergent conditions' }));
     expect(resourceLinks()).toEqual([
-      '/neurodiversity/highlights/adhd',
-      '/neurodiversity/infographics/adhd',
+      '/neurodiversity/highlights/adhd/',
+      '/neurodiversity/infographics/adhd/',
     ]);
     expect(screen.getByRole('status')).toHaveTextContent('Showing 2 of 3 resources.');
 
     await user.click(screen.getByRole('checkbox', { name: 'Infographics' }));
-    expect(resourceLinks()).toEqual(['/neurodiversity/infographics/adhd']);
+    expect(resourceLinks()).toEqual(['/neurodiversity/infographics/adhd/']);
     expect(window.location.search).toBe('?type=infographics&topic=neurodivergent-conditions');
     expect(screen.getByText(/^Filter by/)).toHaveTextContent('(2 ticked)');
 
@@ -687,7 +687,7 @@ describe('ToolkitPage', () => {
 
     expect(container.querySelector('details')).toHaveAttribute('open');
     expect(screen.getByRole('checkbox', { name: 'Designers' })).toBeChecked();
-    expect(resourceLinks()).toEqual(['/neurodiversity/highlights/dark-mode']);
+    expect(resourceLinks()).toEqual(['/neurodiversity/highlights/dark-mode/']);
     expect(screen.getByRole('status')).toHaveTextContent('Showing 1 of 3 resources.');
   });
 

@@ -12,7 +12,7 @@ describe('Link', () => {
 
       expect(screen.getByRole('link', { name: 'Highlights' })).toHaveAttribute(
         'href',
-        '/highlights',
+        '/highlights/',
       );
     });
 

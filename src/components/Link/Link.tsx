@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link as RouterLink } from 'react-router';
 
+import { withTrailingSlash } from '../../build/trailingSlash';
 import { ScreenReaderOnly } from '../ScreenReaderOnly';
 import styles from './Link.module.css';
 
@@ -24,7 +25,7 @@ export type LinkProps = InternalLinkProps | ExternalLinkProps;
 export function Link({ children, className, ...destination }: LinkProps) {
   if (destination.to !== undefined) {
     return (
-      <RouterLink to={destination.to} className={className}>
+      <RouterLink to={withTrailingSlash(destination.to)} className={className}>
         {children}
       </RouterLink>
     );

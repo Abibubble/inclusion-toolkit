@@ -62,7 +62,7 @@ test.describe('Filtering a section’s resources', () => {
 
     await design.click();
 
-    await expect(page).toHaveURL('/accessibility?topic=design');
+    await expect(page).toHaveURL('/accessibility/?topic=design');
     await expect(page.getByRole('checkbox', { name: 'Design', exact: true })).toBeChecked();
     await expect(resources(page)).toHaveCount(count);
   });

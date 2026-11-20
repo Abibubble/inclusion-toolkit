@@ -14,7 +14,7 @@ describe('Display settings page', () => {
     expect(screen.getByRole('group', { name: 'Text size' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'how accessible this site is' })).toHaveAttribute(
       'href',
-      '/accessibility-statement',
+      '/accessibility-statement/',
     );
   });
 

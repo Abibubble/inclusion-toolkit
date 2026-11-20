@@ -1,40 +1,41 @@
-import { afterEach, describe, expect, it } from 'vitest';
+import { describe, expect, it } from 'vitest';
 
-import { withoutTrailingSlashScript } from './trailingSlash';
+import { slashDataFile, withTrailingSlash } from './trailingSlash';
 
-/** Opens an address, then runs the script, as the page does before React Router starts */
-function openThenRun(address: string, basePath: string): string {
-  history.replaceState(null, '', address);
-  // eslint-disable-next-line @typescript-eslint/no-implied-eval -- it's the site's own script
-  const script = new Function(withoutTrailingSlashScript(basePath)) as () => void;
-  script();
-  return `${location.pathname}${location.search}${location.hash}`;
-}
+describe('withTrailingSlash', () => {
+  it.each([
+    ['/accessibility', '/accessibility/'],
+    ['/glossary#adhd', '/glossary/#adhd'],
+    ['/accessibility?topic=design', '/accessibility/?topic=design'],
+    ['/accessibility/highlights/dark-mode', '/accessibility/highlights/dark-mode/'],
+  ])('adds the slash to a page on this site: %s', (to, expected) => {
+    expect(withTrailingSlash(to)).toBe(expected);
+  });
 
-afterEach(() => {
-  history.replaceState(null, '', '/');
+  it.each([
+    ['the home page', '/'],
+    ['a page that already has one', '/about/'],
+    ['a link within the page', '#whats-in-it'],
+    ['a file', '/files/accessibility/infographics/adhd.pdf'],
+    ['another site', 'https://example.com/page'],
+    ['another site without its scheme', '//example.com/page'],
+  ])('leaves %s alone', (_, to) => {
+    expect(withTrailingSlash(to)).toBe(to);
+  });
 });
 
-describe('withoutTrailingSlashScript', () => {
-  it('takes the slash off the end of a page’s address, keeping anything after it', () => {
-    expect(openThenRun('/highlights/?a=1#top', '/')).toBe('/highlights?a=1#top');
-  });
-
-  it('leaves addresses without a slash at the end alone', () => {
-    expect(openThenRun('/highlights', '/')).toBe('/highlights');
-  });
-
-  it('leaves the home page alone', () => {
-    expect(openThenRun('/', '/')).toBe('/');
-  });
-
-  it('leaves the home page alone under a base path, so React Router still recognises it', () => {
-    expect(openThenRun('/inclusion-toolkit/', '/inclusion-toolkit/')).toBe('/inclusion-toolkit/');
-  });
-
-  it('still tidies other pages under a base path', () => {
-    expect(openThenRun('/inclusion-toolkit/about/', '/inclusion-toolkit/')).toBe(
-      '/inclusion-toolkit/about',
+describe('slashDataFile', () => {
+  it('copies a page’s data to where React Router looks when its address ends in a slash', () => {
+    expect(slashDataFile('accessibility.data')).toBe('accessibility/_.data');
+    expect(slashDataFile('accessibility/highlights/dark-mode.data')).toBe(
+      'accessibility/highlights/dark-mode/_.data',
     );
+  });
+
+  it('leaves the home page’s data, other files, and data for files alone', () => {
+    expect(slashDataFile('_.data')).toBeUndefined();
+    expect(slashDataFile('accessibility/_.data')).toBeUndefined();
+    expect(slashDataFile('index.html')).toBeUndefined();
+    expect(slashDataFile('search.json.data')).toBeUndefined();
   });
 });

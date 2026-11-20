@@ -3,6 +3,7 @@ import { type Locator, type Page, expect, test } from './support/test';
 import { tabKey } from './support/keyboard';
 import { mainNav, menuButton } from './support/locators';
 import { SITE_PAGES } from './support/routes';
+import { withTrailingSlash } from '../src/build/trailingSlash';
 
 async function expectTargetSize(locator: Locator) {
   for (const target of await locator.all()) {
@@ -68,12 +69,12 @@ test.describe('Moving between pages', () => {
     expect(await page.evaluate(() => document.activeElement?.tagName)).toBe('BODY');
   });
 
-  test('works when coming back to a page first opened with a slash at the end of its address', async ({
+  test('keeps the slash at the end of a page’s address, as the page is served, through Back', async ({
     page,
   }) => {
-    const resource = '/accessibility/highlights/aria';
+    const resource = '/accessibility/highlights/aria/';
     const firstHeading = page.locator('[data-page-html] h3').first();
-    await page.goto(`${resource}/`);
+    await page.goto(resource);
 
     await expect(page).toHaveURL(resource);
     const heading = await firstHeading.textContent();
@@ -82,7 +83,8 @@ test.describe('Moving between pages', () => {
       .getByRole('navigation', { name: 'Breadcrumbs' })
       .getByRole('link', { name: 'Accessibility Highlights' })
       .click();
-    await expect(page).toHaveURL('/accessibility/highlights');
+    await expect(page).toHaveURL('/accessibility/highlights/');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Accessibility Highlights');
     await page.goBack();
 
     await expect(page).toHaveURL(resource);
@@ -106,7 +108,7 @@ test.describe('Moving between pages', () => {
         .first();
       await link.click();
 
-      await expect(page).toHaveURL(route.path);
+      await expect(page).toHaveURL(withTrailingSlash(route.path));
       await expect(page.getByRole('heading', { level: 1, name: route.name })).toBeFocused();
       await expect(page).toHaveTitle(`${route.name}, Inclusion Toolkit`);
     });
@@ -128,7 +130,7 @@ test.describe('Following a link to a glossary term', () => {
     });
     await termLink(page).click();
 
-    await expect(page).toHaveURL(/\/glossary#/);
+    await expect(page).toHaveURL(/\/glossary\/#/);
     expect(await page.evaluate(() => (window as unknown as { samePage?: boolean }).samePage)).toBe(
       true,
     );
@@ -138,7 +140,7 @@ test.describe('Following a link to a glossary term', () => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto(PAGE);
     await termLink(page).click();
-    await expect(page).toHaveURL(/\/glossary#/);
+    await expect(page).toHaveURL(/\/glossary\/#/);
 
     const id = decodeURIComponent(new URL(page.url()).hash.slice(1));
     await expect(page.locator(`[id="${id}"]`)).toBeFocused();
@@ -148,7 +150,7 @@ test.describe('Following a link to a glossary term', () => {
     await page.setViewportSize({ width: 375, height: 800 });
     await page.goto(PAGE);
     await termLink(page).click();
-    await expect(page).toHaveURL(/\/glossary#/);
+    await expect(page).toHaveURL(/\/glossary\/#/);
 
     const id = decodeURIComponent(new URL(page.url()).hash.slice(1));
     await expect(page.locator(`[id="${id}"] > summary`)).toBeFocused();

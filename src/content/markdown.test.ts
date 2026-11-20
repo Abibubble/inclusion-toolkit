@@ -35,9 +35,9 @@ describe('renderMarkdown', () => {
     );
   });
 
-  it('leaves links within the site as plain links', () => {
+  it('leaves links within the site as plain links, ending in a slash as pages are served', () => {
     expect(renderMarkdown('[Highlights](/highlights)')).toBe(
-      '<p><a href="/highlights">Highlights</a></p>\n',
+      '<p><a href="/highlights/">Highlights</a></p>\n',
     );
   });
 
@@ -136,13 +136,13 @@ describe('writing out abbreviations', () => {
 describe('linkGlossaryTerms', () => {
   it('links the first use of each glossary term to the glossary, saying so in its name', () => {
     expect(linkGlossaryTerms('<p>Add alt text. Good alt text helps.</p>')).toBe(
-      '<p>Add <a href="/glossary#alt-text" aria-label="alt text, in the glossary">alt text</a>. Good alt text helps.</p>',
+      '<p>Add <a href="/glossary/#alt-text" aria-label="alt text, in the glossary">alt text</a>. Good alt text helps.</p>',
     );
   });
 
   it('finds plurals and other names for the same thing', () => {
     expect(linkGlossaryTerms('<p>Use landmarks and popovers.</p>')).toBe(
-      '<p>Use <a href="/glossary#landmark" aria-label="landmarks, in the glossary">landmarks</a> and <a href="/glossary#tooltip-popover" aria-label="popovers, in the glossary">popovers</a>.</p>',
+      '<p>Use <a href="/glossary/#landmark" aria-label="landmarks, in the glossary">landmarks</a> and <a href="/glossary/#tooltip-popover" aria-label="popovers, in the glossary">popovers</a>.</p>',
     );
   });
 

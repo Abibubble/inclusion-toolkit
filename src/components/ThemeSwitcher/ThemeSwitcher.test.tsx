@@ -56,7 +56,7 @@ describe('ThemeSwitcher', () => {
 
     expect(screen.getByRole('link', { name: 'More display settings' })).toHaveAttribute(
       'href',
-      '/display-settings',
+      '/display-settings/',
     );
   });
 
