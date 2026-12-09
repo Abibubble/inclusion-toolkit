@@ -99,8 +99,8 @@ Use another format instead of a PDF wherever you can, even if the PDF is accessi
 
 #### Useful links
 
-- [Reading PDFs with reflow and accessibility features](https://helpx.adobe.com/uk/acrobat/using/reading-pdfs-reflow-accessibility-features.html)
-- [Adobe: Creating accessible PDFs](https://helpx.adobe.com/uk/acrobat/using/creating-accessible-pdfs.html)
+- [Adobe: Accessibility features in Acrobat Reader](https://helpx.adobe.com/reader/desktop/accessibility-features.html)
+- [Adobe: Creating accessible PDFs](https://helpx.adobe.com/acrobat/desktop/make-pdfs-accessible/learn-about-accessible-pdfs/creating-accessible-pdfs.html)
 
 ### Accessibility Debt
 
