@@ -1,6 +1,6 @@
 ### In short
 
-Working next to someone else can make it easier to focus and start a task. They don’t need to do the same work. Try a quiet video call with colleagues, or sit near someone who’s focusing.
+Working next to someone else can make it easier to focus and start a task. They don’t need to do the same work. Try a quiet video call with colleagues, or sit near someone who’s focusing. Body doubling is also called co-working, or having a focus buddy.
 
 ### Overview
 
@@ -8,7 +8,7 @@ Body doubling is when you work alongside another person to help you focus. The o
 
 Body doubling makes it easier to get started on a task. Having someone else in the room or on a video call creates a sense of accountability, stopping the feeling of isolation and reducing the urge to procrastinate.
 
-You can try this with your colleagues by setting up quiet 'co-working' sessions. Just start a video call together, state your goals, and then get to work. You can also do this in the office by sitting near someone who's also trying to focus. It's all about sharing the same productive energy.
+You can try this with your colleagues by setting up quiet 'co-working' sessions. Just start a video call together, state your goals, and then get to work. You can also do this in the office by sitting near someone who's also trying to focus. Having someone else working nearby can make it easier to start and keep going.
 
 ### Useful links
 

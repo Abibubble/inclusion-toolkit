@@ -24,5 +24,5 @@ Small inconsistencies that feel trivial to one person can be a significant barri
 
 ### Useful links
 
-- [Understanding SC 3.2.3: Consistent Navigation (Level AA)](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)
+- [Understanding SC 3.2.3: Consistent Navigation (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html)
 - [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/)

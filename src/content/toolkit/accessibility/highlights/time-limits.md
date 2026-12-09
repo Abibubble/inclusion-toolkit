@@ -4,7 +4,7 @@ A time limit on a form or payment page can cause stress and stop people finishin
 
 ### What is it for?
 
-Time limits refer to when a page sets a time limit on doing a certain action. This is often seen while filling in forms, or whilst making a purchase. When using time limits, allow sufficient time for users to complete tasks, read content, or interact with digital interfaces.
+Some pages give you a set amount of time to do something. This is often seen while filling in forms, or while making a purchase. When using time limits, allow sufficient time for users to complete tasks, read content, or interact with digital interfaces.
 
 To make time limits accessible, Web Content Accessibility Guidelines (WCAG) 2.2 has a Level A requirement. This is SC 2.2.1 Timing Adjustable. Users must be able to do at least one of these things:
 
@@ -24,10 +24,10 @@ Time limit considerations are most important for:
 
 ### How to support it
 
-Ensure that any time limits you use can be manually extended. Also ensure that the implementation of those time limits isn't done in a scary or anxiety-inducing manner.
+Make sure people can turn off, adjust, or extend any time limit you use. Also ensure that the implementation of those time limits isn't done in a scary or anxiety-inducing manner.
 
 ### Useful links
 
 - [Access Guide: Time limits](https://www.accessguide.io/guide/time-limits)
-- [Understanding SC 2.2.1: Timing Adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)
+- [Understanding SC 2.2.1: Timing Adjustable](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html)
 - [Web Accessibility Tips: Give People Enough Time](https://www.boia.org/blog/web-accessibility-tips-give-people-enough-time)

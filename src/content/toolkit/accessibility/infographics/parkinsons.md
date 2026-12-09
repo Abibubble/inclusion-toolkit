@@ -1,6 +1,6 @@
 ### In short
 
-People with Parkinson’s may shake, move slowly, and have stiff muscles, and speech and mood can change too. It’s not a normal part of getting older. Give them time to speak or move, and don’t finish their sentences.
+People with Parkinson’s may shake, move slowly, and have stiff muscles, and speech and mood can change too. It’s not a normal part of getting older. Give them time to speak or move, and don’t finish their sentences. Parkinson’s is also called Parkinson’s disease.
 
 ### Symptoms
 

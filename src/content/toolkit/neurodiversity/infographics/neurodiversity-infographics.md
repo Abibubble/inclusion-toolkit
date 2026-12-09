@@ -2,7 +2,7 @@
 
 #### In short
 
-Autistic people may find social cues hard, need routine, and feel noise or light strongly. They do feel empathy, but may show it in different ways. Be direct, lower lights and noise, and give extra time to answer.
+Autistic people may find social cues hard, need routine, and feel noise or light strongly. They do feel empathy, but may show it in different ways. Be direct, lower lights and noise, and give extra time to answer. Autism is also called autism spectrum disorder or autism spectrum condition. Asperger’s syndrome was a separate diagnosis that is now part of autism, and some people still use the name.
 
 #### Symptoms
 
@@ -14,22 +14,22 @@ Autistic people may find social cues hard, need routine, and feel noise or light
 
 - Signs often appear by age 2 or 3, but diagnosis can happen at any age.
 - Diagnosed more often in males.
-- Females are frequently missed because they are better at masking symptoms.
+- Females are frequently missed because they are more likely to mask, and the criteria were based on males.
 
 #### Common myths
 
-- People with autism feel empathy, but may show it differently.
+- Autistic people feel empathy, but may show it differently.
 - It’s a lifelong condition and not just for children.
 - Not everyone is a genius. Abilities vary widely.
 
 #### Diagnosis
 
 - Diagnosis is based on observing behaviour and developmental history.
-- Usually involves paediatricians, psychologists, and speech therapists.
+- Usually a psychiatrist or psychologist for adults, or a team including a paediatrician for children.
 
 #### Professional support
 
-- Speech and Occupational Therapy help with daily living skills.
+- Speech and language therapy and occupational therapy help with daily living skills.
 - There's no medication for autism itself.
 - Peer support groups are vital for mental health.
 
@@ -43,7 +43,7 @@ Autistic people may find social cues hard, need routine, and feel noise or light
 
 #### In short
 
-ADHD affects focus, memory, time, and sitting still. It isn’t bad behaviour, and many adults have it. Clear written instructions and movement breaks help.
+ADHD affects focus, memory, time, and sitting still. It isn’t bad behaviour, and many adults have it. Clear written instructions and movement breaks help. ADHD was once called attention deficit disorder, and some people still use that name.
 
 #### Symptoms
 
@@ -53,7 +53,7 @@ ADHD affects focus, memory, time, and sitting still. It isn’t bad behaviour, a
 
 #### Age & Gender
 
-- Symptoms usually appear before age 12, but persist into adulthood.
+- Symptoms usually appear before age 12, and often continue into adulthood.
 - Diagnosed more often in males.
 - Females are often missed as they tend to have inattentive type ADHD, rather than hyperactive-impulsive type.
 
@@ -65,7 +65,7 @@ ADHD affects focus, memory, time, and sitting still. It isn’t bad behaviour, a
 
 #### Diagnosis
 
-- Requires a referral from a GP to a specialist (usually a psychiatrist).
+- Usually needs a referral, often from a GP, to a specialist such as a psychiatrist.
 - The assessment involves interviews, questionnaires, and reviewing childhood history to see if symptoms impact daily life.
 
 #### Professional support
@@ -136,7 +136,7 @@ Dyslexia makes reading, spelling, and working with the sounds in words harder. I
 #### Age & Gender
 
 - Often identified in primary school when children begin to learn to read and write.
-- Historically diagnosed more in males, but current research suggests it affects all genders equally.
+- Diagnosed more often in males, and research suggests it is a little more common in males. Girls are often missed.
 
 #### Common myths
 
@@ -150,7 +150,7 @@ Dyslexia makes reading, spelling, and working with the sounds in words harder. I
 
 #### Professional support
 
-- Assistive technology like text-to-speech software, screen readers, or coloured overlays (see-through coloured sheets placed over text).
+- Assistive technology like text-to-speech software or screen readers.
 - Structured teaching that uses several senses at once, like sight, sound, and touch, helps improve reading and writing skills.
 
 #### How to help
@@ -163,7 +163,7 @@ Dyslexia makes reading, spelling, and working with the sounds in words harder. I
 
 #### In short
 
-Dyspraxia makes balance, coordination, and planning movements hard. Children don’t grow out of it, and it can affect memory and staying organised too. Break physical tasks into small steps, and don’t criticise people for dropping things.
+Dyspraxia makes balance, coordination, and planning movements hard. Children don’t grow out of it, and it can affect memory and staying organised too. Break physical tasks into small steps, and don’t criticise people for dropping things. Dyspraxia is also called developmental coordination disorder.
 
 #### Symptoms
 
@@ -190,7 +190,7 @@ Dyspraxia makes balance, coordination, and planning movements hard. Children don
 
 #### Professional support
 
-- Occupational Therapy helps improve daily living skills.
+- Occupational therapy helps improve daily living skills.
 - Physiotherapy helps improve core strength and balance.
 - Adaptations like using a laptop can replace handwriting.
 
@@ -204,7 +204,7 @@ Dyspraxia makes balance, coordination, and planning movements hard. Children don
 
 #### In short
 
-Dyscalculia makes numbers, sums, telling the time, and counting money harder. It isn’t just being ‘bad at maths’, and it’s not a sign of low intelligence. Number charts, extra time, and no sudden mental maths in front of others help.
+Dyscalculia makes numbers, sums, telling the time, and counting money harder. It isn’t just being ‘bad at maths’, and it’s not a sign of low intelligence. Number charts, extra time, and no sudden mental maths in front of others help. Some people call dyscalculia ‘maths dyslexia’ or ‘number dyslexia’.
 
 #### Symptoms
 
@@ -244,7 +244,7 @@ Dyscalculia makes numbers, sums, telling the time, and counting money harder. It
 
 #### In short
 
-Tics are movements or sounds that people with Tourette’s syndrome can’t control. Most people with it don’t swear, and they can’t simply stop their tics. Ignore the tics, and don’t stare, laugh, or tell them to stop.
+Tics are movements or sounds that people with Tourette’s syndrome can’t control. Most people with it don’t swear, and they can’t simply stop their tics. Ignore the tics, and don’t stare, laugh, or tell them to stop. Tourette’s syndrome is also called Tourette syndrome, or Tourette’s for short.
 
 #### Symptoms
 
@@ -266,7 +266,7 @@ Tics are movements or sounds that people with Tourette’s syndrome can’t cont
 #### Diagnosis
 
 - Diagnosed when a person has multiple motor tics and at least one vocal tic.
-- Symptoms must have lasted for more than a year.
+- Tics must have started before age 18, and lasted for more than a year.
 
 #### Professional support
 
@@ -345,7 +345,7 @@ With dysgraphia, handwriting is hard to read and holding a pen can hurt. It isn�
 
 #### Diagnosis
 
-- Diagnosed by an Educational Psychologist or Occupational Therapist.
+- Diagnosed by an educational psychologist or occupational therapist.
 - Assessments test fine motor skills and compare verbal ability to written output.
 
 #### Professional support
@@ -364,19 +364,19 @@ With dysgraphia, handwriting is hard to read and holding a pen can hurt. It isn�
 
 #### In short
 
-Some people’s brains find sounds, lights, touch, and other senses hard to handle. This can feel overwhelming, and it isn’t bad behaviour. Quiet spaces, fewer triggers, and things like headphones can help.
+Some people’s brains find sounds, lights, touch, and other senses hard to handle. This can feel overwhelming, and it isn’t bad behaviour. Quiet spaces, fewer triggers, and things like headphones can help. Sensory processing disorder is also called sensory processing difficulties, or sensory integration disorder.
 
 #### Symptoms
 
 - Over or under-sensitive to things like sounds, lights, touch, and smells.
 - Difficulty filtering background noise.
-- Emotional dysregulation when overwhelmed.
+- Strong emotions that are hard to manage when overwhelmed.
 
 #### Age & Gender
 
 - Often identified in early childhood.
 - Diagnosed more often in males.
-- Females are often missed due to masking.
+- It can affect adults as well as children.
 
 #### Common myths
 
@@ -392,7 +392,7 @@ Some people’s brains find sounds, lights, touch, and other senses hard to hand
 
 #### Professional support
 
-- Sensory integration therapy with an Occupational Therapist.
+- Sensory integration therapy with an occupational therapist.
 - A personalised 'sensory diet' of daily activities.
 - Changes to the surroundings to reduce things like noise and bright light.
 
@@ -406,7 +406,7 @@ Some people’s brains find sounds, lights, touch, and other senses hard to hand
 
 #### In short
 
-With auditory processing disorder, the brain finds it hard to make sense of speech, mostly in noisy places. The ears work fine, and it’s not a sign of low intelligence. Face the person, cut background noise, and write down spoken instructions too.
+With auditory processing disorder, the brain finds it hard to make sense of speech, mostly in noisy places. The ears work fine, and it’s not a sign of low intelligence. Face the person, cut background noise, and write down spoken instructions too. Auditory processing disorder is also called central auditory processing disorder.
 
 #### Symptoms
 
@@ -418,7 +418,7 @@ With auditory processing disorder, the brain finds it hard to make sense of spee
 
 - Often identified in childhood, but can persist into adulthood.
 - Diagnosed more often in males.
-- Females are often missed due to masking.
+- It can affect adults as well as children.
 
 #### Common myths
 

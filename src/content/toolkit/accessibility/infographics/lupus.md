@@ -1,6 +1,6 @@
 ### In short
 
-With lupus, people can have extreme tiredness, joint pain, and a rash across the cheeks and nose. It can’t be passed to others, and it can affect organs inside the body. Limit bright lights, which can cause flare-ups, and offer flexible deadlines.
+With lupus, people can have extreme tiredness, joint pain, and a rash across the cheeks and nose. It can’t be passed to others, and it can affect organs inside the body. Limit sunlight and UV light, which can cause flare-ups, and offer flexible deadlines. The most common type of lupus is systemic lupus erythematosus.
 
 ### Symptoms
 
@@ -27,11 +27,11 @@ With lupus, people can have extreme tiredness, joint pain, and a rash across the
 ### Treatment
 
 - Medicines that reduce inflammation, and antimalarials, help manage pain and skin issues.
-- Immunosuppressants are used in more severe cases to stop self-attack.
+- Immunosuppressants are used in more severe cases to calm the immune system.
 
 ### How to help
 
-- Limit exposure to bright lights which can trigger flares.
+- Limit exposure to sunlight and UV light, which can trigger flares.
 - Offer flexible deadlines to accommodate sudden, severe fatigue.
 - Position workstations away from direct heat or intense light.
 

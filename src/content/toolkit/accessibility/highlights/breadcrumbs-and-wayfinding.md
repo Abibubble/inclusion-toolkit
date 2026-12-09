@@ -22,6 +22,6 @@ Hide visual separators (like `>` or `/`) from screen readers by wrapping them in
 
 ### Useful links
 
-- [Breadcrumbs for Accessibility: Examples & Best Practices](https://accessiblyapp.com/blog/breadcrumbs-accessibility/)
+- [Breadcrumb Pattern (W3C ARIA Authoring Practices Guide)](https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/)
 - [GOV.UK Design System: Breadcrumbs](https://design-system.service.gov.uk/components/breadcrumbs/)
 - [The Admin Bar: Accessible Breadcrumbs](https://theadminbar.com/accessibility-weekly/accessible-breadcrumbs/)

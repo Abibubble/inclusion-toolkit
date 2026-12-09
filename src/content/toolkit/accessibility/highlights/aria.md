@@ -22,11 +22,11 @@ Note: There is a saying: "No ARIA is better than bad ARIA". In [WebAIM's survey 
 
 ### How to support it
 
-There are [many different ARIA attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes). The two most commonly used ones are below.
+There are [many different ARIA attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes). Some of the most commonly used ones are below.
 
 #### `aria-label` and `aria-labelledby`
 
-- Adds an accessible label to elements that do not have visible text. For example, a search button with only an icon should include an `aria-label` clarifying it.
+- `aria-label` adds an accessible name to elements that do not have visible text. `aria-labelledby` uses text that’s already on the page as the name. For example, a search button with only an icon should include an `aria-label` clarifying it.
 - Use it on interactive elements, like `button`s, and on landmarks, dialogs, tables, and elements with `role="img"`. Don't use it on elements that have no role, like a plain `div` or `span`, or on text elements like `p`, because screen readers may ignore it there.
 
 #### `aria-hidden`
@@ -40,7 +40,7 @@ There are [many different ARIA attributes](https://developer.mozilla.org/en-US/d
 
 ### Useful links
 
-- [W3C - Rules of ARIA](https://w3c.github.io/using-aria/#rule1)
+- [W3C: Rules of ARIA](https://w3c.github.io/using-aria/#rule1)
 - [Mozilla: ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
 - [Accessibility essentials every front end developer should know](https://martijnhols.nl/blog/accessibility-essentials-every-front-end-developer-should-know#aria-attributes)
 - [List of ARIA attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes)

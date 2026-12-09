@@ -89,9 +89,9 @@ test.describe('The built site', () => {
     }
   });
 
-  test('never links to the old toolkit address on abiharrisonnye.dev', () => {
+  test('never links to the old toolkit pages on abiharrisonnye.dev, only to its home page', () => {
     for (const { file, html } of builtPages()) {
-      expect(html.includes('abiharrisonnye.dev'), file).toBe(false);
+      expect(/abiharrisonnye\.dev\/[^"]/i.test(html), file).toBe(false);
     }
   });
 });

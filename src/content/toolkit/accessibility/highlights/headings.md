@@ -31,4 +31,4 @@ Search engines can't see the page. They don't see visually; instead, they scan t
 - [How to: Accessible heading structure](https://www.a11yproject.com/posts/how-to-accessible-heading-structure/)
 - [Arizona State University: Accessible headings](https://accessibility.asu.edu/articles/headings)
 - [World Wide Web Consortium (W3C) WAI: Headings tutorial](https://www.w3.org/WAI/tutorials/page-structure/headings/)
-- [Home Office Design System: Headings](https://design.homeoffice.gov.uk/accessibility/headings)
+- [Home Office Design System: Headings](https://design.homeoffice.gov.uk/accessibility/page-structure/headings)

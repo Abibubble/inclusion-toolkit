@@ -20,6 +20,6 @@ The key principle is that colour should always be paired with another visual cue
 
 ### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)

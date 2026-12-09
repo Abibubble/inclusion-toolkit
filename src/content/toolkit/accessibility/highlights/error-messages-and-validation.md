@@ -1,6 +1,6 @@
 ### In short
 
-Vague error messages, or fields that only turn red, can stop people finishing a form. Say exactly what’s wrong and how to fix it, and don’t rely on colour. Link each message to its field, and move focus to the first error.
+Vague error messages, or fields that only turn red, can stop people finishing a form. Say exactly what’s wrong and how to fix it, and don’t rely on colour. Link each message to its field, and move focus to the first error. Checking what someone has typed is also called form validation.
 
 ### What is it for?
 
@@ -16,13 +16,13 @@ This is a core design pattern, not a single tag. Support depends on using standa
 
 Errors need to be clear, visible, and announced.
 
-- Be specific. Don't say 'Invalid', instead say something like 'Please enter a valid email address (for example, `name@example.com`).'
-- Don't use colour alone, always add a text message, an accessible icon (like an `X`), or both, next to the field.
+- Be specific. Don't just say 'Invalid'. Say something like 'Enter an email address in the correct format, like `name@example.com`'.
+- Don't use colour alone. Always add a text message next to the field. You can add an icon (like an `X`) as well, but not instead of the text.
 - Connect the error. Use `aria-describedby` to programmatically link the input field to its error message. This tells screen readers to announce the error when the user focuses on that field
-- Manage Focus. When a form submission fails, ideally, move focus to the first field with an error. If that's not possible, move the focus to a summary of errors at the top of the form
+- Manage focus. When a form submission fails, ideally, move focus to the first field with an error. If that's not possible, move the focus to a summary of errors at the top of the form
 - Use `aria-invalid="true"`. Set this on the input field so assistive technology knows it has an error
 
 ### Useful links
 
-- [World Wide Web Consortium (W3C) WAI - Validating Input](https://www.w3.org/WAI/tutorials/forms/validation/)
-- [Level Access - Designer Tips: Creating Accessible Forms](https://www.levelaccess.com/blog/designer-tips-creating-accessible-forms/)
+- [World Wide Web Consortium (W3C) WAI: Validating Input](https://www.w3.org/WAI/tutorials/forms/validation/)
+- [Level Access: Designer Tips for Creating Accessible Forms](https://www.levelaccess.com/blog/designer-tips-creating-accessible-forms/)

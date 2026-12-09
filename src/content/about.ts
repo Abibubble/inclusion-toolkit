@@ -1,5 +1,8 @@
 export const LICENCE_URL = 'https://creativecommons.org/licenses/by/4.0/';
 
+/** My own site, with my work, projects and talks */
+export const AUTHOR_SITE_URL = 'https://abiharrisonnye.dev';
+
 /** The credit the licence asks for. The licence part becomes a link */
 export const CREDIT = {
   before:

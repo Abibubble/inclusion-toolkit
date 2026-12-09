@@ -9,14 +9,14 @@ A checklist of steps to take before, during, and after meetings to make them mor
 - Offer a virtual option for in-person meetings
 - Include ways for people to give input before (or after) the meeting, not just during
 - Avoid last-minute or unplanned meetings. Give others time to prepare and process
-- Where possible, organise morning meetings so people aren’t waiting all day for them
+- Where possible, ask people what time of day suits them, so nobody is waiting all day for a meeting
 - Leave a break between meetings. Allow people 5–10 minutes between each one
 
 ### During the Meeting
 
-- Enable closed captions on Zoom and Teams by default
+- Turn on closed captions by default in your meeting tool, for example Zoom or Teams
 - At the start of the meeting, state ‘cameras are completely optional’, to reduce sensory exhaustion
-- Ask speakers to introduce themselves with their name, pronouns, and a short visual description
+- Ask speakers to introduce themselves with their name and a short visual description, and their pronouns if they’re comfortable sharing them
 - Ask speakers to briefly describe visual content (for example, ‘On the screen is a bar chart showing…’)
 - Ensure all participants are aware of the different ways they can participate in the meeting (for example, ‘Raise hands’ feature, speaking out loud, messaging in the chat, and so on)
 - Ensure someone is watching the chat and communicating any messages to the speakers

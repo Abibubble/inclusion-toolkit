@@ -1,6 +1,6 @@
 ### In short
 
-Dyscalculia makes numbers, sums, telling the time, and counting money harder. It isn’t just being ‘bad at maths’, and it’s not a sign of low intelligence. Number charts, extra time, and no sudden mental maths in front of others help.
+Dyscalculia makes numbers, sums, telling the time, and counting money harder. It isn’t just being ‘bad at maths’, and it’s not a sign of low intelligence. Number charts, extra time, and no sudden mental maths in front of others help. Some people call dyscalculia ‘maths dyslexia’ or ‘number dyslexia’.
 
 ### Symptoms
 

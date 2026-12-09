@@ -4,7 +4,7 @@ Mac computers let you move the pointer with your head instead of your hands. It 
 
 ### What is it for?
 
-Head pointer allows users with limited hand function to control a computer cursor using head movements and, in some cases, facial expressions. It's an accessibility feature available on macOS and can be enabled through System Settings.
+Head Pointer allows users with limited hand function to control a computer cursor using head movements and, in some cases, facial expressions. It's an accessibility feature available on macOS and can be enabled through System Settings.
 
 Head Pointer is especially important for the following people:
 
@@ -15,7 +15,7 @@ Head Pointer is especially important for the following people:
 
 ### How to use it
 
-As Head Pointer is so customisable, a full breakdown isn't possible here. However, the short version is that it can control your cursor by tracking your head movements, and it can use facial expressions to perform certain actions. For example, you can set it up to left-click when you stick your tongue out, or when you wink.
+As Head Pointer is so customisable, a full breakdown isn't possible here. However, the short version is that it can control your cursor by tracking your head movements, and it can use facial expressions to perform certain actions. For example, you can set it up to left-click when you stick your tongue out, or when you blink.
 
 Take a look at the links in the Useful links section, get it set up to your preferences, and try working with it for an hour.
 

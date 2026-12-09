@@ -1,10 +1,10 @@
 ### In short
 
-Pinching or swiping with several fingers can be very hard for people with shaky hands. Always give a one-finger tap option too, like plus and minus buttons on a map. You can keep gestures, but they shouldn’t be the only way.
+Pinching, swiping, or drawing a path with a finger can be very hard for people with shaky hands. Always give a one-finger tap option too, like plus and minus buttons on a map. You can keep gestures, but they shouldn’t be the only way.
 
 ### What is it for?
 
-Imagine trying to open a heavy door, but the rule is you can only use your little fingers. Some people have shaky hands, or use a special typing wand held in their mouth. For them, doing a pinch-to-zoom or a three-finger swipe on a screen is just as hard. If a map app only lets you zoom in by pinching, those users can't zoom in at all.
+Imagine trying to open a heavy door, but the rule is you can only use your little fingers. Some people have shaky hands, or use a mouth stick to tap the screen. For them, doing a pinch-to-zoom or a three-finger swipe on a screen is just as hard. If a map app only lets you zoom in by pinching, those users can't zoom in at all.
 
 ### How to support it
 
@@ -18,5 +18,5 @@ You don't have to remove swipes and pinches completely. These complex gestures a
 
 ### Useful links
 
-- [World Wide Web Consortium (W3C) - Understanding Pointer Gestures](https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html)
-- [WebAIM - Motor Disabilities](https://webaim.org/articles/motor/)
+- [World Wide Web Consortium (W3C): Understanding Pointer Gestures](https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html)
+- [WebAIM: Motor Disabilities](https://webaim.org/articles/motor/)

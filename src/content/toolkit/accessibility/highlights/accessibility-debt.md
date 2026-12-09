@@ -21,5 +21,5 @@ Here’s how to manage or 'pay it off':
 ### Useful links
 
 - [Understanding Accessibility Debt: What It Is and How to Manage It](https://www.pivotalaccessibility.com/2024/10/understanding-accessibility-debt-what-it-is-and-how-to-manage-it/)
-- [Accessibility Debt Is Real — Here’s How to Prevent It](https://medium.com/%40jacoblavarine/accessibility-debt-is-real-heres-how-to-prevent-it-165b627433db)
+- [Accessibility Debt Is Real: Here’s How to Prevent It](https://medium.com/%40jacoblavarine/accessibility-debt-is-real-heres-how-to-prevent-it-165b627433db)
 - [Accessibility Debt: What Happens When You Do Accessibility Last](https://cultivatehq.com/posts/accessibility-debt-what-happens-when-you-do-accessibility-last/)

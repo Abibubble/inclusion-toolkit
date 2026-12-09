@@ -1,6 +1,6 @@
 ### In short
 
-Moving parts on a website can be hard for people with ADHD, motion sickness, or balance problems. People can turn on a setting to reduce motion on their device. Use the `prefers-reduced-motion` CSS feature so motion only plays when they haven’t asked for less.
+Moving parts on a website can be hard for people with ADHD, motion sickness, or balance problems. People can turn on a setting to reduce motion on their device. Use the `prefers-reduced-motion` CSS feature so motion only plays when they haven’t asked for less. The setting is called ‘Reduce motion’ on Apple devices.
 
 ### What is it for?
 
@@ -14,13 +14,13 @@ While it's best not to use any motion that autoplays, sometimes it's unavoidable
 
 Reducing motion can have other benefits too, such as saving battery life and data on mobile devices.
 
-Many new operating systems allow you to choose to reduce the motion that you see on websites (at least, on websites where they've used the `prefers-reduced-motion` media query).
+Most operating systems let you choose to reduce the motion that you see on websites (at least, on websites where they've used the `prefers-reduced-motion` media query).
 
-If you're on a Mac, go to System Settings, then Accessibility, then Display, and turn Reduce motion on or off.
+If you're on a Mac, go to System Settings, then Accessibility, then Motion, and turn Reduce motion on or off. On older versions of macOS, it’s under Display instead of Motion.
 
 If you're on Windows, go to Settings, then Accessibility, then Visual effects, and turn Animation effects on or off.
 
-See [browser support for prefers-reduced-motion (Can I use)](https://caniuse.com/?search=prefers-reduced-motion).
+See [browser support for prefers-reduced-motion (Can I use)](https://caniuse.com/prefers-reduced-motion).
 
 ### How to support it
 
@@ -55,6 +55,6 @@ This is the recommended way, because browsers that don't support the `prefers-re
 
 ### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 2.2 Techniques - Using the CSS prefers-reduced-motion query to prevent motion](https://www.w3.org/WAI/WCAG22/Techniques/css/C39)
+- [Web Content Accessibility Guidelines (WCAG) 2.2 Techniques: Using the CSS prefers-reduced-motion query to prevent motion](https://www.w3.org/WAI/WCAG22/Techniques/css/C39)
 - [Respecting users' motion preferences](https://www.smashingmagazine.com/2021/10/respecting-users-motion-preferences/)
-- [MDN - prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion)
+- [MDN: prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion)

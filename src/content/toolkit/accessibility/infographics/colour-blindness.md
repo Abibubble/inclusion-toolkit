@@ -1,6 +1,6 @@
 ### In short
 
-Colour blindness makes it hard to tell some colours apart. It affects about 1 in 12 males and 1 in 200 females. Use patterns or symbols as well as colour, and avoid red and green together on charts.
+Colour blindness makes it hard to tell some colours apart. It affects about 1 in 12 males and 1 in 200 females. Use patterns or symbols as well as colour, and avoid red and green together on charts. Colour blindness is also called colour vision deficiency, and is spelt ‘color blindness’ in American English.
 
 ### Symptoms
 
@@ -16,7 +16,7 @@ Colour blindness makes it hard to tell some colours apart. It affects about 1 in
 ### Common myths
 
 - It’s not seeing the world like a black and white film.
-- It’s not just 'mixing up' colours. It's a physical inability to perceive them.
+- It’s not just 'mixing up' colours. It's a physical difference in the eye that makes some colours look the same.
 - It’s not something that can be cured with simple 'colour-correcting' glasses.
 
 ### Diagnosis

@@ -1,10 +1,10 @@
 ### In short
 
-Fast flashing can cause seizures in people with epilepsy, and fast movement can make some people dizzy or sick. Never let anything flash more than 3 times a second. Add warnings, and don’t play videos automatically.
+Fast flashing can cause seizures in some people with epilepsy, and fast movement can make some people dizzy or sick. Never let anything flash more than 3 times a second. Add warnings, and don’t play videos automatically.
 
 ### What is it for?
 
-High-energy videos with strobing effects or rapid transitions can be physically dangerous. For people with epilepsy, if content flashes more than three times per second, it can trigger seizures. For people with vestibular disorders (inner-ear balance issues), intense motion like fast spinning or "shaky cam" can cause instant dizziness, sickness, and vertigo.
+High-energy videos with strobing effects or rapid transitions can be physically dangerous. For people with photosensitive epilepsy, content that flashes more than three times per second can trigger seizures. For people with vestibular disorders (inner-ear balance issues), intense motion like fast spinning or "shaky cam" can cause instant dizziness, sickness, and vertigo.
 
 ### How to support it
 
@@ -19,5 +19,5 @@ A lot of this is manual and relies on people adding warnings and making sure tha
 
 ### Useful links
 
-- [Epilepsy Society - Photosensitive Epilepsy](https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy)
+- [Epilepsy Society: Photosensitive Epilepsy](https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy)
 - [Designing Safer Web Animation For Motion Sensitivity](https://alistapart.com/article/designing-safer-web-animation-for-motion-sensitivity/)

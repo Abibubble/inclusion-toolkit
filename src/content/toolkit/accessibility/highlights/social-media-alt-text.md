@@ -7,19 +7,19 @@ Images on social media are often the main point of a post. Add a text descriptio
 On social media, images often hold the core message or punchline. Alt text ensures that context isn't lost for anyone by serving a few vital purposes:
 
 - Allows screen readers to describe the visual content to visually impaired users
-- Displays text descriptions when poor signal or low data prevents images from loading
+- Can show a text description in some apps and browsers when poor signal or low data stops images from loading
 - Helps users with cognitive disabilities better understand complex graphics or memes
-- Boosts discoverability by helping platform algorithms understand and index your posts
+- Helps everyone understand images that are small, unclear, or busy
 
 ### How to support it
 
 On LinkedIn, add the image and click ‘ALT’ at the bottom right.
 
-On Facebook, add the image, open its menu (the button with three dots), and select ‘Edit alt text’.
+On Facebook, add the image, select ‘Edit’ on the photo, then choose ‘Alternative text’.
 
-On X (Twitter), add the image and click the ‘ALT’ box at the bottom.
+On X (Twitter), add the image, then select ‘Add description’ on the website, or ‘+ALT’ in the app.
 
-In workplace chat tools like Slack, upload the image, click ‘Edit file details’ in the top left, and enter your text in the description box.
+In workplace chat tools, the steps vary. For example, in Slack, upload the image, click ‘Edit file details’ in the top left, and enter your text in the description box.
 
 ### Useful links
 

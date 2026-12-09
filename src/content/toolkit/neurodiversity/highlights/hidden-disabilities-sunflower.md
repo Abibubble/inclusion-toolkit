@@ -1,6 +1,6 @@
 ### In short
 
-A green lanyard with yellow sunflowers shows that someone may have a disability you can’t see. They might need more time, patience, or help. You don’t need to ask what their disability is.
+A green lanyard with yellow sunflowers shows that someone may have a disability you can’t see. They might need more time, patience, or help. You don’t need to ask what their disability is. The Hidden Disabilities Sunflower is often called the sunflower lanyard, and hidden disabilities are also called invisible disabilities.
 
 ### Overview
 

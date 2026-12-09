@@ -1,12 +1,12 @@
 ### In short
 
-You don’t need to be an expert to check your site. Try using only your keyboard, and zoom to 200% to check text still fits on the screen. Then run a free scanner, but remember that it only finds about 30% of problems.
+You don’t need to be an expert to check your site. Try using only your keyboard, and zoom to 200% to check text still fits on the screen. Then run a free scanner, but remember that it only finds some problems.
 
 ### What is it for?
 
 Testing makes sure that what gets built actually works for everyone. The goal is to never accidentally release a beautiful page that's completely broken for someone using a screen reader or a keyboard.
 
-While automated tools are useful, they can't find everything. They only catch about 30% of accessibility errors. An automated tool can check if a picture has an image description (alt text), but it can't tell you if the description actually makes sense. You still have to use your own judgement to check the rest.
+While automated tools are useful, they can't find everything. They only catch some accessibility errors (estimates range from about 30% to 57%). An automated tool can check if a picture has an image description (alt text), but it can't tell you if the description actually makes sense. You still have to use your own judgement to check the rest.
 
 ### How to support it
 
@@ -18,5 +18,5 @@ You don't need to be an expert to test your site. Try these three quick checks r
 
 ### Useful links
 
-- [World Wide Web Consortium (W3C) - Easy Checks (A first review of Web Accessibility)](https://www.w3.org/WAI/test-evaluate/preliminary/)
-- [WebAIM - Testing with a Keyboard](https://webaim.org/techniques/keyboard/)
+- [World Wide Web Consortium (W3C): Easy Checks (A first review of Web Accessibility)](https://www.w3.org/WAI/test-evaluate/preliminary/)
+- [WebAIM: Testing with a Keyboard](https://webaim.org/techniques/keyboard/)

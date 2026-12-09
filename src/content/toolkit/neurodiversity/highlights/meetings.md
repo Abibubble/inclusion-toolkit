@@ -4,7 +4,7 @@ Standard meetings can be hard for many neurodivergent people, because of noise, 
 
 ### Overview
 
-Meetings can be tough, especially if you need accommodations of any kind. For many neurodivergent individuals, a standard meeting format can be a barrier to contributing their best work. For example:
+Meetings can be tough, especially if you need adjustments of any kind. For many neurodivergent individuals, a standard meeting format can be a barrier to contributing their best work. For example:
 
 - Sensory overload means that a grid of faces on a video call, poor audio, or a noisy room can all be overwhelming
 - Processing pace issues make it difficult to keep up if the discussion is too fast, topics change suddenly, or information isn't presented clearly

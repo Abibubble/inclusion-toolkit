@@ -4,7 +4,7 @@ import { PageHeading } from '../components/PageHeading';
 import { TitleBand } from '../components/TitleBand';
 import { ScreenReaderOnly } from '../components/ScreenReaderOnly';
 import { Stack } from '../components/Stack';
-import { CREDIT, LICENCE_URL } from '../content/about';
+import { AUTHOR_SITE_URL, CREDIT, LICENCE_URL } from '../content/about';
 import { ABOUT_PATH } from '../content/navigation';
 import { pageTitle } from '../content/site';
 import { NEW_ISSUE_URL } from '../content/statements';
@@ -36,6 +36,10 @@ export default function About() {
         <p>
           I’m Abi Harrison-Nye. I wrote the toolkit’s text, made its guides, slides, and
           infographics, and built this site.
+        </p>
+        <p>
+          You can find out more about me, and my other projects and talks, on{' '}
+          <Link href={AUTHOR_SITE_URL}>my own site, AbiHarrisonNye.dev</Link>.
         </p>
         <p>
           Bim Williams and Pranay Gandhi also helped create the content, and the toolkit wouldn’t be
@@ -87,7 +91,8 @@ export default function About() {
         </p>
         <p>
           CC BY 4.0 is short for the Creative Commons Attribution 4.0 International licence. It
-          means you can share and change the toolkit, as long as you say where it came from.
+          means you can share and change the toolkit, as long as you say where it came from, link to
+          the licence, and say if you made changes.
         </p>
       </Stack>
     </Stack>

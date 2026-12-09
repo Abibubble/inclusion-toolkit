@@ -1,6 +1,6 @@
 ### In short
 
-Fancy text from font generator websites isn’t a real font. Screen readers read out each letter as a maths symbol, so the message makes no sense. Use the app’s normal font for your name, profile, and posts.
+Fancy text from font generator websites isn’t a real font. Screen readers may read out each letter as a maths symbol, or skip it completely, so the message makes no sense. Use the app’s normal font for your name, profile, and posts. This fancy text is sometimes called fake fonts or Unicode fonts.
 
 ### What is it for?
 
@@ -13,7 +13,7 @@ When a screen reader encounters this text, it does not read the word. It reads t
 The kindest thing you can do is avoid these generators entirely for your display name, profile description, and post text.
 
 - Use the default keyboard font provided by the platform. This ensures your text is readable and searchable.
-- Since you cannot use bold or italics on most apps, highlight key words by capitalising only the first letter (for example, 'this is Really important') instead. Avoid writing whole words in capital letters, as they're harder to read.
+- Since most apps don't let you use bold or italics, show what's important through your words, for example by putting the key point first. Avoid writing whole words in capital letters, as they're harder to read.
 
 ### Useful links
 

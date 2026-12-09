@@ -1,6 +1,6 @@
 ### In short
 
-Diabetes affects sugar levels in the blood, and both types are serious. It isn’t caused just by eating too much sugar. Allow breaks to check blood sugar or eat, and learn the signs of low blood sugar.
+Diabetes affects sugar levels in the blood, and type 1 and type 2 are both serious. It isn’t caused just by eating too much sugar. Allow breaks to check blood sugar or eat, and learn the signs of low blood sugar.
 
 ### Symptoms
 
@@ -10,7 +10,7 @@ Diabetes affects sugar levels in the blood, and both types are serious. It isn�
 
 ### Age & Gender
 
-- Type 1 often appears in childhood, while Type 2 is more common in adults.
+- Type 1 often starts in childhood but can start at any age, while type 2 is more common in adults.
 - It affects all genders, though males are at a slightly higher risk for Type 2.
 
 ### Common myths

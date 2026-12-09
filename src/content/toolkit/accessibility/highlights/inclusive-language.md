@@ -19,7 +19,7 @@ This is a communication practice, not a technical feature. It is fully supported
 
 To ensure your language is inclusive, you must be conscious, precise, and empathetic in your word choices.
 
-Use person-first language (for example, 'a person with vision loss') unless a group or individual expresses a preference for identity-first language (for example, 'an autistic person'). If you're not sure, person-first is often a safer starting point. The Deaf community generally prefers identity-first language (for example, 'Deaf people').
+Use the language a person or group prefers. Some prefer person-first language (for example, 'a person with vision loss'), and others prefer identity-first language (for example, 'an autistic person'). If you're not sure, ask. In the UK, 'disabled people' is usually preferred. The Deaf community generally prefers identity-first language (for example, 'Deaf people').
 
 Avoid ableist metaphors. Instead of 'that idea is lame', say 'that idea is underdeveloped'. Instead of 'fell on deaf ears', say 'the feedback was ignored'.
 

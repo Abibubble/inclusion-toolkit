@@ -1,18 +1,18 @@
 ### In short
 
-Some people’s brains find sounds, lights, touch, and other senses hard to handle. This can feel overwhelming, and it isn’t bad behaviour. Quiet spaces, fewer triggers, and things like headphones can help.
+Some people’s brains find sounds, lights, touch, and other senses hard to handle. This can feel overwhelming, and it isn’t bad behaviour. Quiet spaces, fewer triggers, and things like headphones can help. Sensory processing disorder is also called sensory processing difficulties, or sensory integration disorder.
 
 ### Symptoms
 
 - Over or under-sensitive to things like sounds, lights, touch, and smells.
 - Difficulty filtering background noise.
-- Emotional dysregulation when overwhelmed.
+- Strong emotions that are hard to manage when overwhelmed.
 
 ### Age & Gender
 
 - Often identified in early childhood.
 - Diagnosed more often in males.
-- Females are often missed due to masking.
+- It can affect adults as well as children.
 
 ### Common myths
 
@@ -28,7 +28,7 @@ Some people’s brains find sounds, lights, touch, and other senses hard to hand
 
 ### Professional support
 
-- Sensory integration therapy with an Occupational Therapist.
+- Sensory integration therapy with an occupational therapist.
 - A personalised 'sensory diet' of daily activities.
 - Changes to the surroundings to reduce things like noise and bright light.
 

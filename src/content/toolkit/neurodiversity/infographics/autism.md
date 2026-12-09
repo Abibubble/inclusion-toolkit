@@ -1,6 +1,6 @@
 ### In short
 
-Autistic people may find social cues hard, need routine, and feel noise or light strongly. They do feel empathy, but may show it in different ways. Be direct, lower lights and noise, and give extra time to answer.
+Autistic people may find social cues hard, need routine, and feel noise or light strongly. They do feel empathy, but may show it in different ways. Be direct, lower lights and noise, and give extra time to answer. Autism is also called autism spectrum disorder or autism spectrum condition. Asperger’s syndrome was a separate diagnosis that is now part of autism, and some people still use the name.
 
 ### Symptoms
 
@@ -12,22 +12,22 @@ Autistic people may find social cues hard, need routine, and feel noise or light
 
 - Signs often appear by age 2 or 3, but diagnosis can happen at any age.
 - Diagnosed more often in males.
-- Females are frequently missed because they are better at masking symptoms.
+- Females are frequently missed because they are more likely to mask, and the criteria were based on males.
 
 ### Common myths
 
-- People with autism feel empathy, but may show it differently.
+- Autistic people feel empathy, but may show it differently.
 - It’s a lifelong condition and not just for children.
 - Not everyone is a genius. Abilities vary widely.
 
 ### Diagnosis
 
 - Diagnosis is based on observing behaviour and developmental history.
-- Usually involves paediatricians, psychologists, and speech therapists.
+- Usually a psychiatrist or psychologist for adults, or a team including a paediatrician for children.
 
 ### Professional support
 
-- Speech and Occupational Therapy help with daily living skills.
+- Speech and language therapy and occupational therapy help with daily living skills.
 - There's no medication for autism itself.
 - Peer support groups are vital for mental health.
 

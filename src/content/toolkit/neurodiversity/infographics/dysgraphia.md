@@ -21,7 +21,7 @@ With dysgraphia, handwriting is hard to read and holding a pen can hurt. It isnâ
 
 ### Diagnosis
 
-- Diagnosed by an Educational Psychologist or Occupational Therapist.
+- Diagnosed by an educational psychologist or occupational therapist.
 - Assessments test fine motor skills and compare verbal ability to written output.
 
 ### Professional support

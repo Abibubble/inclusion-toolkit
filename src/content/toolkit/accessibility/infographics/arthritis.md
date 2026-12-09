@@ -1,6 +1,6 @@
 ### In short
 
-Arthritis causes pain, stiffness, and swelling in the joints. It doesn’t only affect older people, and the pain can be severe. Flexible breaks and equipment like padded keyboards help.
+Arthritis causes pain, stiffness, and swelling in the joints. It doesn’t only affect older people, and the pain can be severe. Flexible breaks and equipment like padded keyboards help. The most common types of arthritis are osteoarthritis and rheumatoid arthritis.
 
 ### Symptoms
 
@@ -17,11 +17,11 @@ Arthritis causes pain, stiffness, and swelling in the joints. It doesn’t only 
 
 - It's not just the body wearing out with age.
 - It's not just a few aches. It can cause severe, debilitating pain.
-- It doesn't only affect the elderly.
+- It doesn't only affect older people.
 
 ### Diagnosis
 
-- GPs use blood tests to check for inflammation or specific antibodies.
+- Blood tests check for inflammation or antibodies, to help tell rheumatoid arthritis apart from osteoarthritis.
 - X-rays, MRI, or ultrasound scans identify joint damage and inflammation.
 
 ### Treatment

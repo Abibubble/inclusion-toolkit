@@ -2,7 +2,7 @@
 
 #### In short
 
-Arthritis causes pain, stiffness, and swelling in the joints. It doesn’t only affect older people, and the pain can be severe. Flexible breaks and equipment like padded keyboards help.
+Arthritis causes pain, stiffness, and swelling in the joints. It doesn’t only affect older people, and the pain can be severe. Flexible breaks and equipment like padded keyboards help. The most common types of arthritis are osteoarthritis and rheumatoid arthritis.
 
 #### Symptoms
 
@@ -19,11 +19,11 @@ Arthritis causes pain, stiffness, and swelling in the joints. It doesn’t only 
 
 - It's not just the body wearing out with age.
 - It's not just a few aches. It can cause severe, debilitating pain.
-- It doesn't only affect the elderly.
+- It doesn't only affect older people.
 
 #### Diagnosis
 
-- GPs use blood tests to check for inflammation or specific antibodies.
+- Blood tests check for inflammation or antibodies, to help tell rheumatoid arthritis apart from osteoarthritis.
 - X-rays, MRI, or ultrasound scans identify joint damage and inflammation.
 
 #### Treatment
@@ -51,14 +51,14 @@ Asthma makes breathing hard and can cause wheezing and coughing. Attacks can put
 
 #### Age & Gender
 
-- It can start at any time. Adult-onset asthma is very common.
+- It can start at any time. Many people get it for the first time as adults.
 - It's more common in males during childhood, but more common in females as adults.
 
 #### Common myths
 
 - It's not just a childhood condition. It can develop at any age.
 - It's not 'just a bit of panting'. Attacks can be life-threatening.
-- It’s not always triggered by exercise. Stress or cold air can also cause it.
+- It’s not always triggered by exercise. Stress or cold air can also trigger symptoms.
 
 #### Diagnosis
 
@@ -86,12 +86,12 @@ Cancer and its treatment can cause deep tiredness and problems with memory and f
 
 - Persistent, unexplained exhaustion that doesn't improve with rest.
 - Lumps, changes in skin, or unexplained weight loss.
-- Cognitive issues often called 'chemo brain', affecting memory and focus.
+- Problems with memory and focus, called 'chemo brain', can be a side effect of treatment.
 
 #### Age & Gender
 
 - It can affect any age, though risk generally increases as a person gets older.
-- Certain types, like breast or prostate cancer, are gender-specific.
+- Some types, like prostate cancer, only affect one sex. Men can get breast cancer too.
 
 #### Common myths
 
@@ -119,12 +119,12 @@ Cancer and its treatment can cause deep tiredness and problems with memory and f
 
 #### In short
 
-Cerebral palsy affects muscles and movement for life. It doesn’t get worse over time, and it isn’t a sign of low intelligence. Give extra time for typing and other tasks that need careful hand movements.
+Cerebral palsy affects muscles and movement for life. The brain injury doesn’t get worse over time, and it isn’t a sign of low intelligence. Give extra time for typing and other tasks that need careful hand movements.
 
 #### Symptoms
 
 - Muscles that feel very stiff and tight or the opposite, very floppy.
-- Tremors or jerky, clumsy movements that are difficult to control.
+- Tremors or jerky movements that are difficult to control.
 - Challenges with balance, coordination, and fine motor skills.
 
 #### Age & Gender
@@ -134,7 +134,7 @@ Cerebral palsy affects muscles and movement for life. It doesn’t get worse ove
 
 #### Common myths
 
-- It’s not a progressive disease, and it doesn't get worse over time.
+- It’s not a progressive condition. The brain injury doesn't get worse, but its effects can change with age.
 - It’s not a sign of low intelligence. Many people have average or high IQs.
 - It doesn't always require a wheelchair.
 
@@ -145,7 +145,7 @@ Cerebral palsy affects muscles and movement for life. It doesn’t get worse ove
 
 #### Treatment
 
-- Physiotherapy helps to improve strength, gait, and flexibility.
+- Physiotherapy helps to improve strength, walking, and flexibility.
 - Speech therapy assists with communication and any swallowing difficulties.
 
 #### How to help
@@ -158,7 +158,7 @@ Cerebral palsy affects muscles and movement for life. It doesn’t get worse ove
 
 #### In short
 
-Colour blindness makes it hard to tell some colours apart. It affects about 1 in 12 males and 1 in 200 females. Use patterns or symbols as well as colour, and avoid red and green together on charts.
+Colour blindness makes it hard to tell some colours apart. It affects about 1 in 12 males and 1 in 200 females. Use patterns or symbols as well as colour, and avoid red and green together on charts. Colour blindness is also called colour vision deficiency, and is spelt ‘color blindness’ in American English.
 
 #### Symptoms
 
@@ -174,7 +174,7 @@ Colour blindness makes it hard to tell some colours apart. It affects about 1 in
 #### Common myths
 
 - It’s not seeing the world like a black and white film.
-- It’s not just 'mixing up' colours. It's a physical inability to perceive them.
+- It’s not just 'mixing up' colours. It's a physical difference in the eye that makes some colours look the same.
 - It’s not something that can be cured with simple 'colour-correcting' glasses.
 
 #### Diagnosis
@@ -198,7 +198,7 @@ Colour blindness makes it hard to tell some colours apart. It affects about 1 in
 
 #### In short
 
-Crohn’s disease is serious and lifelong, causing stomach pain, diarrhoea, and severe tiredness. It isn’t caused by a poor diet, and people can look well while in pain. Quick toilet access, with no need to explain, and flexible plans help.
+Crohn’s disease is serious and lifelong, causing stomach pain, diarrhoea, and severe tiredness. It isn’t caused by a poor diet, and people can look well while in pain. Quick toilet access, with no need to explain, and flexible plans help. Crohn’s disease is a type of inflammatory bowel disease.
 
 #### Symptoms
 
@@ -208,7 +208,7 @@ Crohn’s disease is serious and lifelong, causing stomach pain, diarrhoea, and 
 
 #### Age & Gender
 
-- Most often diagnosed in teenagers and young adults aged 16 to 30.
+- Most often diagnosed between the ages of 15 and 40, but it can start at any age.
 - It affects all genders equally.
 
 #### Common myths
@@ -237,7 +237,7 @@ Crohn’s disease is serious and lifelong, causing stomach pain, diarrhoea, and 
 
 #### In short
 
-Dementia is a brain disease that affects memory, mood, and personality. It isn’t a natural part of getting older. Speak in short, clear sentences, keep a steady routine, and focus on their feelings.
+Dementia is a group of symptoms caused by diseases that damage the brain. It affects memory, mood, and personality. It isn’t a natural part of getting older. Speak in short, clear sentences, keep a steady routine, and focus on their feelings. The most common type of dementia is Alzheimer’s disease.
 
 #### Symptoms
 
@@ -252,9 +252,9 @@ Dementia is a brain disease that affects memory, mood, and personality. It isn�
 
 #### Common myths
 
-- It’s not a natural part of ageing. It’s a brain disease.
+- It’s not a natural part of ageing. It’s caused by diseases of the brain.
 - It’s not just 'forgetfulness'. It affects mood and personality too.
-- It’s not the same for everyone. There are over 100 different types.
+- It’s not the same for everyone. There are many different types, like Alzheimer’s disease and vascular dementia.
 
 #### Diagnosis
 
@@ -278,7 +278,7 @@ Dementia is a brain disease that affects memory, mood, and personality. It isn�
 
 #### In short
 
-Diabetes affects sugar levels in the blood, and both types are serious. It isn’t caused just by eating too much sugar. Allow breaks to check blood sugar or eat, and learn the signs of low blood sugar.
+Diabetes affects sugar levels in the blood, and type 1 and type 2 are both serious. It isn’t caused just by eating too much sugar. Allow breaks to check blood sugar or eat, and learn the signs of low blood sugar.
 
 #### Symptoms
 
@@ -288,7 +288,7 @@ Diabetes affects sugar levels in the blood, and both types are serious. It isn�
 
 #### Age & Gender
 
-- Type 1 often appears in childhood, while Type 2 is more common in adults.
+- Type 1 often starts in childhood but can start at any age, while type 2 is more common in adults.
 - It affects all genders, though males are at a slightly higher risk for Type 2.
 
 #### Common myths
@@ -317,7 +317,7 @@ Diabetes affects sugar levels in the blood, and both types are serious. It isn�
 
 #### In short
 
-Endometriosis can cause severe pelvic pain, very heavy periods, and tiredness. It’s not just bad period pain, and on average people wait eight years to find out they have it. Easy toilet access, and working from home on painful days, help.
+Endometriosis can cause severe pelvic pain, very heavy periods, and tiredness. It’s not just bad period pain, and on average people in the UK wait over 9 years to find out they have it. Easy toilet access, and working from home on painful days, help. Many people call endometriosis ‘endo’ for short.
 
 #### Symptoms
 
@@ -331,13 +331,13 @@ Endometriosis can cause severe pelvic pain, very heavy periods, and tiredness. I
 
 #### Common myths
 
-- It’s not just 'bad period cramps', but a systemic inflammatory condition.
+- It’s not just 'bad period cramps'. It causes inflammation that can affect the whole body.
 - It’s not cured by pregnancy or having a hysterectomy.
 - It’s not always easy to see on standard ultrasound scans.
 
 #### Diagnosis
 
-- Most people wait an average of eight years for a correct diagnosis.
+- People in the UK wait an average of over 9 years for a correct diagnosis.
 - Laparoscopy (keyhole surgery) is the only way to diagnose it for certain.
 - MRI scans can sometimes identify deep endometriosis or cysts.
 
@@ -395,7 +395,7 @@ Seizures in epilepsy can mean shaking, or just staring blankly for a short time.
 
 #### In short
 
-Pain all over the body and tiredness that sleep doesn’t fix are the main signs of fibromyalgia. It’s a physical condition, not something people imagine. Believe them when they say they’re in pain, even if they look well.
+Pain all over the body and tiredness that sleep doesn’t fix are the main signs of fibromyalgia. It’s a physical condition, not something people imagine. Believe them when they say they’re in pain, even if they look well. Fibromyalgia is also called fibromyalgia syndrome.
 
 #### Symptoms
 
@@ -411,13 +411,13 @@ Pain all over the body and tiredness that sleep doesn’t fix are the main signs
 #### Common myths
 
 - It’s a physical condition, not something people imagine.
-- It’s not a form of arthritis, as it affects soft tissues rather than joints.
+- It’s not a form of arthritis. It’s linked to how the brain and nerves process pain.
 - People with fibromyalgia aren’t 'just lazy'. The fatigue and pain are often debilitating.
 
 #### Diagnosis
 
-- There is no specific scan or blood test for Fibromyalgia.
-- Diagnosed by a GP or Rheumatologist after checking it isn’t another condition.
+- There is no specific scan or blood test for fibromyalgia.
+- Diagnosed by a GP or rheumatologist after checking it isn’t another condition.
 - Based on widespread pain in specific areas of the body for a long period.
 
 #### Treatment
@@ -436,7 +436,7 @@ Pain all over the body and tiredness that sleep doesn’t fix are the main signs
 
 #### In short
 
-When someone has hearing loss, it’s hard to hear people clearly, especially in noisy places. Shouting doesn’t help, because it can make sound less clear. Face the person, keep your mouth visible, and reduce background noise.
+When someone has hearing loss, it’s hard to hear people clearly, especially in noisy places. Shouting doesn’t help, because it can make sound less clear. Face the person, keep your mouth visible, and reduce background noise. Hearing impairment is also called hearing loss, and includes people who are deaf or hard of hearing.
 
 #### Symptoms
 
@@ -462,7 +462,7 @@ When someone has hearing loss, it’s hard to hear people clearly, especially in
 
 #### Treatment
 
-- Hearing aids or cochlear implants clarify sounds.
+- Hearing aids make sounds louder, and cochlear implants can help some people with severe hearing loss.
 - Loop systems and speech-to-text apps improve accessibility.
 
 #### How to help
@@ -475,7 +475,7 @@ When someone has hearing loss, it’s hard to hear people clearly, especially in
 
 #### In short
 
-With lupus, people can have extreme tiredness, joint pain, and a rash across the cheeks and nose. It can’t be passed to others, and it can affect organs inside the body. Limit bright lights, which can cause flare-ups, and offer flexible deadlines.
+With lupus, people can have extreme tiredness, joint pain, and a rash across the cheeks and nose. It can’t be passed to others, and it can affect organs inside the body. Limit sunlight and UV light, which can cause flare-ups, and offer flexible deadlines. The most common type of lupus is systemic lupus erythematosus.
 
 #### Symptoms
 
@@ -502,11 +502,11 @@ With lupus, people can have extreme tiredness, joint pain, and a rash across the
 #### Treatment
 
 - Medicines that reduce inflammation, and antimalarials, help manage pain and skin issues.
-- Immunosuppressants are used in more severe cases to stop self-attack.
+- Immunosuppressants are used in more severe cases to calm the immune system.
 
 #### How to help
 
-- Limit exposure to bright lights which can trigger flares.
+- Limit exposure to sunlight and UV light, which can trigger flares.
 - Offer flexible deadlines to accommodate sudden, severe fatigue.
 - Position workstations away from direct heat or intense light.
 
@@ -553,7 +553,7 @@ Migraine causes severe headaches, feeling sick, and strong sensitivity to light,
 
 #### In short
 
-Multiple sclerosis can cause tiredness, numbness, blurred sight, and problems with balance and walking. Most people with it can expect to live a normal length of life. Keep spaces cool, as heat often makes symptoms worse, and be patient with changes in energy.
+Multiple sclerosis can cause tiredness, numbness, blurred sight, and problems with balance and walking. Most people with it can expect to live a near-normal length of life. Keep spaces cool, as heat often makes symptoms worse, and be patient with changes in energy.
 
 #### Symptoms
 
@@ -568,7 +568,7 @@ Multiple sclerosis can cause tiredness, numbness, blurred sight, and problems wi
 
 #### Common myths
 
-- Most people with MS have a normal life expectancy.
+- Most people with MS have a near-normal life expectancy.
 - It’s not contagious and cannot be passed to others.
 - It doesn’t always require a wheelchair.
 
@@ -594,7 +594,7 @@ Multiple sclerosis can cause tiredness, numbness, blurred sight, and problems wi
 
 #### In short
 
-People with Parkinson’s may shake, move slowly, and have stiff muscles, and speech and mood can change too. It’s not a normal part of getting older. Give them time to speak or move, and don’t finish their sentences.
+People with Parkinson’s may shake, move slowly, and have stiff muscles, and speech and mood can change too. It’s not a normal part of getting older. Give them time to speak or move, and don’t finish their sentences. Parkinson’s is also called Parkinson’s disease.
 
 #### Symptoms
 
@@ -635,12 +635,12 @@ People with Parkinson’s may shake, move slowly, and have stiff muscles, and sp
 
 #### In short
 
-Thyroid conditions change hormone levels, which can cause tiredness, weight changes, and trouble thinking. The lack of energy is real, not laziness. Flexible start times and written instructions help.
+Thyroid conditions change hormone levels, which can cause tiredness, weight changes, and trouble thinking. The lack of energy is real, not laziness. Flexible start times and written instructions help. The most common thyroid conditions are an underactive thyroid, called hypothyroidism, and an overactive thyroid, called hyperthyroidism.
 
 #### Symptoms
 
 - Weight changes, extreme fatigue, and sensitivity to cold or heat.
-- Rapid heart rate, tremors, and feelings of anxiety.
+- An overactive thyroid can cause a fast heart rate, shaking, and anxiety.
 - Persistent 'brain fog' and general muscle weakness.
 
 #### Age & Gender
@@ -661,7 +661,7 @@ Thyroid conditions change hormone levels, which can cause tiredness, weight chan
 
 #### Treatment
 
-- Daily hormone replacement tablets are used to balance levels.
+- Daily hormone tablets treat an underactive thyroid. Medicine, or sometimes surgery, treats an overactive one.
 - Regular blood tests ensure the dosage remains effective over time.
 
 #### How to help
@@ -674,7 +674,7 @@ Thyroid conditions change hormone levels, which can cause tiredness, weight chan
 
 #### In short
 
-Sight loss means not seeing clearly even with glasses, but many people still have some vision. Stronger glasses or contact lenses won’t fix it. Say who you are when you come in, say when you leave, and keep walkways clear.
+Sight loss means not seeing clearly even with glasses, but many people still have some vision. Stronger glasses or contact lenses won’t fix it. Say who you are when you come in, say when you leave, and keep walkways clear. Visual impairment is also called sight loss, sight impairment, or low vision, and includes people who are blind or partially sighted.
 
 #### Symptoms
 
@@ -685,7 +685,7 @@ Sight loss means not seeing clearly even with glasses, but many people still hav
 #### Age & Gender
 
 - Risk increases with age, particularly for those over the age of 65.
-- Females are slightly more likely to be affected than males.
+- About 6 in 10 people with sight loss in the UK are female.
 
 #### Common myths
 

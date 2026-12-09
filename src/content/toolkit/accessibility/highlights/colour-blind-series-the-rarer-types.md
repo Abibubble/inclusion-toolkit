@@ -1,10 +1,10 @@
 ### In short
 
-A few people see no colour at all, only shades of grey. This is called achromatopsia, and it’s very rare. Anything shown only through colour will be missed, so always add icons, labels, patterns, or words.
+A few people see no colour at all, only shades of grey. This is called achromatopsia, and it’s very rare. Anything shown only through colour will be missed, so always add icons, labels, patterns, or words. Achromatopsia is also called total colour blindness.
 
 ### What is it for?
 
-Earlier entries in this series covered protanopia, deuteranopia, and tritanopia. These are the full loss of red, green, and blue colour vision. But colour blindness has a range, and there are other forms worth knowing about.
+Other pages in this series cover protanopia, deuteranopia, and tritanopia. These are the full loss of red, green, and blue colour vision. But colour blindness has a range, and there are other forms worth knowing about.
 
 Achromatopsia is complete colour blindness, meaning a person sees the world entirely in greyscale. It's very rare. People with it are often sensitive to light and cannot see fine detail clearly.
 
@@ -22,6 +22,6 @@ The key principle is that colour should always be paired with another visual cue
 
 ### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)

@@ -8,7 +8,7 @@ If you've read the Puzzle Piece Symbol highlight, you might be wondering what sy
 
 Here is a quick guide to the variations you might see:
 
-- The rainbow infinity symbol represents the neurodiversity movement as a whole. It includes everyone with different types of brains, such as ADHD, Dyslexia, Dyspraxia, and Autism. The colours reflect the diversity of the human mind
+- The rainbow infinity symbol represents the neurodiversity movement as a whole. It includes everyone with different types of brains, such as ADHD, dyslexia, dyspraxia, and autism. The colours reflect the diversity of the human mind
 - The gold infinity symbol is specific to Autism. The colour gold was chosen because 'Au' is the chemical symbol for gold. It's used to show that autistic people are valuable exactly as they are
 - Unlike a puzzle, an infinity symbol has no beginning and no end. It implies a continuous journey and a life that is whole and complete. It rejects the idea that anyone is 'missing' something
 

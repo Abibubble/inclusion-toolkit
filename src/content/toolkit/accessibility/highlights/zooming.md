@@ -1,6 +1,6 @@
 ### In short
 
-People with low vision often need to make text and images bigger. When someone zooms in to 400%, the page should rearrange so they don’t have to scroll sideways. Never block pinch-to-zoom on phones.
+People with low vision often need to make text and images bigger. When someone zooms in to 400%, the page should rearrange so they don’t have to scroll sideways. Never block pinch-to-zoom on phones. Zooming is related to text resizing and screen magnification, but they’re not the same thing.
 
 ### What is it for?
 
@@ -28,6 +28,6 @@ Note: This is especially important on mobile devices. The 'pinch-to-zoom' featur
 
 ### Useful links
 
-- [Adrian Roselli - Don't Disable Zoom](https://adrianroselli.com/2015/10/dont-disable-zoom.html)
-- [CSS-Tricks - Accessible Font Sizing, Explained](https://css-tricks.com/accessible-font-sizing-explained/)
-- [WebAIM - Responsive Design and Reflow](https://webaim.org/techniques/reflow/)
+- [Adrian Roselli: Don't Disable Zoom](https://adrianroselli.com/2015/10/dont-disable-zoom.html)
+- [CSS-Tricks: Accessible Font Sizing, Explained](https://css-tricks.com/accessible-font-sizing-explained/)
+- [WebAIM: Responsive Design and Reflow](https://webaim.org/techniques/reflow/)

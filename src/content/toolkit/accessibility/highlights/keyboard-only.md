@@ -1,6 +1,6 @@
 ### In short
 
-Not everyone uses a mouse, and some people only use a keyboard. Make sure every button and link works with the keyboard alone. Press Tab to move through the page, and check you can always see where you are.
+Not everyone uses a mouse, and some people only use a keyboard. Make sure every button and link works with the keyboard alone. Press Tab to move through the page, and check you can always see where you are. Using only a keyboard is also called keyboard navigation, and making a site work this way is called keyboard accessibility.
 
 ### What is it for?
 

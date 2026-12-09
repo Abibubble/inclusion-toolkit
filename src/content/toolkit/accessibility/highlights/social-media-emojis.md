@@ -4,7 +4,7 @@ Screen readers read out the full name of every emoji, such as â€˜Clapping handsâ
 
 ### What is it for?
 
-Emojis add personality and tone to messages, but for a screen reader user, they are read aloud as literal text descriptions. For example, a simple smiley face is read out as 'Smiling face with open mouth'.
+Emojis add personality and tone to messages, but for a screen reader user, they are read aloud as literal text descriptions. For example, a simple smiley face may be read out as 'Grinning face with big eyes'.
 
 When emojis are used excessively or incorrectly, this feature can become overwhelming. If you string ten 'Clapping hands' emojis together, the user has to listen to the phrase 'Clapping hands' repeated ten times in a row. Similarly, if you use an emoji as a bullet point, the user hears the emoji name before every single item on the list, which distracts from the actual content.
 
@@ -20,5 +20,5 @@ To keep your content fun but readable, follow these best practices:
 ### Useful links
 
 - [Emojipedia](https://emojipedia.org/)
-- [Accessible Social - Emoji](https://www.accessible-social.com/copy-and-formatting/emoji)
+- [Accessible Social: Emoji](https://www.accessible-social.com/copy-and-formatting/emoji)
 - [The Good, The Bad, And The Ugly: Emojis and Accessibility](https://aaardvarkaccessibility.com/the-good-the-bad-and-the-ugly-emojis-and-accessibility/)

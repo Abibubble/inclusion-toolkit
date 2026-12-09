@@ -1,7 +1,7 @@
 import { screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 
-import { LICENCE_URL } from '../content/about';
+import { AUTHOR_SITE_URL, LICENCE_URL } from '../content/about';
 import { NEW_ISSUE_URL } from '../content/statements';
 import { pageMeta } from '../seo/pageMeta';
 import { expectNoAxeViolations } from '../test/axe';
@@ -31,6 +31,14 @@ describe('About page', () => {
     expect(
       screen.getByText(/Bim Williams and Pranay Gandhi also helped create the content/),
     ).toBeInTheDocument();
+  });
+
+  it('links to my own site', () => {
+    renderWithRouter(<About />);
+
+    expect(
+      screen.getByRole('link', { name: 'my own site, AbiHarrisonNye.dev (external site)' }),
+    ).toHaveAttribute('href', AUTHOR_SITE_URL);
   });
 
   it('asks for suggestions on GitHub', () => {

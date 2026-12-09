@@ -1,6 +1,6 @@
 ### In short
 
-Dyspraxia makes balance, coordination, and planning movements hard. Children don’t grow out of it, and it can affect memory and staying organised too. Break physical tasks into small steps, and don’t criticise people for dropping things.
+Dyspraxia makes balance, coordination, and planning movements hard. Children don’t grow out of it, and it can affect memory and staying organised too. Break physical tasks into small steps, and don’t criticise people for dropping things. Dyspraxia is also called developmental coordination disorder.
 
 ### Symptoms
 
@@ -27,7 +27,7 @@ Dyspraxia makes balance, coordination, and planning movements hard. Children don
 
 ### Professional support
 
-- Occupational Therapy helps improve daily living skills.
+- Occupational therapy helps improve daily living skills.
 - Physiotherapy helps improve core strength and balance.
 - Adaptations like using a laptop can replace handwriting.
 

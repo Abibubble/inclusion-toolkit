@@ -6,7 +6,7 @@ Anything in square brackets, \[like this\], should be edited to be relevant to y
 
 If you have any accessibility requirements, please let us know in advance, and we will do our best to accommodate them.
 
-Closed captions and a transcript can be turned on using the Zoom meeting controls. These may be hidden behind the ‘More’ button in the bottom bar of your Zoom window. \[Edit this if you’re not using Zoom\]
+Closed captions and a transcript can be turned on in the meeting controls. \[This is an example for Zoom: they may be hidden behind the ‘More’ button in the bottom bar of your Zoom window. Change it to match the meeting tool you use\]
 
 #### Meeting topic
 
@@ -38,7 +38,7 @@ Closed captions and a transcript can be turned on using the Zoom meeting control
 
 #### Will it be recorded?
 
-\[Either 'Yes. The recording will be shared on Slack after the event' or 'No. Everyone can speak freely in this meeting'\]
+\[Either 'Yes. The recording will be shared on \[where you share recordings, for example Slack, Teams, or email\] after the event' or 'No. Everyone can speak freely in this meeting'\]
 
 #### How much participation?
 

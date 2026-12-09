@@ -16,7 +16,7 @@ It is supported universally. All browsers understand standard HTML tags automati
 The best way is to use semantic HTML (standard HTML tags). When you use the right tag, the landmark or role is added for you automatically.
 
 - Landmarks: Use `<nav>` for menus and `<main>` for your main content.
-- Roles: Use `<button>` for buttons and `<a>` for links.
+- Roles: Use `<button>` for buttons and `<a href>` for links.
 
 #### Making a plain box act like a button
 
@@ -27,6 +27,6 @@ You can use code to force a plain box (`<div>`) to act like a `<button>`, but it
 
 ### Useful links
 
-- [CSS Tricks - Why, How, and When to Use Semantic HTML and Accessible Rich Internet Applications (ARIA)](https://css-tricks.com/why-how-and-when-to-use-semantic-html-and-aria/)
+- [CSS Tricks: Why, How, and When to Use Semantic HTML and Accessible Rich Internet Applications (ARIA)](https://css-tricks.com/why-how-and-when-to-use-semantic-html-and-aria/)
 - [HTML Semantics and Accessibility Cheat Sheet](https://webaim.org/resources/htmlcheatsheet/)
 - [How to Improve Web Accessibility with Landmarks](https://www.freecodecamp.org/news/improve-web-accessibility-with-landmarks/)

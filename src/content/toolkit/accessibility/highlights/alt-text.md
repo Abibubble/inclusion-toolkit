@@ -1,10 +1,10 @@
 ### In short
 
-Some people can’t see images, such as people who are blind or have slow internet. Alternative text describes what the image means, so everyone gets the same information. Keep it short, and leave it empty for images that are only for decoration.
+Some people can’t see images, such as people who are blind or have slow internet. Alternative text describes what the image means, so everyone gets the same information. Keep it short, and leave it empty for images that are only for decoration. Alt text is also called an image description. Some people call it an ‘alt tag’, but it’s an attribute, not a tag.
 
 ### What is it for?
 
-Some people cannot see the images we display. This includes people who are blind or have low vision. It also includes people with slow internet, little data, or low battery.
+Some people cannot see images. This includes people who are blind or have low vision. It also includes people with slow internet, little data, or low battery.
 
 Using alternative text (alt text) ensures that everyone can understand the image content, even if they cannot see it. However, if an image is purely decorative and adds no extra information, give it an empty alt attribute (`alt=""`) so screen readers skip it.
 

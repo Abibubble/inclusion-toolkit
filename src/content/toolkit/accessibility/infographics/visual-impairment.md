@@ -1,6 +1,6 @@
 ### In short
 
-Sight loss means not seeing clearly even with glasses, but many people still have some vision. Stronger glasses or contact lenses won’t fix it. Say who you are when you come in, say when you leave, and keep walkways clear.
+Sight loss means not seeing clearly even with glasses, but many people still have some vision. Stronger glasses or contact lenses won’t fix it. Say who you are when you come in, say when you leave, and keep walkways clear. Visual impairment is also called sight loss, sight impairment, or low vision, and includes people who are blind or partially sighted.
 
 ### Symptoms
 
@@ -11,7 +11,7 @@ Sight loss means not seeing clearly even with glasses, but many people still hav
 ### Age & Gender
 
 - Risk increases with age, particularly for those over the age of 65.
-- Females are slightly more likely to be affected than males.
+- About 6 in 10 people with sight loss in the UK are female.
 
 ### Common myths
 

@@ -1,11 +1,11 @@
 ### In short
 
-Thyroid conditions change hormone levels, which can cause tiredness, weight changes, and trouble thinking. The lack of energy is real, not laziness. Flexible start times and written instructions help.
+Thyroid conditions change hormone levels, which can cause tiredness, weight changes, and trouble thinking. The lack of energy is real, not laziness. Flexible start times and written instructions help. The most common thyroid conditions are an underactive thyroid, called hypothyroidism, and an overactive thyroid, called hyperthyroidism.
 
 ### Symptoms
 
 - Weight changes, extreme fatigue, and sensitivity to cold or heat.
-- Rapid heart rate, tremors, and feelings of anxiety.
+- An overactive thyroid can cause a fast heart rate, shaking, and anxiety.
 - Persistent 'brain fog' and general muscle weakness.
 
 ### Age & Gender
@@ -26,7 +26,7 @@ Thyroid conditions change hormone levels, which can cause tiredness, weight chan
 
 ### Treatment
 
-- Daily hormone replacement tablets are used to balance levels.
+- Daily hormone tablets treat an underactive thyroid. Medicine, or sometimes surgery, treats an overactive one.
 - Regular blood tests ensure the dosage remains effective over time.
 
 ### How to help

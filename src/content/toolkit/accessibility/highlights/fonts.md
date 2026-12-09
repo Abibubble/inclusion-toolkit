@@ -17,9 +17,9 @@ This section focuses on what to look for when choosing a font.
 
 Mirroring is when a reader mixes up two characters, because one looks like the other turned around. For example, someone might read a lowercase `b` as a `d`, or `6` as `9`. This means the word `bog` could be read as `dog`.
 
-Transposition is when letters seem to swap places. For people with dyslexia and other reading difficulties, this is often a bigger problem than mirroring. For example, someone might read “loin” as “lion”, or “lien” as “line”.
+Transposition is when letters seem to swap places. Some people with dyslexia and other reading difficulties experience this. For example, someone might read “loin” as “lion”, or “lien” as “line”.
 
-To help with mirroring and transposition, choose a font where characters like these look clearly different from each other:
+To help readers tell similar characters apart, choose a font where characters like these look clearly different from each other:
 
 - `q` `p`
 - `d` `b`

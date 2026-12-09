@@ -6,12 +6,12 @@ Cancer and its treatment can cause deep tiredness and problems with memory and f
 
 - Persistent, unexplained exhaustion that doesn't improve with rest.
 - Lumps, changes in skin, or unexplained weight loss.
-- Cognitive issues often called 'chemo brain', affecting memory and focus.
+- Problems with memory and focus, called 'chemo brain', can be a side effect of treatment.
 
 ### Age & Gender
 
 - It can affect any age, though risk generally increases as a person gets older.
-- Certain types, like breast or prostate cancer, are gender-specific.
+- Some types, like prostate cancer, only affect one sex. Men can get breast cancer too.
 
 ### Common myths
 

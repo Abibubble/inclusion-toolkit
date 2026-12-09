@@ -43,7 +43,7 @@ Everyone has used links. They are bits of text that can be selected to go to oth
 
 Have you seen 'click here' links? A visual user will be able to set it in context and understand the place where the link will direct. But a person relying on assistive technology may scan links on the page, and they will be presented with a list of 'click here' links. They won't be able to understand where each link will direct them.
 
-Sometimes people use the uniform resource locator (URL) as is, like this: `https://inclusiontoolkit.org/accessibility/highlights/buttons`. Visual users may not mind this too much, just scanning through it. However, a person relying on assistive technology will have to listen to the whole URL being read out to understand where the link will direct them. This can be disorientating as well as annoying.
+Sometimes people use the uniform resource locator (URL) as is, like this: `https://inclusiontoolkit.org/accessibility/highlights/buttons/`. Visual users may not mind this too much, just scanning through it. However, a person relying on assistive technology will have to listen to the whole URL being read out to understand where the link will direct them. This can be disorientating as well as annoying.
 
 #### How to support it
 
@@ -53,8 +53,8 @@ You should also avoid non-descriptive link text, like here, click here, read mor
 
 #### Useful links
 
-- [Yale University - Links](https://usability.yale.edu/digital-accessibility/accessibility-resources/accessibility-articles/accessible-links)
-- [WebAIM - Links and Hypertext](https://webaim.org/techniques/hypertext/)
+- [Yale University: Links](https://usability.yale.edu/digital-accessibility/accessibility-resources/accessibility-articles/accessible-links)
+- [WebAIM: Links and Hypertext](https://webaim.org/techniques/hypertext/)
 - [University of Reading: Accessible Links](https://www.reading.ac.uk/digital-accessibility/resources/links)
 
 ### Accessible PDFs
@@ -67,35 +67,35 @@ This highlight is about how to make PDFs accessible, and why an alternative is p
 
 #### What is it for?
 
-We use PDF (Portable Document Format) to present all kinds of documents like guidelines, contractual agreements, data-heavy reports, and even site maps. Ideally, all the content in a PDF should be accessible to all, and there are ways to make it accessible. Here are a few ways:
+PDF (Portable Document Format) is often used for all kinds of documents, like guidelines, contracts, data-heavy reports, and even site maps. Ideally, all the content in a PDF should be accessible to all, and there are ways to make it accessible. Here are a few ways:
 
-- PDFs are not tagged by default, so make sure to enable tagging so that they can be read by screen readers.
+- PDFs are not always tagged, so check that tagging is turned on when you create or export the PDF. Screen readers need the tags to read it.
 - Maintain good colour contrast
 - Use big enough fonts and a one-column layout (this helps people using mobile devices a little, but only a little)
 - Add bookmarks to help people move around the document, and set the document title and language in the document properties
 - Proper use of headers and footers to provide critical context (document title, section title, and page numbers)
-- Using semantically correct tags for the content (just like we do for an accessible HTML page)
+- Using semantically correct tags for the content (just like on an accessible HTML page)
 - Most important: test it with a screen reader like VoiceOver, and with Adobe Acrobat Pro or a PDF Accessibility Checker (PAC). Make sure every part of the content is accessible.
 
 #### How to support it
 
-Avoid PDFs, even the accessible ones! Yes, PDFs are not at all as accessible as other formats. For instance, PDFs don't adapt to different screen sizes, so they are hard to use on mobile. They have many other downsides compared with other formats too. So always challenge the requirement of using a PDF and prefer other formats instead of PDFs wherever it's possible. Here are a few alternatives:
+Use another format instead of a PDF wherever you can, even if the PDF is accessible. PDFs are less accessible than other formats. For instance, PDFs don't adapt to different screen sizes, so they are hard to use on mobile. So ask whether a PDF is really needed, and choose another format where possible. Here are a few alternatives:
 
 - HTML web pages and web applications are the most feature-rich alternatives and can be fully accessible when built with semantic HTML.
-- Word documents with accessibility features turned on, and Google Docs or Microsoft Office Online.
-  - Offers a built-in accessibility checker.
+- Word documents (including Word for the web) and Google Docs.
+  - Word has a built-in accessibility checker. Google Docs needs an add-on, such as Grackle.
   - More accessible than PDFs when used properly (heading styles, alt text, and so on)
   - Screen reader-friendly with good keyboard support.
-- Accessible Slide Presentations (Google Slides, PowerPoint Online)
-  - Can be shared as HTML or accessible PowerPoint format instead of PDF exports.
-  - Offers a built-in accessibility checker.
+- Accessible slide presentations (PowerPoint, Google Slides)
+  - Can be shared as an accessible PowerPoint file or a Google Slides link, instead of a PDF.
+  - PowerPoint has a built-in accessibility checker. Google Slides needs an add-on, such as Grackle.
   - Allows embedding of live text, images with alt text, and readable slide order.
 - ePub (Electronic Publication Format)
   - Text can reflow to fit different screen sizes.
   - Accessible on e-readers and screen readers.
 - Markdown
   - Supports semantic structure and has the ability to provide meaningful alt text for images.
-  - Works well with a keyboard and a screen reader
+  - Works well with a keyboard and a screen reader once it’s turned into a web page
 
 #### Useful links
 
@@ -127,14 +127,14 @@ Here’s how to manage or 'pay it off':
 #### Useful links
 
 - [Understanding Accessibility Debt: What It Is and How to Manage It](https://www.pivotalaccessibility.com/2024/10/understanding-accessibility-debt-what-it-is-and-how-to-manage-it/)
-- [Accessibility Debt Is Real — Here’s How to Prevent It](https://medium.com/%40jacoblavarine/accessibility-debt-is-real-heres-how-to-prevent-it-165b627433db)
+- [Accessibility Debt Is Real: Here’s How to Prevent It](https://medium.com/%40jacoblavarine/accessibility-debt-is-real-heres-how-to-prevent-it-165b627433db)
 - [Accessibility Debt: What Happens When You Do Accessibility Last](https://cultivatehq.com/posts/accessibility-debt-what-happens-when-you-do-accessibility-last/)
 
 ### Accessibility Overlays
 
 #### In short
 
-Overlays are tools that claim to fix a website’s accessibility with a small piece of added code. They only find a few basic problems, and some add new ones. Don’t use them, and build accessibility into your designs and code instead.
+Overlays are tools that claim to fix a website’s accessibility with a small piece of added code. They only find a few basic problems, and some add new ones. Don’t use them, and build accessibility into your designs and code instead. Overlays are also called accessibility widgets, toolbars, or plug-ins.
 
 #### What is it for?
 
@@ -150,18 +150,18 @@ Don't use them. Make sure you're building accessibility into your designs and in
 
 #### Useful links
 
-- [Siteimprove - Accessibility overlays](https://www.siteimprove.com/glossary/accessibility-overlays/)
+- [Siteimprove: Accessibility overlays](https://www.siteimprove.com/glossary/accessibility-overlays/)
 - [Overlay fact sheet](https://overlayfactsheet.com/en/)
 
 ### Accessibility Testing
 
 #### In short
 
-Testing checks that disabled people can use what you make, so you find problems before they do. Automated tools only find about 30% of issues. Use them alongside manual checks and testing with disabled people, which is the best way.
+Testing checks that disabled people can use what you make, so you find problems before they do. Automated tools only find some issues. Use them alongside manual checks and testing with disabled people, which is the best way.
 
 #### What is it for?
 
-Accessibility Testing is the process of checking a digital product to ensure it can be used by people with disabilities. Its purpose is to find and fix barriers before your users do.
+Accessibility testing is the process of checking a digital product to ensure it can be used by people with disabilities. Its purpose is to find and fix barriers before your users do.
 
 Without testing, you are only guessing if your product works for everyone. This can lead to significant problems:
 
@@ -177,7 +177,7 @@ A good strategy combines three types of testing:
 1. Automated Testing
    - This is software that scans code for common, machine-detectable issues
    - It can be used to quickly find problems like low colour contrast or missing form labels
-   - However, it only finds approximately 30% of issues. It can't check if the user experience is logical, for instance.
+   - However, it only finds some issues. Estimates range from about 30% to 57%. It can't check if the user experience is logical, for instance.
 2. Manual Testing
    - This is when a human checks the product against accessibility criteria
    - It can be used to find issues that automation misses. Key checks include keyboard-only navigation (can you Tab to everything?) and screen reader testing (does it make sense when read aloud?)
@@ -187,7 +187,7 @@ A good strategy combines three types of testing:
 
 #### Useful links
 
-- [Best Practices for Accessibility Testing - A Comprehensive Guide](https://moldstud.com/articles/p-best-practices-for-accessibility-testing)
+- [Best Practices for Accessibility Testing: A Comprehensive Guide](https://blog.moldstud.com/articles/p-best-practices-for-accessibility-testing)
 - [The Importance Of Manual Accessibility Testing](https://www.smashingmagazine.com/2018/09/importance-manual-accessibility-testing/)
 - [Accessibility Testing: How It Works and Why It’s Important](https://vispero.com/resources/accessibility-testing/)
 
@@ -195,11 +195,11 @@ A good strategy combines three types of testing:
 
 #### In short
 
-Some people can’t see images, such as people who are blind or have slow internet. Alternative text describes what the image means, so everyone gets the same information. Keep it short, and leave it empty for images that are only for decoration.
+Some people can’t see images, such as people who are blind or have slow internet. Alternative text describes what the image means, so everyone gets the same information. Keep it short, and leave it empty for images that are only for decoration. Alt text is also called an image description. Some people call it an ‘alt tag’, but it’s an attribute, not a tag.
 
 #### What is it for?
 
-Some people cannot see the images we display. This includes people who are blind or have low vision. It also includes people with slow internet, little data, or low battery.
+Some people cannot see images. This includes people who are blind or have low vision. It also includes people with slow internet, little data, or low battery.
 
 Using alternative text (alt text) ensures that everyone can understand the image content, even if they cannot see it. However, if an image is purely decorative and adds no extra information, give it an empty alt attribute (`alt=""`) so screen readers skip it.
 
@@ -243,11 +243,11 @@ Note: There is a saying: "No ARIA is better than bad ARIA". In [WebAIM's survey 
 
 #### How to support it
 
-There are [many different ARIA attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes). The two most commonly used ones are below.
+There are [many different ARIA attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes). Some of the most commonly used ones are below.
 
 ##### `aria-label` and `aria-labelledby`
 
-- Adds an accessible label to elements that do not have visible text. For example, a search button with only an icon should include an `aria-label` clarifying it.
+- `aria-label` adds an accessible name to elements that do not have visible text. `aria-labelledby` uses text that’s already on the page as the name. For example, a search button with only an icon should include an `aria-label` clarifying it.
 - Use it on interactive elements, like `button`s, and on landmarks, dialogs, tables, and elements with `role="img"`. Don't use it on elements that have no role, like a plain `div` or `span`, or on text elements like `p`, because screen readers may ignore it there.
 
 ##### `aria-hidden`
@@ -261,7 +261,7 @@ There are [many different ARIA attributes](https://developer.mozilla.org/en-US/d
 
 #### Useful links
 
-- [W3C - Rules of ARIA](https://w3c.github.io/using-aria/#rule1)
+- [W3C: Rules of ARIA](https://w3c.github.io/using-aria/#rule1)
 - [Mozilla: ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)
 - [Accessibility essentials every front end developer should know](https://martijnhols.nl/blog/accessibility-essentials-every-front-end-developer-should-know#aria-attributes)
 - [List of ARIA attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes)
@@ -272,13 +272,13 @@ There are [many different ARIA attributes](https://developer.mozilla.org/en-US/d
 
 #### In short
 
-Pictures made from symbols and punctuation look fine to sighted people. A screen reader reads out each symbol by name, which is noisy and hard to skip. Share a screenshot of the picture instead, with alternative text that describes it.
+Pictures made from symbols and punctuation look fine to sighted people. A screen reader reads out each symbol by name, which is noisy and hard to skip. Share a screenshot of the picture instead, with alternative text that describes it. ASCII art is also called text art, and includes emoticons and kaomoji.
 
 #### What is it for?
 
 ASCII art is the practice of arranging punctuation and symbols to create a picture, like the 'shrug' <span role="img" aria-label="a shrugging face made from symbols">¯\\\_(ツ)\_/¯</span> or drawings of animals.
 
-While sighted users see a picture, a screen reader reads the content in order, one character at a time. It cannot 'see' the image. Instead, the user hears a chaotic string of punctuation names: "Slash, backslash, underscore, vertical bar, colon..." It is noisy and blocks them from getting to your actual content.
+While sighted users see a picture, a screen reader reads the content in order, and reads many symbols out one by one, by name. It cannot 'see' the image. Instead, the user hears a chaotic string of punctuation names: "Slash, backslash, underscore, vertical bar, colon..." It is noisy and blocks them from getting to your actual content.
 
 Screen readers read many symbols and punctuation marks out by name. Grouping punctuation to make pictures creates a 'wall of noise' that is difficult to skip past.
 
@@ -293,7 +293,7 @@ You can still share these visuals, but you should change the format to be inclus
 #### Useful links
 
 - [How screen readers read special characters](https://www.elevenways.be/en/articles/screenreaders-special-characters)
-- [RNIB - Making social media accessible](https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/)
+- [RNIB: Making social media accessible](https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/)
 
 ### Assistive Technology (Beyond Screen Readers)
 
@@ -303,11 +303,11 @@ Screen readers aren’t the only tools disabled people use. Others include scree
 
 #### What is it for?
 
-Assistive Technology (AT) is any tool that helps people with disabilities use a computer. It's not just screen readers! Many users rely on other tools to navigate the web. Examples include:
+Assistive technology (AT) is any tool that helps people with disabilities use a computer. It's not just screen readers! Many users rely on other tools to navigate the web. Examples include:
 
-- Screen Magnifiers, for users with low vision to zoom in on parts of the screen
-- Switch Devices, for users with motor impairments to navigate using a single button or puff of air, which acts like pressing 'Tab' and 'Enter'
-- Voice Control, for users to speak commands like 'Click Submit' or 'Scroll down'
+- Screen magnifiers, for users with low vision to zoom in on parts of the screen
+- Switch devices, for users with motor impairments to navigate using a single button or puff of air, which acts like pressing 'Tab' and 'Enter'
+- Voice control, for users to speak commands like 'Click Submit' or 'Scroll down'
 
 Bad design (like tiny text, layouts that break when zoomed, or buttons that only work with a mouse) can block these users completely.
 
@@ -322,19 +322,19 @@ Make your designs compatible. It's simpler than you think and mostly means follo
 
 #### Useful links
 
-- [WebAIM - Introduction to Assistive Technology](https://webaim.org/intro/)
+- [WebAIM: Introduction to Web Accessibility](https://webaim.org/intro/)
 
 ### Basic Accessibility Testing
 
 #### In short
 
-You don’t need to be an expert to check your site. Try using only your keyboard, and zoom to 200% to check text still fits on the screen. Then run a free scanner, but remember that it only finds about 30% of problems.
+You don’t need to be an expert to check your site. Try using only your keyboard, and zoom to 200% to check text still fits on the screen. Then run a free scanner, but remember that it only finds some problems.
 
 #### What is it for?
 
 Testing makes sure that what gets built actually works for everyone. The goal is to never accidentally release a beautiful page that's completely broken for someone using a screen reader or a keyboard.
 
-While automated tools are useful, they can't find everything. They only catch about 30% of accessibility errors. An automated tool can check if a picture has an image description (alt text), but it can't tell you if the description actually makes sense. You still have to use your own judgement to check the rest.
+While automated tools are useful, they can't find everything. They only catch some accessibility errors (estimates range from about 30% to 57%). An automated tool can check if a picture has an image description (alt text), but it can't tell you if the description actually makes sense. You still have to use your own judgement to check the rest.
 
 #### How to support it
 
@@ -346,8 +346,8 @@ You don't need to be an expert to test your site. Try these three quick checks r
 
 #### Useful links
 
-- [World Wide Web Consortium (W3C) - Easy Checks (A first review of Web Accessibility)](https://www.w3.org/WAI/test-evaluate/preliminary/)
-- [WebAIM - Testing with a Keyboard](https://webaim.org/techniques/keyboard/)
+- [World Wide Web Consortium (W3C): Easy Checks (A first review of Web Accessibility)](https://www.w3.org/WAI/test-evaluate/preliminary/)
+- [WebAIM: Testing with a Keyboard](https://webaim.org/techniques/keyboard/)
 
 ### Breadcrumbs & Wayfinding
 
@@ -375,7 +375,7 @@ Hide visual separators (like `>` or `/`) from screen readers by wrapping them in
 
 #### Useful links
 
-- [Breadcrumbs for Accessibility: Examples & Best Practices](https://accessiblyapp.com/blog/breadcrumbs-accessibility/)
+- [Breadcrumb Pattern (W3C ARIA Authoring Practices Guide)](https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/)
 - [GOV.UK Design System: Breadcrumbs](https://design-system.service.gov.uk/components/breadcrumbs/)
 - [The Admin Bar: Accessible Breadcrumbs](https://theadminbar.com/accessibility-weekly/accessible-breadcrumbs/)
 
@@ -410,17 +410,54 @@ Accessible buttons help people who use a keyboard, a screen reader, voice contro
 - [NZ Government Web Accessibility Guide: Buttons for keyboard, mouse and touch](https://govtnz.github.io/web-a11y-guidance/wct/buttons/make-a-button-accessible/buttons-keyboard-mouse-and-touch-accessibility.html)
 - [W3C WAI: Button examples, from the ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/patterns/button/examples/button/)
 
+### Cancer & Digital Accessibility
+
+#### In short
+
+Cancer and its treatment can cause memory problems, painful hands, tiredness, and changes to sight or hearing. These can make websites and apps harder to use. Short journeys, saving progress, clear language, and large buttons all help.
+
+#### What is it for?
+
+Before you read: if you, or someone close to you, is having cancer treatment right now, this highlight isn’t meant to add to that. It’s here to help make things that work for you and the people you love. If you think it might upset you, you don’t have to read it.
+
+About 1 in 2 people in the UK will get cancer at some point in their life. Many people having treatment, or living after it, have lasting changes that affect how they use technology. You can’t always see these changes, and they don’t often come up when people talk about accessibility.
+
+Chemotherapy can cause ‘chemo brain’. This is a real condition that can cause memory problems, trouble focusing, and slower thinking.
+
+Treatment can damage the nerves in the hands and fingers. This can make using a touchscreen or mouse painful or hard. Tiredness, during and after treatment, can make long or complex tasks online hard to finish. Some treatments affect sight or hearing. Others cause pain that makes it hard to sit at a screen for long.
+
+These effects can last a short time, a long time, or for the rest of someone’s life. They’re different for everyone. Disabled people face many of the same barriers every day, so the same accessibility ideas help here too.
+
+#### How to support it
+
+These things all help:
+
+- Short journeys
+- A way to save progress and come back later
+- Clear, simple language
+- Large buttons and links that are easy to tap
+- Good colour contrast
+- Content that works with a keyboard or a screen reader
+
+They help people with cancer. They also help anyone using a website or app while dealing with something hard that others can’t see.
+
+#### Useful links
+
+- [Macmillan](https://www.macmillan.org.uk/)
+- [Chemo brain (Cancer Research UK)](https://www.cancerresearchuk.org/about-cancer/treatment/cancer-drugs/side-effects/chemo-brain)
+- [W3C Cognitive Accessibility Guidance](https://www.w3.org/TR/coga-usable/)
+
 ### Captions & Transcripts
 
 #### In short
 
-Captions show spoken words and sounds in time with a video. Transcripts are the full text of the audio, often for podcasts. Turn on captions in video and meeting tools, and check automatic transcripts before you share them.
+Captions show spoken words and sounds in time with a video. Transcripts are the full text of the audio, often for podcasts. Turn on captions in video and meeting tools, and check automatic transcripts before you share them. Captions are sometimes called subtitles, but subtitles usually only show speech, not sounds.
 
 #### What is it for?
 
 Captions are timed text that appears with a video to show spoken words, music, and sounds, helping viewers who are deaf or hard of hearing. Transcripts are full-text versions of the audio, not timed, and often used for audio-only content like podcasts. The main difference is that captions are timed to match the video, while transcripts are not.
 
-While subtitles (a form of captions) are now being used widely by younger generations, captions and transcripts are very important for users with accessibility needs. They are most important for:
+While many people use subtitles (a form of captions) every day, captions and transcripts are very important for users with accessibility needs. They are most important for:
 
 - Users with hearing impairments
 - Users with cognitive difficulties
@@ -430,9 +467,9 @@ While subtitles (a form of captions) are now being used widely by younger genera
 
 If your video is on YouTube, they have a helpful guide on [how to include captions in your videos](https://support.google.com/youtube/answer/2734796?hl=en-GB).
 
-In most video call tools, like Zoom, Microsoft Teams, and Google Meet, you can turn on captions in the meeting controls. They might be hidden under 'More'. If the meeting is recorded, many tools can also give you a transcript after the recording has finished.
+In most video call tools, for example Zoom, Microsoft Teams, and Google Meet, you can turn on captions in the meeting controls. They might be hidden under 'More'. If the meeting is recorded, many tools can also give you a transcript after the recording has finished.
 
-Creating transcripts can require a bit more work than captions. One straightforward method is to upload your video to a tool that makes automatic captions or transcripts, like YouTube, Microsoft Teams, or Slack. In Slack, you can send it to yourself. It will then take a little time to generate a transcript. You can then copy and paste that into a document of your choosing. Once it's in your document, watch the video back, reading through the transcript. Ensure it's all easy to read, remove any stray punctuation from natural pauses, and then share that transcript document alongside your video.
+Creating transcripts can require a bit more work than captions. One straightforward method is to upload your video to a tool that makes automatic captions or transcripts, for example YouTube or Microsoft Teams. It will then take a little time to generate a transcript. You can then copy and paste that into a document of your choosing. Once it's in your document, watch the video back, reading through the transcript. Ensure it's all easy to read, correct any wrong words or names, remove any stray punctuation from natural pauses, and then share that transcript document alongside your video.
 
 #### Useful links
 
@@ -445,13 +482,13 @@ Creating transcripts can require a bit more work than captions. One straightforw
 
 #### In short
 
-Moving slides are easy to miss and hard to control, especially without a mouse. Most people never look past the first slide anyway. Show the content in a list or grid instead, or never let slides move on their own.
+Moving slides are easy to miss and hard to control, especially without a mouse. Most people never look past the first slide anyway. Show the content in a list or grid instead, or never let slides move on their own. Carousels are also called slideshows or rotating banners.
 
 #### What is it for?
 
-A carousel is a sliding banner that automatically cycles through images or messages on a webpage, like a digital billboard. They are very common on websites, but they cause a lot of accessibility problems.
+A carousel is a sliding banner that shows images or messages one at a time on a web page, often moving on by itself, like a digital billboard. They are very common on websites, but they cause a lot of accessibility problems.
 
-When content moves on its own, people who read slowly or have difficulty focusing can miss it entirely. People who use special software to read screens aloud often cannot follow the content in the right order. And people who cannot use a mouse frequently have no way to control the carousel at all.
+When content moves on its own, people who read slowly or have difficulty focusing can miss it entirely. Screen reader users often cannot follow the content in the right order. And people who cannot use a mouse frequently have no way to control the carousel at all.
 
 There is also a simpler problem: research shows that most people ignore carousels and never click past the first slide. So anything important hidden in slide two or three is missed by almost everyone.
 
@@ -459,7 +496,7 @@ There is also a simpler problem: research shows that most people ignore carousel
 
 The best solution is often to not use a carousel. Showing content in a simple list or grid means everyone can see it, without any of the accessibility problems.
 
-When a carousel is truly needed, it should never move on its own without the user choosing to move it on. The controls need to be big, clear, and work with a keyboard as well as a mouse. And nothing important should only appear inside a carousel.
+When a carousel is truly needed, it shouldn’t move on its own. If it does, give it a clear pause button. The controls need to be big, clear, and work with a keyboard as well as a mouse. And nothing important should only appear inside a carousel.
 
 #### Useful links
 
@@ -467,11 +504,42 @@ When a carousel is truly needed, it should never move on its own without the use
 - [World Wide Web Consortium (W3C) Carousel Accessibility Tutorial](https://www.w3.org/WAI/tutorials/carousels/)
 - [SC 2.2.2: Pause, Stop, Hide (Level A)](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html)
 
+### Chronic Pain & Fibromyalgia
+
+#### In short
+
+Chronic pain lasts for months or years, and fibromyalgia is one of the most common types. It can make typing, using a mouse, and thinking clearly hard, and it’s often invisible. Short forms, clear language, and consistent layouts help. Chronic pain is also called persistent or long-term pain.
+
+#### What is it for?
+
+Chronic pain is pain that lasts for months or years, rather than the short-term pain you might feel from an injury. Fibromyalgia is one of the most common chronic pain conditions, causing widespread pain across the body, fatigue, and difficulty concentrating. This last symptom is sometimes called ‘brain fog’, where thinking clearly, remembering things, or staying focused becomes genuinely hard.
+
+These conditions are often invisible. Someone with fibromyalgia may look perfectly well but be managing significant pain and exhaustion at the same time as trying to use a website or app.
+
+Chronic pain can affect how someone interacts with technology in several ways. Pain in the hands or arms can make using a mouse or typing for long periods very difficult. Fatigue means people may need to complete tasks in short bursts rather than in one go. Brain fog makes complex, confusing, or inconsistent interfaces much harder to navigate.
+
+#### How to support it
+
+Many of the most helpful changes are good design practice for everyone.
+
+- Keeping forms and journeys short, or allowing people to save progress and return later, removes the pressure to complete everything at once
+- Clear, simple language reduces the mental effort needed to understand what to do next
+- Consistent navigation and predictable layouts mean users do not have to relearn the interface each time, which is tiring for anyone experiencing brain fog
+- Reducing unnecessary clicks and interactions means less physical strain for people with pain in their hands or arms
+
+Chronic pain and fibromyalgia fall under the Equality Act 2010 in the UK, meaning they can be considered a disability when they have a substantial and long-term effect on day-to-day activities. WCAG rules such as Consistent Navigation (3.2.3) and Error Prevention (3.3.4), and the W3C’s guidance on clear language, are directly relevant here.
+
+#### Useful links
+
+- [Fibromyalgia Action UK](https://www.fmauk.org/)
+- [W3C: Cognitive Accessibility Guidance](https://www.w3.org/TR/coga-usable/)
+- [Equality Act 2010: Definition of Disability](https://www.gov.uk/definition-of-disability-under-equality-act-2010)
+
 ### Colour Blindness
 
 #### In short
 
-Around 1 in 12 men and 1 in 200 women are colour blind. Red for error and green for success can look the same to some of them. Never rely on colour alone, and add a text label, icon, or pattern.
+Around 1 in 12 men and 1 in 200 women are colour blind. Red for error and green for success can look the same to some of them. Never rely on colour alone, and add a text label, icon, or pattern. Colour blindness is also called colour vision deficiency, and is spelt ‘color blindness’ in American English.
 
 #### What is it for?
 
@@ -491,9 +559,9 @@ To make your work accessible, never rely on colour alone. Always add a text labe
 
 #### Useful links
 
-- [Coblis - Color Blindness Simulator](https://www.color-blindness.com/coblis-color-blindness-simulator/)
+- [Coblis: Color Blindness Simulator](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [We are Colorblind](https://wearecolorblind.com/)
-- [World Wide Web Consortium (W3C) - Use of Color](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [World Wide Web Consortium (W3C): Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 
 ### Colour-blind Series: Protanopia
 
@@ -503,11 +571,11 @@ With protanopia, red can look very dark or almost black, and it’s hard to tell
 
 #### What is it for?
 
-Protanopia is a form of colour blindness that affects the ability to see red. People with protanopia cannot distinguish between red and green, and red tones can appear very dark or almost black. It's one of two types of colour blindness that belong to the 'red-green colour blind' group. The other, Deuteranopia, affects green-sensitive cells instead. Both cause difficulty telling red from green, but through different mechanisms.
+Protanopia is a form of colour blindness that affects the ability to see red. People with protanopia find it very hard to tell red and green apart, and red tones can appear very dark or almost black. It's one of two types of colour blindness that belong to the 'red-green colour blind' group. The other, deuteranopia, affects green-sensitive cells instead. Both cause difficulty telling red from green, but through different mechanisms.
 
 This matters in digital products, because colour is often used to share important information. A form that highlights errors in red, or a chart using red and green bars side by side, becomes very difficult to interpret. For someone with protanopia, that colour information disappears entirely, and the meaning goes with it.
 
-Protanopia is part of a broader family of colour vision deficiencies, and this Colour-blind Series looks at each of the main types, starting with protanopia. Each type affects a different part of the colour range, but they all teach the same lesson: never rely on colour alone to share something important.
+Protanopia is part of a broader family of colour vision deficiencies, and this Colour-blind Series looks at each of the main types. Each type affects a different part of the colour range, but they all teach the same lesson: never rely on colour alone to share something important.
 
 #### How to support it
 
@@ -519,7 +587,7 @@ The key principle is that colour should always be paired with another visual cue
 
 #### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)
 
@@ -547,7 +615,7 @@ The key principle is that colour should always be paired with another visual cue
 
 #### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)
 
@@ -555,7 +623,7 @@ The key principle is that colour should always be paired with another visual cue
 
 #### In short
 
-People with tritanopia find it hard to tell blue from green, or yellow from pink or red. It’s rare, but colours that are safe for red-green colour blindness can still cause problems. Never use colour alone, and add icons, labels, patterns, or words.
+People with tritanopia find it hard to tell blue from green, or yellow from pink or red. It’s rare, but colours that are safe for red-green colour blindness can still cause problems. Never use colour alone, and add icons, labels, patterns, or words. Tritanopia is also called blue-yellow colour blindness.
 
 #### What is it for?
 
@@ -575,7 +643,7 @@ The key principle is that colour should always be paired with another visual cue
 
 #### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)
 
@@ -583,13 +651,13 @@ The key principle is that colour should always be paired with another visual cue
 
 #### In short
 
-In this milder form of colour blindness, all three types of colour cell work, but one is weak. This makes some colours harder to tell apart, most often red and green. Always add icons, labels, patterns, or words so meaning isn’t shown by colour alone.
+In this milder form of colour blindness, all three types of colour cell work, but one is weak. This makes some colours harder to tell apart, most often red and green. Always add icons, labels, patterns, or words so meaning isn’t shown by colour alone. The types of anomalous trichromacy are protanomaly, deuteranomaly, and tritanomaly.
 
 #### What is it for?
 
-Earlier entries in this series covered full colour blindness, where one type of colour sensing cell is missing. Anomalous trichromacy is different. All three types of colour sensing cells are present, but one of them does not function as strongly as it should. The result is weakened rather than absent colour vision.
+Other pages in this series cover protanopia, deuteranopia, and tritanopia, where one type of colour sensing cell is missing. Anomalous trichromacy is different. All three types of colour sensing cells are present, but one of them does not function as strongly as it should. The result is weakened rather than absent colour vision.
 
-There are three types, each a milder counterpart to the full deficiencies covered earlier in the series:
+There are three types, each a milder form of the types covered on the other pages in this series:
 
 **Protanomaly** is a reduced sensitivity to red, making it harder to distinguish red from green or brown.
 
@@ -609,7 +677,7 @@ The key principle is that colour should always be paired with another visual cue
 
 #### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)
 
@@ -617,11 +685,11 @@ The key principle is that colour should always be paired with another visual cue
 
 #### In short
 
-A few people see no colour at all, only shades of grey. This is called achromatopsia, and it’s very rare. Anything shown only through colour will be missed, so always add icons, labels, patterns, or words.
+A few people see no colour at all, only shades of grey. This is called achromatopsia, and it’s very rare. Anything shown only through colour will be missed, so always add icons, labels, patterns, or words. Achromatopsia is also called total colour blindness.
 
 #### What is it for?
 
-Earlier entries in this series covered protanopia, deuteranopia, and tritanopia. These are the full loss of red, green, and blue colour vision. But colour blindness has a range, and there are other forms worth knowing about.
+Other pages in this series cover protanopia, deuteranopia, and tritanopia. These are the full loss of red, green, and blue colour vision. But colour blindness has a range, and there are other forms worth knowing about.
 
 Achromatopsia is complete colour blindness, meaning a person sees the world entirely in greyscale. It's very rare. People with it are often sensitive to light and cannot see fine detail clearly.
 
@@ -639,7 +707,7 @@ The key principle is that colour should always be paired with another visual cue
 
 #### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)
 
@@ -651,13 +719,13 @@ Low contrast, like light grey text on white, is hard for many people to read. Us
 
 #### What is it for?
 
-Websites, social media images, posters, billboards, and other outdoor advertising should have a good colour contrast between text and background colour. That includes links, icons, buttons, and any other information. An example of poor colour contrast is light grey text on a white background.
+Websites, social media images, posters, billboards, and other outdoor advertising should have a good colour contrast between text and background colour. That includes links, icons, buttons, and any other information. Icons and the edges of buttons and form fields need a contrast ratio of at least 3:1. An example of poor colour contrast is light grey text on a white background.
 
 It is useful for, but not limited to, the following people:
 
 - People with vision impairments
 - People with colour vision deficiency (also known as colour blindness)
-- Elderly people
+- Older people
 - People with cataracts
 - People in different lighting situations (for example, sun glare on a phone screen)
 
@@ -679,9 +747,9 @@ To use these, enter your background colour and foreground colour. You want to ma
 
 #### Useful links
 
-- [Colour contrast - Why does it matter?](https://accessibility.blog.gov.uk/2016/06/17/colour-contrast-why-does-it-matter/)
+- [Colour contrast: Why does it matter?](https://accessibility.blog.gov.uk/2016/06/17/colour-contrast-why-does-it-matter/)
 - [Accessible use of colour](https://www.reading.ac.uk/digital-accessibility/resources/accessible-use-of-colour)
-- [WCAG 2.1 - Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)
+- [WCAG 2.2: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 ### Consistency
 
@@ -711,20 +779,20 @@ Small inconsistencies that feel trivial to one person can be a significant barri
 
 #### Useful links
 
-- [Understanding SC 3.2.3: Consistent Navigation (Level AA)](https://www.w3.org/WAI/WCAG21/Understanding/consistent-navigation.html)
+- [Understanding SC 3.2.3: Consistent Navigation (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html)
 - [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/)
 
 ### Dark Mode
 
 #### In short
 
-Light text on a dark background helps some people, such as those who are sensitive to light. It can blur text for some people with astigmatism, so it isn’t right for everyone. Follow the device setting and add a switch to change it.
+Light text on a dark background helps some people, such as those who are sensitive to light. It can blur text for some people with astigmatism, so it isn’t right for everyone. Follow the device setting and add a switch to change it. Dark mode is also called dark theme or night mode.
 
 #### What is it for?
 
 Dark mode is a colour option that flips the user's view from the typical dark text on a light background to light text on a dark background. So instead of bright white screens, things look darker. It applies a separate, darker colour scheme to websites, apps, operating systems, and devices to tone down the brightness.
 
-In recent years, the adoption of dark mode has increased, with [many users preferring it over light mode across various operating systems](https://www.blogcadre.com/resources/how-many-people-use-dark-mode/).
+Dark mode is widely used, with [many users preferring it over light mode across various operating systems](https://www.blogcadre.com/resources/how-many-people-use-dark-mode/).
 
 However, dark mode isn't the all-encompassing accessibility fix that many people believe it to be. Let's take a look at the pros and cons of incorporating dark mode.
 
@@ -732,14 +800,14 @@ However, dark mode isn't the all-encompassing accessibility fix that many people
 
 1. Many people prefer dark mode (but not all)
 2. On OLED and AMOLED screens, pixels showing pure black are switched off. This saves battery and can be more eco-friendly
-3. It can enhance readability and reduce eye strain, especially in low-light conditions
+3. Some people find it more comfortable to read, especially in low light
 4. For users with light sensitivity or photophobia, it provides a gentler visual experience, allowing for better focus
 
 ##### Cons
 
 1. Some visually impaired users can find light mode more comfortable
 2. Some users with astigmatism may have issues with reading white text on a black background, as the edges can become blurred. This is similar to the issue caused by street lights when driving at night, and is called halation
-3. It can cause issues for users with certain types of colour blindness
+3. Some colour combinations can be harder to tell apart for users with certain types of colour blindness
 4. Lack of consistency across platforms. Email is especially complex, which can lead to a bad user experience
 
 #### How to support it
@@ -753,13 +821,45 @@ In emails, it's much more complex, as different email clients will render dark m
 - [Dark mode & accessibility myth](https://stephaniewalter.design/blog/dark-mode-accessibility-myth-debunked/)
 - [Inclusive Dark Mode: Designing Accessible Dark Themes For All Users](https://www.smashingmagazine.com/2025/04/inclusive-dark-mode-designing-accessible-dark-themes/)
 - [Pros and cons of using dark mode](https://accessibility.wayne.edu/news/pros-and-cons-of-using-dark-mode-62969)
-- [5 myths about dark mode - and the realities](https://builtin.com/articles/myths-realities-dark-mode-ui)
+- [5 myths about dark mode, and the realities](https://builtin.com/articles/myths-realities-dark-mode-ui)
+
+### Deafblindness
+
+#### In short
+
+Deafblindness means having both sight loss and hearing loss, and many deafblind people have some sight or hearing. Captions or a screen reader alone aren’t enough. Make content work with braille displays, let people zoom, and never share information in only one way. Deafblindness is also called dual sensory loss.
+
+#### What is it for?
+
+Deafblindness means having both sight loss and hearing loss. It doesn’t always mean someone can’t see or hear at all. Many deafblind people have some sight or hearing, but not enough to rely on either one alone.
+
+Over 450,000 people in the UK are deafblind. Having both makes many things much harder.
+
+Captions help many d/Deaf people. A screen reader, which reads the screen out loud, helps many blind people. But for someone who is deafblind, neither of these is enough on its own. They might use a braille display, which shows text as raised dots. Or they might make the screen bigger and use sound, or use other tools.
+
+This makes it one of the hardest things to design for. It’s also one of the least talked about.
+
+#### How to support it
+
+Many of the same ideas that help blind people and d/Deaf people still apply. But they need to work together.
+
+- Make content work with screen readers and braille displays. This means clear HTML structure, and alt text for every image that matters
+- Captions aren’t enough if someone can’t see the screen clearly. Text size, colour contrast, and zooming without breaking the layout all matter
+- Don’t share important information in only one way. If it’s only in audio, or only in an image, someone will miss it
+
+Under the Equality Act 2010, deafblindness usually counts as a disability. Many WCAG rules help, such as alt text, captions, and layouts that change to fit the screen. Meeting WCAG AA is a good starting point, but deafblind people may need more than that.
+
+#### Useful links
+
+- [Sense: About Deafblindness](https://www.sense.org.uk/information-and-advice/conditions/deafblindness/)
+- [Deafblind UK](https://deafblind.org.uk/)
+- [W3C: Diverse Abilities and Barriers](https://www.w3.org/WAI/people-use-web/abilities-barriers/)
 
 ### Device Orientation
 
 #### In short
 
-Not everyone can turn their screen, such as a wheelchair user with a tablet fixed in place. Websites and apps should work whether the screen is tall or wide, so never lock it in one direction.
+Not everyone can turn their screen, such as a wheelchair user with a tablet fixed in place. Websites and apps should work whether the screen is tall or wide, so don’t lock it in one direction unless that’s essential. Device orientation is also called screen orientation, which means portrait or landscape.
 
 #### What is it for?
 
@@ -771,20 +871,20 @@ For some people, turning their device is not an option. A person who uses a powe
 
 Websites and apps should work no matter how the screen is turned.
 
-Never use code that forces the screen to stay in just one direction.
+Don’t use code that forces the screen to stay in one direction, unless that’s essential, for example for a piano keyboard app.
 
 Build designs that stretch or stack neatly to fit the screen, whether it is tall or wide.
 
 #### Useful links
 
-- [World Wide Web Consortium (W3C) - Understanding Orientation](https://www.w3.org/WAI/WCAG21/Understanding/orientation.html)
+- [World Wide Web Consortium (W3C): Understanding Orientation](https://www.w3.org/WAI/WCAG22/Understanding/orientation.html)
 - [A11y Tip: Device Orientation](https://tab-able.co.uk/a11y-tip-device-orientation/)
 
 ### Error Messages & Validation
 
 #### In short
 
-Vague error messages, or fields that only turn red, can stop people finishing a form. Say exactly what’s wrong and how to fix it, and don’t rely on colour. Link each message to its field, and move focus to the first error.
+Vague error messages, or fields that only turn red, can stop people finishing a form. Say exactly what’s wrong and how to fix it, and don’t rely on colour. Link each message to its field, and move focus to the first error. Checking what someone has typed is also called form validation.
 
 #### What is it for?
 
@@ -800,26 +900,26 @@ This is a core design pattern, not a single tag. Support depends on using standa
 
 Errors need to be clear, visible, and announced.
 
-- Be specific. Don't say 'Invalid', instead say something like 'Please enter a valid email address (for example, `name@example.com`).'
-- Don't use colour alone, always add a text message, an accessible icon (like an `X`), or both, next to the field.
+- Be specific. Don't just say 'Invalid'. Say something like 'Enter an email address in the correct format, like `name@example.com`'.
+- Don't use colour alone. Always add a text message next to the field. You can add an icon (like an `X`) as well, but not instead of the text.
 - Connect the error. Use `aria-describedby` to programmatically link the input field to its error message. This tells screen readers to announce the error when the user focuses on that field
-- Manage Focus. When a form submission fails, ideally, move focus to the first field with an error. If that's not possible, move the focus to a summary of errors at the top of the form
+- Manage focus. When a form submission fails, ideally, move focus to the first field with an error. If that's not possible, move the focus to a summary of errors at the top of the form
 - Use `aria-invalid="true"`. Set this on the input field so assistive technology knows it has an error
 
 #### Useful links
 
-- [World Wide Web Consortium (W3C) WAI - Validating Input](https://www.w3.org/WAI/tutorials/forms/validation/)
-- [Level Access - Designer Tips: Creating Accessible Forms](https://www.levelaccess.com/blog/designer-tips-creating-accessible-forms/)
+- [World Wide Web Consortium (W3C) WAI: Validating Input](https://www.w3.org/WAI/tutorials/forms/validation/)
+- [Level Access: Designer Tips for Creating Accessible Forms](https://www.levelaccess.com/blog/designer-tips-creating-accessible-forms/)
 
 ### Flashing & Photosensitivity
 
 #### In short
 
-Fast flashing can cause seizures in people with epilepsy, and fast movement can make some people dizzy or sick. Never let anything flash more than 3 times a second. Add warnings, and don’t play videos automatically.
+Fast flashing can cause seizures in some people with epilepsy, and fast movement can make some people dizzy or sick. Never let anything flash more than 3 times a second. Add warnings, and don’t play videos automatically.
 
 #### What is it for?
 
-High-energy videos with strobing effects or rapid transitions can be physically dangerous. For people with epilepsy, if content flashes more than three times per second, it can trigger seizures. For people with vestibular disorders (inner-ear balance issues), intense motion like fast spinning or "shaky cam" can cause instant dizziness, sickness, and vertigo.
+High-energy videos with strobing effects or rapid transitions can be physically dangerous. For people with photosensitive epilepsy, content that flashes more than three times per second can trigger seizures. For people with vestibular disorders (inner-ear balance issues), intense motion like fast spinning or "shaky cam" can cause instant dizziness, sickness, and vertigo.
 
 #### How to support it
 
@@ -834,18 +934,18 @@ A lot of this is manual and relies on people adding warnings and making sure tha
 
 #### Useful links
 
-- [Epilepsy Society - Photosensitive Epilepsy](https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy)
+- [Epilepsy Society: Photosensitive Epilepsy](https://epilepsysociety.org.uk/about-epilepsy/epileptic-seizures/seizure-triggers/photosensitive-epilepsy)
 - [Designing Safer Web Animation For Motion Sensitivity](https://alistapart.com/article/designing-safer-web-animation-for-motion-sensitivity/)
 
 ### Focus States
 
 #### In short
 
-Keyboard users need to see which link, button, or field they’ve reached. Make the focus indicator visible, with a contrast of at least 3:1 against nearby colours. Don’t let sticky headers or other content hide it.
+Keyboard users need to see which link, button, or field they’ve reached. Make the focus indicator visible, with a contrast of at least 3:1 against nearby colours. Don’t let sticky headers or other content hide it. Focus states are also called focus indicators, focus rings, or focus outlines.
 
 #### What is it for?
 
-Focus states occur when an interactive element receives focus. Interactive elements include links, buttons, and input fields. You can focus on an element by clicking it (as long as the click doesn't take you somewhere else). You can also press the Tab key until the element is selected.
+Focus states occur when an interactive element receives focus. Interactive elements include links, buttons, and input fields. Clicking some elements, such as an input field, also gives them focus, but browsers often don't show a focus indicator after a mouse click. You can also press the Tab key until the element is selected.
 
 Focus states have their own requirements in Web Content Accessibility Guidelines (WCAG). The focus indicator must be visible. This is SC 2.4.7, at Level AA. It needs a contrast ratio of at least 3:1 against the colours next to it. This is SC 1.4.11, at Level AA. It must not be completely hidden by sticky headers, footers, or other content. This is SC 2.4.11, at Level AA, and is new in WCAG 2.2.
 
@@ -856,7 +956,7 @@ If you're building or designing a new component, make sure its focus state meets
 #### Useful links
 
 - [Understanding focus state styles](https://design-system.service.gov.uk/get-started/focus-states/)
-- [Wise - Focus states](https://wise.design/foundations/focus-states)
+- [Wise: Focus states](https://wise.design/foundations/focus-states)
 - [Focusing on focus states](https://iknowdavehouse.medium.com/focusing-on-focus-states-7c64089d805c)
 
 ### Focus Traps
@@ -873,7 +973,7 @@ A focus trap keeps keyboard focus inside one part of the page while it's open, s
 
 Only use a focus trap where it's needed, such as in a modal. Unwanted traps can be added by accident. Always test your pages using only the keyboard before any changes go live.
 
-If you really do want a focus trap, use a ready-made accessible component like a Modal. It handles the focus trap for you.
+If you really do want a focus trap, use a ready-made accessible modal component, such as one from your design system, or the HTML `<dialog>` element. It handles the focus trap for you.
 
 Note: It’s very important to understand that this highlight is about focus traps, not keyboard traps. A keyboard trap fails SC 2.1.2: No Keyboard Trap (Level A). That’s when you end up stuck somewhere, such as a modal, and you can’t get out of it without using a mouse!
 
@@ -903,9 +1003,9 @@ This section focuses on what to look for when choosing a font.
 
 Mirroring is when a reader mixes up two characters, because one looks like the other turned around. For example, someone might read a lowercase `b` as a `d`, or `6` as `9`. This means the word `bog` could be read as `dog`.
 
-Transposition is when letters seem to swap places. For people with dyslexia and other reading difficulties, this is often a bigger problem than mirroring. For example, someone might read “loin” as “lion”, or “lien” as “line”.
+Transposition is when letters seem to swap places. Some people with dyslexia and other reading difficulties experience this. For example, someone might read “loin” as “lion”, or “lien” as “line”.
 
-To help with mirroring and transposition, choose a font where characters like these look clearly different from each other:
+To help readers tell similar characters apart, choose a font where characters like these look clearly different from each other:
 
 - `q` `p`
 - `d` `b`
@@ -978,8 +1078,8 @@ An image description should explain why the image is there, not only what it sho
 
 While basic alt text just labels an image, good alt text explains its purpose. It helps people understand why an image is there, even if they can’t see it.
 
-- Delivers the exact message, data, or emotion the image is meant to convey
-- Provides an equivalent user experience instead of just following a rule
+- Shares the message, data, or feeling the image is meant to give
+- Gives people who can’t see the image the same information as everyone else
 - Prevents confusion caused by vague descriptions like ‘chart’ or ‘screenshot’
 - Focuses only on the details that matter to the surrounding text
 
@@ -990,12 +1090,12 @@ Supporting good alt text means moving past basic labels and focusing on the spec
 - Think about what information a user misses if the image fails to load
 - Tailor the text to match the specific context of the surrounding page
 - Avoid bad examples like ‘image.png’ or ‘graph’, which give the user no useful context
-- Use good examples like ‘Line graph showing a 20 per cent increase in app sign-ups this quarter’ to provide immediate value
+- Use good examples like ‘Line graph showing a 20 per cent increase in app sign-ups this quarter’ that say what matters straight away
 
 #### Useful links
 
 - [Write helpful Alt Text to describe images](https://accessibility.huit.harvard.edu/describe-content-images)
-- [Good Alt Text, Bad Alt Text — Making Your Content Perceivable](https://www.wcag.com/blog/good-alt-text-bad-alt-text-making-your-content-perceivable/)
+- [Good Alt Text, Bad Alt Text: Making Your Content Perceivable](https://www.wcag.com/blog/good-alt-text-bad-alt-text-making-your-content-perceivable/)
 - [What’s the alternative? How to write good alt text](https://design102.blog.gov.uk/2022/01/14/whats-the-alternative-how-to-write-good-alt-text/)
 
 ### Head Pointer
@@ -1006,7 +1106,7 @@ Mac computers let you move the pointer with your head instead of your hands. It 
 
 #### What is it for?
 
-Head pointer allows users with limited hand function to control a computer cursor using head movements and, in some cases, facial expressions. It's an accessibility feature available on macOS and can be enabled through System Settings.
+Head Pointer allows users with limited hand function to control a computer cursor using head movements and, in some cases, facial expressions. It's an accessibility feature available on macOS and can be enabled through System Settings.
 
 Head Pointer is especially important for the following people:
 
@@ -1017,7 +1117,7 @@ Head Pointer is especially important for the following people:
 
 #### How to use it
 
-As Head Pointer is so customisable, a full breakdown isn't possible here. However, the short version is that it can control your cursor by tracking your head movements, and it can use facial expressions to perform certain actions. For example, you can set it up to left-click when you stick your tongue out, or when you wink.
+As Head Pointer is so customisable, a full breakdown isn't possible here. However, the short version is that it can control your cursor by tracking your head movements, and it can use facial expressions to perform certain actions. For example, you can set it up to left-click when you stick your tongue out, or when you blink.
 
 Take a look at the links in the Useful links section, get it set up to your preferences, and try working with it for an hour.
 
@@ -1061,13 +1161,13 @@ Search engines can't see the page. They don't see visually; instead, they scan t
 - [How to: Accessible heading structure](https://www.a11yproject.com/posts/how-to-accessible-heading-structure/)
 - [Arizona State University: Accessible headings](https://accessibility.asu.edu/articles/headings)
 - [World Wide Web Consortium (W3C) WAI: Headings tutorial](https://www.w3.org/WAI/tutorials/page-structure/headings/)
-- [Home Office Design System: Headings](https://design.homeoffice.gov.uk/accessibility/headings)
+- [Home Office Design System: Headings](https://design.homeoffice.gov.uk/accessibility/page-structure/headings)
 
 ### Hover states
 
 #### In short
 
-When a mouse pointer moves over a link or button, its look can change. If extra content appears, it must stay visible while the pointer moves onto it. People must also be able to close it with the Escape key.
+When a mouse pointer moves over a link or button, its look can change. If extra content appears, it must stay visible while the pointer moves onto it. People must also be able to close it without moving the pointer, for example with the Escape key.
 
 #### What is it for?
 
@@ -1081,7 +1181,7 @@ If you're building or designing a new component, make sure it has hover states t
 
 #### Useful links
 
-- [A whole lot of bovver over hover: problems with content that shows on hover](https://vispero.com/resources/a-whole-lot-of-bovver-over-hover/)
+- [Understanding SC 1.4.13: Content on Hover or Focus](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html)
 - [Accessible button design](https://www.horlix.com/accessible-button-design/)
 - [Hover Actions and Accessibility: Addressing a Common WCAG Violation](https://www.boia.org/blog/hover-actions-and-accessibility-addressing-a-common-wcag-violation)
 
@@ -1108,7 +1208,7 @@ This is a communication practice, not a technical feature. It is fully supported
 
 To ensure your language is inclusive, you must be conscious, precise, and empathetic in your word choices.
 
-Use person-first language (for example, 'a person with vision loss') unless a group or individual expresses a preference for identity-first language (for example, 'an autistic person'). If you're not sure, person-first is often a safer starting point. The Deaf community generally prefers identity-first language (for example, 'Deaf people').
+Use the language a person or group prefers. Some prefer person-first language (for example, 'a person with vision loss'), and others prefer identity-first language (for example, 'an autistic person'). If you're not sure, ask. In the UK, 'disabled people' is usually preferred. The Deaf community generally prefers identity-first language (for example, 'Deaf people').
 
 Avoid ableist metaphors. Instead of 'that idea is lame', say 'that idea is underdeveloped'. Instead of 'fell on deaf ears', say 'the feedback was ignored'.
 
@@ -1126,7 +1226,7 @@ Be specific and clear. Avoid jargon and write in plain language. Clearly describ
 
 #### In short
 
-Not everyone uses a mouse, and some people only use a keyboard. Make sure every button and link works with the keyboard alone. Press Tab to move through the page, and check you can always see where you are.
+Not everyone uses a mouse, and some people only use a keyboard. Make sure every button and link works with the keyboard alone. Press Tab to move through the page, and check you can always see where you are. Using only a keyboard is also called keyboard navigation, and making a site work this way is called keyboard accessibility.
 
 #### What is it for?
 
@@ -1181,7 +1281,7 @@ It is supported universally. All browsers understand standard HTML tags automati
 The best way is to use semantic HTML (standard HTML tags). When you use the right tag, the landmark or role is added for you automatically.
 
 - Landmarks: Use `<nav>` for menus and `<main>` for your main content.
-- Roles: Use `<button>` for buttons and `<a>` for links.
+- Roles: Use `<button>` for buttons and `<a href>` for links.
 
 ##### Making a plain box act like a button
 
@@ -1192,7 +1292,7 @@ You can use code to force a plain box (`<div>`) to act like a `<button>`, but it
 
 #### Useful links
 
-- [CSS Tricks - Why, How, and When to Use Semantic HTML and Accessible Rich Internet Applications (ARIA)](https://css-tricks.com/why-how-and-when-to-use-semantic-html-and-aria/)
+- [CSS Tricks: Why, How, and When to Use Semantic HTML and Accessible Rich Internet Applications (ARIA)](https://css-tricks.com/why-how-and-when-to-use-semantic-html-and-aria/)
 - [HTML Semantics and Accessibility Cheat Sheet](https://webaim.org/resources/htmlcheatsheet/)
 - [How to Improve Web Accessibility with Landmarks](https://www.freecodecamp.org/news/improve-web-accessibility-with-landmarks/)
 
@@ -1247,8 +1347,8 @@ Start with an inclusive meeting invite, such as this [inclusive meeting invite t
 Some other things you can consider are:
 
 - Give a short visual description of yourself for anyone who might be visually impaired. This is especially important for any meetings that will be recorded for future use
-- Let everyone know your pronouns (you can also add them to your display name)
-- Shorten your meetings by 5-10 minutes, to avoid anyone having no gaps between meetings
+- If you’re comfortable, let everyone know your pronouns (you can also add them to your display name)
+- Shorten your meetings by 5 to 10 minutes, so everyone has a break between meetings
 - Allow for people to move, doodle, fidget, or stand during the meeting
 - Let your attendees know that they can turn on closed captions or the meeting transcript (this is often hidden under 'More' in the meeting controls)
 - Include breaks for meetings longer than an hour
@@ -1263,7 +1363,7 @@ Some other things you can consider are:
 
 #### In short
 
-A modal is a pop-up that shows extra information when someone chooses to open it. Move keyboard focus into it, and return focus to where it was when it closes. The HTML dialog element does a lot of this for you.
+A modal is a pop-up that shows extra information when someone chooses to open it. Move keyboard focus into it, and return focus to where it was when it closes. The HTML dialog element does a lot of this for you. Modals are also called dialogs or pop-up windows.
 
 #### What is it for?
 
@@ -1271,11 +1371,11 @@ Modals are manually triggered pop-ups that provide extra information. For exampl
 
 Modals make it possible to include all the required information on a page, without presenting users with a giant page full of text. It means they can choose when to view more information about certain things. Modals can also be used for filtering and sorting options, allowing those to take up less space too.
 
-Modals are very useful for (but not limited to):
+Well-built modals can help many people, including:
 
 - People with cognitive impairments
 - People with ADHD
-- People with autism
+- Autistic people
 - Screen reader users
 
 [Browser support for the dialog element (Can I use)](https://caniuse.com/dialog): Internet Explorer, Opera Mini, and KaiOS don't support it, though those aren't widely used.
@@ -1289,17 +1389,17 @@ In general, modals can be tricky to build accessibly. Important considerations i
 - Let users close it with the Escape key as well as a visible close button
 - When it closes, return focus to the element that opened it
 
-The built-in HTML `<dialog>` element does much of this for you. Use it, or an accessible modal component from your design system, rather than building your own.
+The built-in HTML `<dialog>` element, opened with `showModal()`, does much of this for you. Use it, or an accessible modal component from your design system, rather than building your own.
 
 #### Useful links
 
-- [Accessibility Essentials - Modals](https://martijnhols.nl/blog/accessibility-essentials-every-front-end-developer-should-know#modals)
+- [Accessibility Essentials: Modals](https://martijnhols.nl/blog/accessibility-essentials-every-front-end-developer-should-know#modals)
 
 ### Neurodiversity & Inclusive Design
 
 #### In short
 
-Everyone’s brain works differently, including people with autism, ADHD, or dyslexia. Clear, calm design that works the same way each time helps them. Use plain words, keep layouts the same, and don’t play videos by themselves.
+Everyone’s brain works differently, including autistic people and people with ADHD or dyslexia. Clear, calm design that works the same way each time helps them. Use plain words, keep layouts the same, and don’t play videos by themselves.
 
 #### What is it for?
 
@@ -1339,21 +1439,53 @@ Made-up people, called personas, help you check your work for accessibility. You
 
 #### What is it for?
 
-Essentially, Personas are fake people. Their lives, issues, and accessibility requirements allow you to role-play as that person while you test for accessibility. This brings a human side to accessibility testing. They aren't real, but real people live with the same conditions and needs.
+Essentially, personas are made-up people. Their lives, issues, and accessibility requirements allow you to role-play as that person while you test for accessibility. This brings a human side to accessibility testing. They aren't real, but real people live with the same conditions and needs.
 
 #### How to support it
 
-Start by going to the [HMRC Personas website](https://personas-prototype.herokuapp.com/), and run through each of their Personas, attempting the tasks that are set. Once you've done that, take what you've learnt and the methods that you've used, and use them to test your own work for good accessibility practices.
+Start by going to the [HMRC Personas website](https://personas-prototype.herokuapp.com/), and run through each of their personas, attempting the tasks that are set. Once you've done that, take what you've learnt and the methods that you've used, and use them to test your own work for good accessibility practices.
 
 #### Useful links
 
 - [HMRC Personas](https://personas-prototype.herokuapp.com/)
 
+### Plain Language
+
+#### In short
+
+Plain language is writing that’s clear and easy to understand the first time. It helps people with dyslexia, people with learning disabilities, and people reading in a second language. It helps everyone else too. Use short sentences, everyday words, and active voice. Plain language is also called plain English.
+
+#### What is it for?
+
+Plain language is writing that’s clear, simple, and easy to understand the first time you read it. It isn’t about talking down to people. It’s about saving the reader time, and making sure they understand.
+
+Plain language matters a lot for accessibility. It helps people with dyslexia, people with learning disabilities or memory problems, and people reading in a second language. But it helps everyone else too. Research shows that even experts prefer clear, simple writing.
+
+On websites and apps, unclear words stop people. A confusing error message can leave someone stuck. A form with unclear labels gets filled in wrong. Terms and conditions full of legal words don’t get read. This isn’t just annoying. It can stop someone doing something important.
+
+#### How to support it
+
+Some simple things make a big difference:
+
+- Use short sentences
+- Use everyday words, not technical ones
+- Use active voice. For example, write ‘click the button’, not ‘the button should be clicked’
+- Explain abbreviations, or don’t use them
+- Get to the point quickly, as many people won’t read to the end
+
+WCAG has a rule about this, 3.1.5 Reading Level. It’s at Level AAA, the highest level. It says that if text needs more reading skill than about 9 years of school gives, you should also give a simpler version, or extra help such as a summary or pictures.
+
+#### Useful links
+
+- [Plain English Campaign](https://www.plainenglish.co.uk/)
+- [WCAG 3.1.5: Reading Level](https://www.w3.org/WAI/WCAG22/Understanding/reading-level.html)
+- [Hemingway App: free plain language checker](https://hemingwayapp.com/)
+
 ### Prefers-reduced-motion
 
 #### In short
 
-Moving parts on a website can be hard for people with ADHD, motion sickness, or balance problems. People can turn on a setting to reduce motion on their device. Use the `prefers-reduced-motion` CSS feature so motion only plays when they haven’t asked for less.
+Moving parts on a website can be hard for people with ADHD, motion sickness, or balance problems. People can turn on a setting to reduce motion on their device. Use the `prefers-reduced-motion` CSS feature so motion only plays when they haven’t asked for less. The setting is called ‘Reduce motion’ on Apple devices.
 
 #### What is it for?
 
@@ -1367,13 +1499,13 @@ While it's best not to use any motion that autoplays, sometimes it's unavoidable
 
 Reducing motion can have other benefits too, such as saving battery life and data on mobile devices.
 
-Many new operating systems allow you to choose to reduce the motion that you see on websites (at least, on websites where they've used the `prefers-reduced-motion` media query).
+Most operating systems let you choose to reduce the motion that you see on websites (at least, on websites where they've used the `prefers-reduced-motion` media query).
 
-If you're on a Mac, go to System Settings, then Accessibility, then Display, and turn Reduce motion on or off.
+If you're on a Mac, go to System Settings, then Accessibility, then Motion, and turn Reduce motion on or off. On older versions of macOS, it’s under Display instead of Motion.
 
 If you're on Windows, go to Settings, then Accessibility, then Visual effects, and turn Animation effects on or off.
 
-See [browser support for prefers-reduced-motion (Can I use)](https://caniuse.com/?search=prefers-reduced-motion).
+See [browser support for prefers-reduced-motion (Can I use)](https://caniuse.com/prefers-reduced-motion).
 
 #### How to support it
 
@@ -1408,9 +1540,9 @@ This is the recommended way, because browsers that don't support the `prefers-re
 
 #### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 2.2 Techniques - Using the CSS prefers-reduced-motion query to prevent motion](https://www.w3.org/WAI/WCAG22/Techniques/css/C39)
+- [Web Content Accessibility Guidelines (WCAG) 2.2 Techniques: Using the CSS prefers-reduced-motion query to prevent motion](https://www.w3.org/WAI/WCAG22/Techniques/css/C39)
 - [Respecting users' motion preferences](https://www.smashingmagazine.com/2021/10/respecting-users-motion-preferences/)
-- [MDN - prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion)
+- [MDN: prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion)
 
 ### Presentations
 
@@ -1429,7 +1561,7 @@ There are several things you can do to make presentations more accessible. Many 
 Here are a few suggestions:
 
 - Attach your slides to the meeting invite, so everyone can see the slides in advance. This means that anyone who uses a screen reader can get the information. Anyone who learns better by reading than by listening can also take the time to read it.
-- Include alt text on all images in your slides. In PowerPoint, right-click the image, choose 'View Alt Text', then type your alt text. In Google Slides, click the image, click the paintbrush icon that appears (if you hover over it, it'll say 'Format options'), then add alt text in the 'Alt text' section.
+- Include alt text on all images in your slides. In PowerPoint, right-click the image, choose 'View Alt Text', then type your alt text. In Google Slides, right-click the image, choose 'Alt text', then type your alt text.
 - Consider your font. Make sure it's at least 18pt in size, and use a sans serif font (Atkinson Hyperlegible Next is a good example).
 - Use left-aligned text, as it's easier to read for the majority of people.
 - Don't use images of text. If you can't avoid it (like a company logo), make sure you add alt text to it.
@@ -1485,7 +1617,7 @@ If you can avoid using a QR code, you should. Here are a few alternatives:
 - [What is an Accessible QR (AQR) code?](https://www.zappar.com/zapvision/accessible-qr-codes/)
 - [Making QR codes more accessible](https://www.accessibility.com/blog/making-qr-codes-more-accessible-and-improving-business-accessibility)
 - [Are QR Codes Accessible for People with Disabilities?](https://www.boia.org/blog/are-qr-codes-accessible-for-people-with-disabilities)
-- [Accessible QR Codes – The Ultimate Guide](https://axesslab.com/qr-codes/)
+- [Accessible QR Codes: The Ultimate Guide](https://axesslab.com/qr-codes/)
 
 ### Screen reader only styling
 
@@ -1495,7 +1627,7 @@ Some text should be hidden on screen but still read out by screen readers. For e
 
 #### What is it for?
 
-Screen reader only styling ensures that everyone who uses a website can access the important information it contains. In most cases, this is achieved with semantics, alt text, and aria labels. However, in some cases, something should only be 'seen' by screen readers.
+Screen reader only styling ensures that everyone who uses a website can access the important information it contains. In most cases, semantic HTML, alt text, and ARIA labels do this. However, sometimes text should only be read out by screen readers.
 
 For instance, a blog page might have several 'Read more' links. Sighted users can see which article each link is for, but a screen reader user moving from link to link would only hear 'Read more, Read more, Read more'. You can add extra words to each link, such as 'about accessible meetings', that are hidden visually but still read out by screen readers.
 
@@ -1506,7 +1638,7 @@ You can add the following to your CSS, LESS, SASS, or any other CSS-based stylin
 ```css
 .sr-only {
   border: 0;
-  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
   height: 0.0625rem;
   margin: -0.0625rem;
   overflow: hidden;
@@ -1517,12 +1649,12 @@ You can add the following to your CSS, LESS, SASS, or any other CSS-based stylin
 }
 ```
 
-When you're using things like `display: none;`, consider whether a screen reader user would benefit from the thing you're hiding. That's a great time to use this styling!
+When you're using things like `display: none;`, consider whether a screen reader user would benefit from the thing you're hiding. If they would, use this styling instead.
 
 #### Useful links
 
-- [WebAIM - Invisible content](https://webaim.org/techniques/css/invisiblecontent/#offscreen)
-- [CSS Tricks - Inclusively Hidden](https://css-tricks.com/inclusively-hidden/)
+- [WebAIM: Invisible content](https://webaim.org/techniques/css/invisiblecontent/#offscreen)
+- [CSS Tricks: Inclusively Hidden](https://css-tricks.com/inclusively-hidden/)
 
 ### Screen Readers
 
@@ -1532,7 +1664,7 @@ Software called a screen reader reads content out loud for people who can’t se
 
 #### What is it for?
 
-Screen readers are pieces of software that announce content audibly. This allows a computer to read text, images, icons, and much more. Some screen readers are available for free, either pre-installed as part of your operating system or available for download from websites. Screen readers are used if someone does not have enough vision to be able to view content from a screen.
+Screen readers are pieces of software that announce content audibly. They read out text, and describe images, icons, and much more. Some screen readers are available for free, either pre-installed as part of your operating system or available for download from websites. Screen readers are used if someone does not have enough vision to be able to view content from a screen.
 
 Screen readers matter to everyone, but especially to the following people:
 
@@ -1567,26 +1699,60 @@ Check for accessibility at the start of a project, not at the end. Problems foun
 
 #### What is it for?
 
-Imagine baking a cake, pulling it out of the oven, and realising you forgot the sugar. Trying to add sugar to a fully baked cake is messy, stressful, and ruins the cake! It's much easier to just add the sugar at the beginning.
+Imagine baking a cake, pulling it out of the oven, and realising you forgot the sugar. Trying to add sugar to a fully baked cake is messy and stressful, and it can ruin the cake. It's much easier to just add the sugar at the beginning.
 
-In technology, the timeline goes from left to right (Plan, then Design, then Build, then Production). Shifting left means moving accessibility checks to the very beginning of the project (the left side), instead of waiting until the end to test it. Finding an accessibility bug during the design phase is very cheap and fast to fix. Finding it right before the website goes live is expensive and frustrating!
+In technology, the timeline goes from left to right (Plan, then Design, then Build, then Production). Shifting left means moving accessibility checks to the very beginning of the project (the left side), instead of waiting until the end to test it. Finding an accessibility bug during the design phase is very cheap and fast to fix. Finding it just before the website goes live is expensive and frustrating.
 
 Shifting left is a team habit, built by teams talking to each other and asking questions early. No special software is needed.
 
 #### How to support it
 
-Everyone on the team plays a part right from the start! Here are some examples of how different roles can shift left:
+Everyone on the team plays a part from the start. Here are some examples of how different roles can shift left:
 
-- Designers can check colour contrast and plan out where keyboard focus will go before sending pictures to the developers.
-- Developers can plan out which Semantic HTML tags to use before writing any complex code.
-- Product Managers can make sure accessibility is listed as a requirement for the feature to count as finished.
+- Designers can check colour contrast and plan out where keyboard focus will go before handing designs to developers.
+- Developers can plan out which semantic HTML tags to use before writing any complex code.
+- Product managers can make sure accessibility is listed as a requirement for the feature to count as finished.
 
-Shifting left can sometimes feel like it slows a project down at the very beginning because you are doing more planning and having more meetings. However, this early planning saves a lot of time and money at the end, because you never have to tear down and rebuild a 'baked cake'!
+Shifting left can sometimes feel like it slows a project down at the very beginning because you are doing more planning and having more meetings. However, this early planning saves a lot of time and money at the end, because you don't have to redo finished work.
 
 #### Useful links
 
 - [Deque: Shift Left Accessibility Testing](https://www.deque.com/shift-left-testing-solutions/)
 - [Shift-left accessibility: Embedding inclusion early in agile projects](https://www.iapm.net/en/blog/shift-left-accessibility/)
+
+### Skip Links
+
+#### In short
+
+A skip link lets keyboard users jump straight to the main content of a page. It appears at the top of the page when you press Tab. It saves people from going through every menu link on every page. Skip links are also called skip navigation links.
+
+#### What is it for?
+
+A skip link is a link at the very top of a page. It’s hidden until you press the Tab key. It lets keyboard users jump straight to the main content, past the menu.
+
+On most websites, the menu has lots of links. Without a skip link, a keyboard user has to tab through every one of them, on every page they visit.
+
+For someone who can’t use a mouse, and only uses a keyboard, this isn’t a small problem. It’s tiring and slow. A skip link lets them jump past the menu in one step. Skip links can help screen reader users too.
+
+Most people will never see a skip link, because it only appears when using a keyboard. That’s fine. It’s there for the people who need it, and stays out of the way for everyone else.
+
+#### How to support it
+
+Skip links are one of the simplest accessibility fixes a developer can make. They’re often just a few lines of code. But they’re often missing, or don’t work.
+
+To make a good skip link:
+
+- Make it the first link on the page
+- Make it appear when it gets keyboard focus, not stay hidden all the time
+- Make it move focus to the main content
+- Test it by pressing Tab as soon as the page loads
+
+A skip link is one way to meet WCAG 2.4.1 Bypass Blocks. This is a Level A rule, the most basic level.
+
+#### Useful links
+
+- [WebAIM: Skip Navigation Links](https://webaim.org/techniques/skipnav/)
+- [WCAG 2.4.1: Bypass Blocks](https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html)
 
 ### Social Media: Alt Text
 
@@ -1599,19 +1765,19 @@ Images on social media are often the main point of a post. Add a text descriptio
 On social media, images often hold the core message or punchline. Alt text ensures that context isn't lost for anyone by serving a few vital purposes:
 
 - Allows screen readers to describe the visual content to visually impaired users
-- Displays text descriptions when poor signal or low data prevents images from loading
+- Can show a text description in some apps and browsers when poor signal or low data stops images from loading
 - Helps users with cognitive disabilities better understand complex graphics or memes
-- Boosts discoverability by helping platform algorithms understand and index your posts
+- Helps everyone understand images that are small, unclear, or busy
 
 #### How to support it
 
 On LinkedIn, add the image and click ‘ALT’ at the bottom right.
 
-On Facebook, add the image, open its menu (the button with three dots), and select ‘Edit alt text’.
+On Facebook, add the image, select ‘Edit’ on the photo, then choose ‘Alternative text’.
 
-On X (Twitter), add the image and click the ‘ALT’ box at the bottom.
+On X (Twitter), add the image, then select ‘Add description’ on the website, or ‘+ALT’ in the app.
 
-In workplace chat tools like Slack, upload the image, click ‘Edit file details’ in the top left, and enter your text in the description box.
+In workplace chat tools, the steps vary. For example, in Slack, upload the image, click ‘Edit file details’ in the top left, and enter your text in the description box.
 
 #### Useful links
 
@@ -1623,7 +1789,7 @@ In workplace chat tools like Slack, upload the image, click ‘Edit file details
 
 #### In short
 
-Fancy text from font generator websites isn’t a real font. Screen readers read out each letter as a maths symbol, so the message makes no sense. Use the app’s normal font for your name, profile, and posts.
+Fancy text from font generator websites isn’t a real font. Screen readers may read out each letter as a maths symbol, or skip it completely, so the message makes no sense. Use the app’s normal font for your name, profile, and posts. This fancy text is sometimes called fake fonts or Unicode fonts.
 
 #### What is it for?
 
@@ -1636,7 +1802,7 @@ When a screen reader encounters this text, it does not read the word. It reads t
 The kindest thing you can do is avoid these generators entirely for your display name, profile description, and post text.
 
 - Use the default keyboard font provided by the platform. This ensures your text is readable and searchable.
-- Since you cannot use bold or italics on most apps, highlight key words by capitalising only the first letter (for example, 'this is Really important') instead. Avoid writing whole words in capital letters, as they're harder to read.
+- Since most apps don't let you use bold or italics, show what's important through your words, for example by putting the key point first. Avoid writing whole words in capital letters, as they're harder to read.
 
 #### Useful links
 
@@ -1650,7 +1816,7 @@ Screen readers read out the full name of every emoji, such as ‘Clapping hands�
 
 #### What is it for?
 
-Emojis add personality and tone to messages, but for a screen reader user, they are read aloud as literal text descriptions. For example, a simple smiley face is read out as 'Smiling face with open mouth'.
+Emojis add personality and tone to messages, but for a screen reader user, they are read aloud as literal text descriptions. For example, a simple smiley face may be read out as 'Grinning face with big eyes'.
 
 When emojis are used excessively or incorrectly, this feature can become overwhelming. If you string ten 'Clapping hands' emojis together, the user has to listen to the phrase 'Clapping hands' repeated ten times in a row. Similarly, if you use an emoji as a bullet point, the user hears the emoji name before every single item on the list, which distracts from the actual content.
 
@@ -1666,7 +1832,7 @@ To keep your content fun but readable, follow these best practices:
 #### Useful links
 
 - [Emojipedia](https://emojipedia.org/)
-- [Accessible Social - Emoji](https://www.accessible-social.com/copy-and-formatting/emoji)
+- [Accessible Social: Emoji](https://www.accessible-social.com/copy-and-formatting/emoji)
 - [The Good, The Bad, And The Ugly: Emojis and Accessibility](https://aaardvarkaccessibility.com/the-good-the-bad-and-the-ugly-emojis-and-accessibility/)
 
 ### Social Media: Hashtags
@@ -1697,14 +1863,14 @@ Additionally, placing hashtags in the middle of a sentence can disrupt the readi
 #### Useful links
 
 - [Accessible Social](https://accessible-social.com/)
-- [RNIB - How to make your social media accessible](https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/)
-- [Hootsuite - Inclusive Design for Social Media](https://blog.hootsuite.com/social-media-accessibility/)
+- [RNIB: How to make your social media accessible](https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/)
+- [Hootsuite: Inclusive Design for Social Media](https://blog.hootsuite.com/social-media-accessibility/)
 
 ### Tap Targets
 
 #### In short
 
-Buttons and links need to be big enough to press without touching something else by mistake. This helps people with shaky hands, or using a phone on a bus or train. Aim for at least 48 by 48 pixels, with a gap of 8 pixels between them.
+Buttons and links need to be big enough to press without touching something else by mistake. This helps people with shaky hands, or using a phone on a bus or train. Aim for at least 48 by 48 pixels, with a gap of 8 pixels between them. Tap targets are also called touch targets, and their size is called target size.
 
 #### What is it for?
 
@@ -1724,7 +1890,7 @@ You don't need any special code for this. Just make sure your tap targets are la
 
 #### How to support it
 
-Web Content Accessibility Guidelines (WCAG) 2.2 requires tap targets to be at least 24 by 24 CSS pixels at Level AA, unless there's enough space around them. This is SC 2.5.8 Target Size (Minimum). At Level AAA, they must be at least 44 by 44 CSS pixels. This is SC 2.5.5 Target Size (Enhanced). These sizes mean that a user's finger pressing on one tap target does not touch another tap target by mistake.
+Web Content Accessibility Guidelines (WCAG) 2.2 requires tap targets to be at least 24 by 24 CSS pixels at Level AA, unless there's enough space around them. This is SC 2.5.8 Target Size (Minimum). At Level AAA, they must be at least 44 by 44 CSS pixels. This is SC 2.5.5 Target Size (Enhanced). These sizes make it less likely that a user's finger touches another tap target by mistake.
 
 _Note:_ `px` _means_ `pixels`
 
@@ -1745,7 +1911,7 @@ button {
 An icon inside a link may only be 24 by 24 pixels. You can add padding to the link to bring the tap target size up to 48 by 48 pixels.
 
 ```
-a {
+.icon-link {
     display: inline-block;
     margin: 8px;
     padding: 12px;
@@ -1770,7 +1936,7 @@ People often link accessibility with permanent disabilities. For example, someon
 
 A temporary disability will go away over time, like a broken arm or an eye infection that makes screens painful to look at.
 
-A situational disability is when your surroundings create the same barriers as a disability, even though nothing is wrong with your body. Trying to read a phone in bright sunlight makes even a clear, high-contrast screen almost impossible to see. Being in a loud pub makes it nearly impossible to follow any audio content without captions.
+A situational disability is when your surroundings create the same barriers as a disability, even if you don't have an impairment. Trying to read a phone in bright sunlight makes even a clear, high-contrast screen almost impossible to see. Being in a loud pub makes it nearly impossible to follow any audio content without captions.
 
 Designing for accessibility doesn't just help disabled people, who make up around 1 in 4 people in the UK. It improves the experience for everyone because at some point in their lives, most people will find themselves in one of these situations.
 
@@ -1782,7 +1948,7 @@ Thinking beyond permanent disability helps you design for many more people. Desi
 
 - Designers can ask 'what if someone is doing this in harsh sunlight?' when checking colour contrast. This helps someone with low vision just as much as someone on a sunny day.
 - Developers can add captions to all video content. Essential for someone who is d/Deaf, but also useful for anyone watching without headphones.
-- Product Managers can include situational scenarios in user stories, like 'a user completing this task while commuting', so real-world constraints are considered from the start.
+- Product managers can include situational scenarios in user stories, like 'a user completing this task while commuting', so real-world constraints are considered from the start.
 
 The more teams think this way, the harder it becomes to see accessibility as a niche concern. Designing for someone holding a baby also means designing for someone with a broken arm, and for someone with a permanent upper limb disability. One solution, three problems solved.
 
@@ -1813,8 +1979,8 @@ It needs 2 steps, because a short description is not enough:
 
 #### Useful links
 
-- [WAI - Complex Images](https://www.w3.org/WAI/tutorials/images/complex/)
-- [WebAIM - Accessible Images](https://webaim.org/techniques/images/)
+- [WAI: Complex Images](https://www.w3.org/WAI/tutorials/images/complex/)
+- [WebAIM: Accessible Images](https://webaim.org/techniques/images/)
 
 ### Time Limits
 
@@ -1824,7 +1990,7 @@ A time limit on a form or payment page can cause stress and stop people finishin
 
 #### What is it for?
 
-Time limits refer to when a page sets a time limit on doing a certain action. This is often seen while filling in forms, or whilst making a purchase. When using time limits, allow sufficient time for users to complete tasks, read content, or interact with digital interfaces.
+Some pages give you a set amount of time to do something. This is often seen while filling in forms, or while making a purchase. When using time limits, allow sufficient time for users to complete tasks, read content, or interact with digital interfaces.
 
 To make time limits accessible, Web Content Accessibility Guidelines (WCAG) 2.2 has a Level A requirement. This is SC 2.2.1 Timing Adjustable. Users must be able to do at least one of these things:
 
@@ -1844,12 +2010,12 @@ Time limit considerations are most important for:
 
 #### How to support it
 
-Ensure that any time limits you use can be manually extended. Also ensure that the implementation of those time limits isn't done in a scary or anxiety-inducing manner.
+Make sure people can turn off, adjust, or extend any time limit you use. Also ensure that the implementation of those time limits isn't done in a scary or anxiety-inducing manner.
 
 #### Useful links
 
 - [Access Guide: Time limits](https://www.accessguide.io/guide/time-limits)
-- [Understanding SC 2.2.1: Timing Adjustable](https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html)
+- [Understanding SC 2.2.1: Timing Adjustable](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html)
 - [Web Accessibility Tips: Give People Enough Time](https://www.boia.org/blog/web-accessibility-tips-give-people-enough-time)
 
 ### Tooltips & Popovers
@@ -1883,17 +2049,17 @@ They must work for keyboard, mouse, and screen reader users.
 
 #### Useful links
 
-- [Accessible Rich Internet Applications (ARIA) Authoring Practices - Tooltip Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/)
+- [Accessible Rich Internet Applications (ARIA) Authoring Practices: Tooltip Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/)
 
 ### Touch Gestures
 
 #### In short
 
-Pinching or swiping with several fingers can be very hard for people with shaky hands. Always give a one-finger tap option too, like plus and minus buttons on a map. You can keep gestures, but they shouldn’t be the only way.
+Pinching, swiping, or drawing a path with a finger can be very hard for people with shaky hands. Always give a one-finger tap option too, like plus and minus buttons on a map. You can keep gestures, but they shouldn’t be the only way.
 
 #### What is it for?
 
-Imagine trying to open a heavy door, but the rule is you can only use your little fingers. Some people have shaky hands, or use a special typing wand held in their mouth. For them, doing a pinch-to-zoom or a three-finger swipe on a screen is just as hard. If a map app only lets you zoom in by pinching, those users can't zoom in at all.
+Imagine trying to open a heavy door, but the rule is you can only use your little fingers. Some people have shaky hands, or use a mouth stick to tap the screen. For them, doing a pinch-to-zoom or a three-finger swipe on a screen is just as hard. If a map app only lets you zoom in by pinching, those users can't zoom in at all.
 
 #### How to support it
 
@@ -1907,14 +2073,14 @@ You don't have to remove swipes and pinches completely. These complex gestures a
 
 #### Useful links
 
-- [World Wide Web Consortium (W3C) - Understanding Pointer Gestures](https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html)
-- [WebAIM - Motor Disabilities](https://webaim.org/articles/motor/)
+- [World Wide Web Consortium (W3C): Understanding Pointer Gestures](https://www.w3.org/WAI/WCAG22/Understanding/pointer-gestures.html)
+- [WebAIM: Motor Disabilities](https://webaim.org/articles/motor/)
 
 ### Zooming
 
 #### In short
 
-People with low vision often need to make text and images bigger. When someone zooms in to 400%, the page should rearrange so they don’t have to scroll sideways. Never block pinch-to-zoom on phones.
+People with low vision often need to make text and images bigger. When someone zooms in to 400%, the page should rearrange so they don’t have to scroll sideways. Never block pinch-to-zoom on phones. Zooming is related to text resizing and screen magnification, but they’re not the same thing.
 
 #### What is it for?
 
@@ -1942,9 +2108,9 @@ Note: This is especially important on mobile devices. The 'pinch-to-zoom' featur
 
 #### Useful links
 
-- [Adrian Roselli - Don't Disable Zoom](https://adrianroselli.com/2015/10/dont-disable-zoom.html)
-- [CSS-Tricks - Accessible Font Sizing, Explained](https://css-tricks.com/accessible-font-sizing-explained/)
-- [WebAIM - Responsive Design and Reflow](https://webaim.org/techniques/reflow/)
+- [Adrian Roselli: Don't Disable Zoom](https://adrianroselli.com/2015/10/dont-disable-zoom.html)
+- [CSS-Tricks: Accessible Font Sizing, Explained](https://css-tricks.com/accessible-font-sizing-explained/)
+- [WebAIM: Responsive Design and Reflow](https://webaim.org/techniques/reflow/)
 
 ### Glossary of abbreviations
 

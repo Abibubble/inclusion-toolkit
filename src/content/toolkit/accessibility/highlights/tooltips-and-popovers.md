@@ -27,4 +27,4 @@ They must work for keyboard, mouse, and screen reader users.
 
 ### Useful links
 
-- [Accessible Rich Internet Applications (ARIA) Authoring Practices - Tooltip Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/)
+- [Accessible Rich Internet Applications (ARIA) Authoring Practices: Tooltip Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/)

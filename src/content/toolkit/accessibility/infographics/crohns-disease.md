@@ -1,6 +1,6 @@
 ### In short
 
-Crohn’s disease is serious and lifelong, causing stomach pain, diarrhoea, and severe tiredness. It isn’t caused by a poor diet, and people can look well while in pain. Quick toilet access, with no need to explain, and flexible plans help.
+Crohn’s disease is serious and lifelong, causing stomach pain, diarrhoea, and severe tiredness. It isn’t caused by a poor diet, and people can look well while in pain. Quick toilet access, with no need to explain, and flexible plans help. Crohn’s disease is a type of inflammatory bowel disease.
 
 ### Symptoms
 
@@ -10,7 +10,7 @@ Crohn’s disease is serious and lifelong, causing stomach pain, diarrhoea, and 
 
 ### Age & Gender
 
-- Most often diagnosed in teenagers and young adults aged 16 to 30.
+- Most often diagnosed between the ages of 15 and 40, but it can start at any age.
 - It affects all genders equally.
 
 ### Common myths

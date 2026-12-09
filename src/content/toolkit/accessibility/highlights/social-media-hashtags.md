@@ -24,5 +24,5 @@ Additionally, placing hashtags in the middle of a sentence can disrupt the readi
 ### Useful links
 
 - [Accessible Social](https://accessible-social.com/)
-- [RNIB - How to make your social media accessible](https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/)
-- [Hootsuite - Inclusive Design for Social Media](https://blog.hootsuite.com/social-media-accessibility/)
+- [RNIB: How to make your social media accessible](https://www.rnib.org.uk/living-with-sight-loss/assistive-aids-and-technology/tv-audio-and-gaming/guide-to-accessible-social-media/)
+- [Hootsuite: Inclusive Design for Social Media](https://blog.hootsuite.com/social-media-accessibility/)

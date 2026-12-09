@@ -6,8 +6,8 @@ An image description should explain why the image is there, not only what it sho
 
 While basic alt text just labels an image, good alt text explains its purpose. It helps people understand why an image is there, even if they can’t see it.
 
-- Delivers the exact message, data, or emotion the image is meant to convey
-- Provides an equivalent user experience instead of just following a rule
+- Shares the message, data, or feeling the image is meant to give
+- Gives people who can’t see the image the same information as everyone else
 - Prevents confusion caused by vague descriptions like ‘chart’ or ‘screenshot’
 - Focuses only on the details that matter to the surrounding text
 
@@ -18,10 +18,10 @@ Supporting good alt text means moving past basic labels and focusing on the spec
 - Think about what information a user misses if the image fails to load
 - Tailor the text to match the specific context of the surrounding page
 - Avoid bad examples like ‘image.png’ or ‘graph’, which give the user no useful context
-- Use good examples like ‘Line graph showing a 20 per cent increase in app sign-ups this quarter’ to provide immediate value
+- Use good examples like ‘Line graph showing a 20 per cent increase in app sign-ups this quarter’ that say what matters straight away
 
 ### Useful links
 
 - [Write helpful Alt Text to describe images](https://accessibility.huit.harvard.edu/describe-content-images)
-- [Good Alt Text, Bad Alt Text — Making Your Content Perceivable](https://www.wcag.com/blog/good-alt-text-bad-alt-text-making-your-content-perceivable/)
+- [Good Alt Text, Bad Alt Text: Making Your Content Perceivable](https://www.wcag.com/blog/good-alt-text-bad-alt-text-making-your-content-perceivable/)
 - [What’s the alternative? How to write good alt text](https://design102.blog.gov.uk/2022/01/14/whats-the-alternative-how-to-write-good-alt-text/)

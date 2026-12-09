@@ -1,6 +1,6 @@
 ### In short
 
-When someone has hearing loss, it’s hard to hear people clearly, especially in noisy places. Shouting doesn’t help, because it can make sound less clear. Face the person, keep your mouth visible, and reduce background noise.
+When someone has hearing loss, it’s hard to hear people clearly, especially in noisy places. Shouting doesn’t help, because it can make sound less clear. Face the person, keep your mouth visible, and reduce background noise. Hearing impairment is also called hearing loss, and includes people who are deaf or hard of hearing.
 
 ### Symptoms
 
@@ -26,7 +26,7 @@ When someone has hearing loss, it’s hard to hear people clearly, especially in
 
 ### Treatment
 
-- Hearing aids or cochlear implants clarify sounds.
+- Hearing aids make sounds louder, and cochlear implants can help some people with severe hearing loss.
 - Loop systems and speech-to-text apps improve accessibility.
 
 ### How to help

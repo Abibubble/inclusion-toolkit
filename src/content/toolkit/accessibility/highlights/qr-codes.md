@@ -39,4 +39,4 @@ If you can avoid using a QR code, you should. Here are a few alternatives:
 - [What is an Accessible QR (AQR) code?](https://www.zappar.com/zapvision/accessible-qr-codes/)
 - [Making QR codes more accessible](https://www.accessibility.com/blog/making-qr-codes-more-accessible-and-improving-business-accessibility)
 - [Are QR Codes Accessible for People with Disabilities?](https://www.boia.org/blog/are-qr-codes-accessible-for-people-with-disabilities)
-- [Accessible QR Codes – The Ultimate Guide](https://axesslab.com/qr-codes/)
+- [Accessible QR Codes: The Ultimate Guide](https://axesslab.com/qr-codes/)

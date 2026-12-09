@@ -1,6 +1,6 @@
 ### In short
 
-Not everyone can turn their screen, such as a wheelchair user with a tablet fixed in place. Websites and apps should work whether the screen is tall or wide, so never lock it in one direction.
+Not everyone can turn their screen, such as a wheelchair user with a tablet fixed in place. Websites and apps should work whether the screen is tall or wide, so don’t lock it in one direction unless that’s essential. Device orientation is also called screen orientation, which means portrait or landscape.
 
 ### What is it for?
 
@@ -12,11 +12,11 @@ For some people, turning their device is not an option. A person who uses a powe
 
 Websites and apps should work no matter how the screen is turned.
 
-Never use code that forces the screen to stay in just one direction.
+Don’t use code that forces the screen to stay in one direction, unless that’s essential, for example for a piano keyboard app.
 
 Build designs that stretch or stack neatly to fit the screen, whether it is tall or wide.
 
 ### Useful links
 
-- [World Wide Web Consortium (W3C) - Understanding Orientation](https://www.w3.org/WAI/WCAG21/Understanding/orientation.html)
+- [World Wide Web Consortium (W3C): Understanding Orientation](https://www.w3.org/WAI/WCAG22/Understanding/orientation.html)
 - [A11y Tip: Device Orientation](https://tab-able.co.uk/a11y-tip-device-orientation/)

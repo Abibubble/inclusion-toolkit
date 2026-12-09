@@ -1,6 +1,6 @@
 ### In short
 
-With auditory processing disorder, the brain finds it hard to make sense of speech, mostly in noisy places. The ears work fine, and it’s not a sign of low intelligence. Face the person, cut background noise, and write down spoken instructions too.
+With auditory processing disorder, the brain finds it hard to make sense of speech, mostly in noisy places. The ears work fine, and it’s not a sign of low intelligence. Face the person, cut background noise, and write down spoken instructions too. Auditory processing disorder is also called central auditory processing disorder.
 
 ### Symptoms
 
@@ -12,7 +12,7 @@ With auditory processing disorder, the brain finds it hard to make sense of spee
 
 - Often identified in childhood, but can persist into adulthood.
 - Diagnosed more often in males.
-- Females are often missed due to masking.
+- It can affect adults as well as children.
 
 ### Common myths
 

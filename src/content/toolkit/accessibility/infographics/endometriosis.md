@@ -1,6 +1,6 @@
 ### In short
 
-Endometriosis can cause severe pelvic pain, very heavy periods, and tiredness. It’s not just bad period pain, and on average people wait eight years to find out they have it. Easy toilet access, and working from home on painful days, help.
+Endometriosis can cause severe pelvic pain, very heavy periods, and tiredness. It’s not just bad period pain, and on average people in the UK wait over 9 years to find out they have it. Easy toilet access, and working from home on painful days, help. Many people call endometriosis ‘endo’ for short.
 
 ### Symptoms
 
@@ -14,13 +14,13 @@ Endometriosis can cause severe pelvic pain, very heavy periods, and tiredness. I
 
 ### Common myths
 
-- It’s not just 'bad period cramps', but a systemic inflammatory condition.
+- It’s not just 'bad period cramps'. It causes inflammation that can affect the whole body.
 - It’s not cured by pregnancy or having a hysterectomy.
 - It’s not always easy to see on standard ultrasound scans.
 
 ### Diagnosis
 
-- Most people wait an average of eight years for a correct diagnosis.
+- People in the UK wait an average of over 9 years for a correct diagnosis.
 - Laparoscopy (keyhole surgery) is the only way to diagnose it for certain.
 - MRI scans can sometimes identify deep endometriosis or cysts.
 

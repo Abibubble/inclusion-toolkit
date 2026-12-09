@@ -1,12 +1,12 @@
 ### In short
 
-In this milder form of colour blindness, all three types of colour cell work, but one is weak. This makes some colours harder to tell apart, most often red and green. Always add icons, labels, patterns, or words so meaning isn’t shown by colour alone.
+In this milder form of colour blindness, all three types of colour cell work, but one is weak. This makes some colours harder to tell apart, most often red and green. Always add icons, labels, patterns, or words so meaning isn’t shown by colour alone. The types of anomalous trichromacy are protanomaly, deuteranomaly, and tritanomaly.
 
 ### What is it for?
 
-Earlier entries in this series covered full colour blindness, where one type of colour sensing cell is missing. Anomalous trichromacy is different. All three types of colour sensing cells are present, but one of them does not function as strongly as it should. The result is weakened rather than absent colour vision.
+Other pages in this series cover protanopia, deuteranopia, and tritanopia, where one type of colour sensing cell is missing. Anomalous trichromacy is different. All three types of colour sensing cells are present, but one of them does not function as strongly as it should. The result is weakened rather than absent colour vision.
 
-There are three types, each a milder counterpart to the full deficiencies covered earlier in the series:
+There are three types, each a milder form of the types covered on the other pages in this series:
 
 **Protanomaly** is a reduced sensitivity to red, making it harder to distinguish red from green or brown.
 
@@ -26,6 +26,6 @@ The key principle is that colour should always be paired with another visual cue
 
 ### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)

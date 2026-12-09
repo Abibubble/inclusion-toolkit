@@ -4,7 +4,7 @@ Software called a screen reader reads content out loud for people who can’t se
 
 ### What is it for?
 
-Screen readers are pieces of software that announce content audibly. This allows a computer to read text, images, icons, and much more. Some screen readers are available for free, either pre-installed as part of your operating system or available for download from websites. Screen readers are used if someone does not have enough vision to be able to view content from a screen.
+Screen readers are pieces of software that announce content audibly. They read out text, and describe images, icons, and much more. Some screen readers are available for free, either pre-installed as part of your operating system or available for download from websites. Screen readers are used if someone does not have enough vision to be able to view content from a screen.
 
 Screen readers matter to everyone, but especially to the following people:
 

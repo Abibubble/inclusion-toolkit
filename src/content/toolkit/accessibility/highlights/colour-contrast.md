@@ -4,13 +4,13 @@ Low contrast, like light grey text on white, is hard for many people to read. Us
 
 ### What is it for?
 
-Websites, social media images, posters, billboards, and other outdoor advertising should have a good colour contrast between text and background colour. That includes links, icons, buttons, and any other information. An example of poor colour contrast is light grey text on a white background.
+Websites, social media images, posters, billboards, and other outdoor advertising should have a good colour contrast between text and background colour. That includes links, icons, buttons, and any other information. Icons and the edges of buttons and form fields need a contrast ratio of at least 3:1. An example of poor colour contrast is light grey text on a white background.
 
 It is useful for, but not limited to, the following people:
 
 - People with vision impairments
 - People with colour vision deficiency (also known as colour blindness)
-- Elderly people
+- Older people
 - People with cataracts
 - People in different lighting situations (for example, sun glare on a phone screen)
 
@@ -32,6 +32,6 @@ To use these, enter your background colour and foreground colour. You want to ma
 
 ### Useful links
 
-- [Colour contrast - Why does it matter?](https://accessibility.blog.gov.uk/2016/06/17/colour-contrast-why-does-it-matter/)
+- [Colour contrast: Why does it matter?](https://accessibility.blog.gov.uk/2016/06/17/colour-contrast-why-does-it-matter/)
 - [Accessible use of colour](https://www.reading.ac.uk/digital-accessibility/resources/accessible-use-of-colour)
-- [WCAG 2.1 - Contrast (minimum)](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html)
+- [WCAG 2.2: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)

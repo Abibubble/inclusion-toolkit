@@ -1,6 +1,6 @@
 ### In short
 
-Overlays are tools that claim to fix a website’s accessibility with a small piece of added code. They only find a few basic problems, and some add new ones. Don’t use them, and build accessibility into your designs and code instead.
+Overlays are tools that claim to fix a website’s accessibility with a small piece of added code. They only find a few basic problems, and some add new ones. Don’t use them, and build accessibility into your designs and code instead. Overlays are also called accessibility widgets, toolbars, or plug-ins.
 
 ### What is it for?
 
@@ -16,5 +16,5 @@ Don't use them. Make sure you're building accessibility into your designs and in
 
 ### Useful links
 
-- [Siteimprove - Accessibility overlays](https://www.siteimprove.com/glossary/accessibility-overlays/)
+- [Siteimprove: Accessibility overlays](https://www.siteimprove.com/glossary/accessibility-overlays/)
 - [Overlay fact sheet](https://overlayfactsheet.com/en/)

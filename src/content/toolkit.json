@@ -17,7 +17,7 @@
               "description": "Every accessibility highlight in one file, each with what it’s for, how to support it, and useful links, plus a glossary of terms.",
               "topics": [],
               "audiences": [],
-              "updated": "2026-11-11",
+              "updated": "2026-12-04",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -25,7 +25,7 @@
             {
               "slug": "accessibility-debt",
               "title": "Accessibility Debt",
-              "description": "Accessibility debt is like technical debt, but for accessibility.",
+              "description": "What accessibility debt is, why it builds up, and how to track and fix accessibility problems before they get costly.",
               "topics": ["planning"],
               "audiences": ["product-managers", "managers", "developers"],
               "updated": "2026-11-11",
@@ -36,10 +36,10 @@
             {
               "slug": "accessibility-overlays",
               "title": "Accessibility Overlays",
-              "description": "Accessibility overlays are automated tools that claim to find and fix accessibility issues on websites.",
+              "description": "Why accessibility overlays and widgets don’t make a website accessible, and what to do instead.",
               "topics": ["planning", "development"],
               "audiences": ["product-managers", "managers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -47,7 +47,7 @@
             {
               "slug": "accessibility-testing",
               "title": "Accessibility Testing",
-              "description": "Accessibility Testing is the process of checking a digital product to ensure it can be used by people with disabilities.",
+              "description": "How to test a website or app for accessibility, using automated tools, manual checks, and testing with disabled people.",
               "topics": ["testing"],
               "audiences": ["developers", "designers", "product-managers"],
               "updated": "2026-11-11",
@@ -94,7 +94,7 @@
               "description": "Alt text describes what an image means, for people who can’t see it.",
               "topics": ["content"],
               "audiences": ["everyone"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -113,10 +113,10 @@
             {
               "slug": "ascii-art",
               "title": "ASCII Art",
-              "description": "ASCII art is the practice of arranging punctuation and symbols to create a picture, such as a shrugging face or drawings of animals.",
+              "description": "Why ASCII art and pictures made from symbols are hard for screen reader users, and how to share them accessibly.",
               "topics": ["social-media", "content"],
               "audiences": ["everyone"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -124,7 +124,7 @@
             {
               "slug": "assistive-technology-beyond-screen-readers",
               "title": "Assistive Technology (Beyond Screen Readers)",
-              "description": "Assistive Technology (AT) is any tool that helps people with disabilities use a computer.",
+              "description": "The assistive technology disabled people use besides screen readers, such as magnifiers, switches, and voice control, and how to support it.",
               "topics": ["testing", "design"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -146,7 +146,7 @@
             {
               "slug": "breadcrumbs-and-wayfinding",
               "title": "Breadcrumbs & Wayfinding",
-              "description": "Breadcrumbs are a secondary navigation system that shows a user's current location within a site's hierarchy.",
+              "description": "How breadcrumb navigation helps people find their way around a website, and how to make it accessible.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -157,7 +157,7 @@
             {
               "slug": "buttons",
               "title": "Buttons",
-              "description": "Buttons let people take an action, such as submitting a form, saving information, or opening a menu.",
+              "description": "How to make buttons accessible, using a real button in the code, with a clear label and a visible focus state.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -168,10 +168,10 @@
             {
               "slug": "captions-and-transcripts",
               "title": "Captions & Transcripts",
-              "description": "Captions are timed text that appears with a video to show spoken words, music, and sounds, helping viewers who are deaf or hard of hearing.",
+              "description": "How captions and transcripts help deaf and hard of hearing people, and how to add them to videos, meetings, and podcasts.",
               "topics": ["content", "meetings"],
               "audiences": ["everyone"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -179,10 +179,21 @@
             {
               "slug": "carousels-and-sliders",
               "title": "Carousels & Sliders",
-              "description": "A carousel is a sliding banner that automatically cycles through images or messages on a webpage, like a digital billboard.",
+              "description": "Why carousels and sliders cause accessibility problems, and better ways to show the same content.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
+              "slides": true,
+              "text": "checked",
+              "todo": []
+            },
+            {
+              "slug": "chronic-pain-and-fibromyalgia",
+              "title": "Chronic Pain & Fibromyalgia",
+              "description": "How chronic pain and fibromyalgia affect the way people use websites and apps, and the design changes that help.",
+              "topics": ["health-conditions", "design", "content"],
+              "audiences": ["designers", "content-writers", "product-managers"],
+              "updated": "2026-11-25",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -190,10 +201,10 @@
             {
               "slug": "colour-blind-series-anomalous-trichromacy",
               "title": "Colour-blind Series: Anomalous Trichromacy",
-              "description": "Anomalous trichromacy is when all three types of colour sensing cells are present, but one doesn’t work as strongly as it should.",
+              "description": "Anomalous trichromacy, the most common type of colour blindness, and how to design so people with it don’t miss information.",
               "topics": ["colour-and-vision"],
               "audiences": ["everyone", "designers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -201,7 +212,7 @@
             {
               "slug": "colour-blind-series-deuteranopia",
               "title": "Colour-blind Series: Deuteranopia",
-              "description": "Deuteranopia is a form of colour blindness that affects the ability to see green.",
+              "description": "Deuteranopia, a type of red-green colour blindness, and how to design so people with it don’t miss information.",
               "topics": ["colour-and-vision"],
               "audiences": ["everyone", "designers"],
               "updated": "2026-11-11",
@@ -212,7 +223,7 @@
             {
               "slug": "colour-blind-series-protanopia",
               "title": "Colour-blind Series: Protanopia",
-              "description": "Protanopia is a form of colour blindness that affects the ability to see red.",
+              "description": "Protanopia, a type of red-green colour blindness, and how to design so people with it don’t miss information.",
               "topics": ["colour-and-vision"],
               "audiences": ["everyone", "designers"],
               "updated": "2026-11-11",
@@ -223,10 +234,10 @@
             {
               "slug": "colour-blind-series-the-rarer-types",
               "title": "Colour-blind Series: The Rarer Types",
-              "description": "Achromatopsia and other rare types of colour blindness, where people see little or no colour.",
+              "description": "Achromatopsia and other rare types of colour blindness, where people see little or no colour, and how to design for them.",
               "topics": ["colour-and-vision"],
               "audiences": ["everyone", "designers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -234,10 +245,10 @@
             {
               "slug": "colour-blind-series-tritanopia",
               "title": "Colour-blind Series: Tritanopia",
-              "description": "Tritanopia is a form of colour blindness that affects the ability to see blue.",
+              "description": "Tritanopia, a rare type of blue-yellow colour blindness, and how to design so people with it don’t miss information.",
               "topics": ["colour-and-vision"],
               "audiences": ["everyone", "designers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -248,7 +259,7 @@
               "description": "The main types of colour blindness, and why you should never rely on colour alone to show meaning.",
               "topics": ["colour-and-vision", "design"],
               "audiences": ["everyone", "designers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -256,7 +267,7 @@
             {
               "slug": "colour-contrast",
               "title": "Colour Contrast",
-              "description": "Websites, social media images, posters, billboards, and other outdoor advertising should have a good colour contrast between text and background colour.",
+              "description": "How to check the colour contrast between text and its background, and the contrast ratios to aim for on screens and in print.",
               "topics": ["colour-and-vision", "design"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -278,10 +289,10 @@
             {
               "slug": "dark-mode",
               "title": "Dark Mode",
-              "description": "Dark mode is a colour option that flips the user’s view from the typical dark text on a light background to light text on a dark background.",
+              "description": "The accessibility pros and cons of dark mode, who it helps and who it doesn’t, and how to offer it.",
               "topics": ["colour-and-vision", "design", "development"],
               "audiences": ["designers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -292,7 +303,7 @@
               "description": "Websites and apps should work whichever way a screen is turned, as some people can’t turn their device.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -300,10 +311,10 @@
             {
               "slug": "error-messages-and-validation",
               "title": "Error Messages & Validation",
-              "description": "Form errors are a major barrier for all users, but they can completely block users with disabilities.",
+              "description": "How to write accessible form error messages, and how to show them so everyone can find and fix mistakes.",
               "topics": ["design", "content", "development"],
               "audiences": ["designers", "content-writers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -311,7 +322,7 @@
             {
               "slug": "flashing-and-photosensitivity",
               "title": "Flashing & Photosensitivity",
-              "description": "High-energy videos with strobing effects or rapid transitions can be physically dangerous.",
+              "description": "How flashing content and fast movement can cause seizures and sickness, and how to keep videos and animations safe.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -322,10 +333,10 @@
             {
               "slug": "focus-states",
               "title": "Focus States",
-              "description": "Focus states occur when an interactive element receives focus.",
+              "description": "How to make focus states visible, so keyboard users can always see where they are on a page.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -355,7 +366,7 @@
             {
               "slug": "forms",
               "title": "Forms",
-              "description": "An accessible form is an online form that everyone can fill in, including people with vision, movement, or cognitive disabilities.",
+              "description": "How to make online forms accessible, with proper labels, clear instructions, and helpful error messages.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -366,7 +377,7 @@
             {
               "slug": "good-alt-text",
               "title": "Good Alt Text",
-              "description": "While basic alt text just labels an image, good alt text explains its purpose.",
+              "description": "How to write good alt text that explains why an image is there, not just what it shows.",
               "topics": ["content"],
               "audiences": ["everyone"],
               "updated": "2026-11-11",
@@ -377,7 +388,7 @@
             {
               "slug": "head-pointer",
               "title": "Head Pointer",
-              "description": "Head pointer allows users with limited hand function to control a computer cursor using head movements and, in some cases, facial expressions.",
+              "description": "How head pointer on a Mac lets people move the pointer with their head, and how to try it yourself.",
               "topics": ["testing"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -388,7 +399,7 @@
             {
               "slug": "headings",
               "title": "Headings",
-              "description": "A clear heading structure helps screen reader users and search engines understand a page.",
+              "description": "How to use headings so screen reader users and search engines can understand how a page is organised.",
               "topics": ["content", "development"],
               "audiences": ["content-writers", "developers"],
               "updated": "2026-11-11",
@@ -399,7 +410,7 @@
             {
               "slug": "hover-states",
               "title": "Hover states",
-              "description": "Hover states are what happen when a mouse pointer moves over an interactive element.",
+              "description": "How to make hover states accessible, so content that appears on hover can be reached, kept open, and closed.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -410,7 +421,7 @@
             {
               "slug": "inclusive-language",
               "title": "Inclusive Language",
-              "description": "Inclusive language means using words that respect everyone.",
+              "description": "How to use inclusive language that respects everyone, with words to avoid and what to say instead.",
               "topics": ["language", "content"],
               "audiences": ["everyone"],
               "updated": "2026-11-11",
@@ -421,10 +432,10 @@
             {
               "slug": "keyboard-only",
               "title": "Keyboard Only",
-              "description": "Keyboard only is a method for navigating the web using just a keyboard (not using the mouse at all).",
+              "description": "How to make sure a website works with only a keyboard, and how to test it yourself.",
               "topics": ["testing", "development"],
               "audiences": ["developers", "designers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -454,7 +465,7 @@
             {
               "slug": "meetings",
               "title": "Meetings",
-              "description": "Meetings are part of most workdays, and there are many ways to make them fully accessible and inclusive.",
+              "description": "How to make meetings accessible and inclusive, before, during, and after them.",
               "topics": ["meetings"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-11",
@@ -465,10 +476,10 @@
             {
               "slug": "modals",
               "title": "Modals",
-              "description": "Modals are manually triggered pop-ups that provide extra information.",
+              "description": "How to make modals and dialogs accessible, including where keyboard focus goes when they open and close.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -476,7 +487,7 @@
             {
               "slug": "neurodiversity-and-inclusive-design",
               "title": "Neurodiversity & Inclusive Design",
-              "description": "Neurodiversity describes the natural variations in how human brains function, process information, learn, and interact.",
+              "description": "How to design websites and apps that work for neurodivergent people, such as autistic people, or people with ADHD or dyslexia.",
               "topics": ["design", "content"],
               "audiences": ["designers", "content-writers"],
               "updated": "2026-11-11",
@@ -487,7 +498,7 @@
             {
               "slug": "personas",
               "title": "Personas",
-              "description": "Personas are made-up people with real accessibility needs, which you can role-play as while testing your work.",
+              "description": "Personas are made-up people with real accessibility needs, so you can test your work from their point of view.",
               "topics": ["planning", "testing"],
               "audiences": ["designers", "product-managers"],
               "updated": "2026-11-11",
@@ -498,10 +509,10 @@
             {
               "slug": "prefers-reduced-motion",
               "title": "Prefers-reduced-motion",
-              "description": "Moving parts on a website can be hard for some people, so stop them when someone’s device is set to reduce motion.",
+              "description": "How to use the prefers-reduced-motion setting to stop animations for people who find movement on screen hard.",
               "topics": ["development", "design"],
               "audiences": ["developers", "designers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -509,7 +520,7 @@
             {
               "slug": "presentations",
               "title": "Presentations",
-              "description": "How to make sure everyone watching can get the information in your slides.",
+              "description": "How to make presentations and slides accessible, so everyone in the room or on the call gets the information.",
               "topics": ["documents", "meetings"],
               "audiences": ["everyone"],
               "updated": "2026-11-11",
@@ -531,7 +542,7 @@
             {
               "slug": "screen-reader-only-styling",
               "title": "Screen reader only styling",
-              "description": "Screen reader only styling ensures that everyone who uses a website can access the important information it contains.",
+              "description": "How to hide text on screen but keep it for screen readers, using a style that only hides it visually.",
               "topics": ["development"],
               "audiences": ["developers"],
               "updated": "2026-11-11",
@@ -542,7 +553,7 @@
             {
               "slug": "screen-readers",
               "title": "Screen Readers",
-              "description": "Screen readers are pieces of software that announce content audibly.",
+              "description": "What screen readers are, who uses them, and how to test your own pages with one.",
               "topics": ["testing"],
               "audiences": ["developers", "designers"],
               "updated": "2026-11-11",
@@ -578,7 +589,7 @@
               "description": "Fancy text from font generator websites makes no sense to screen readers, so use the app’s normal font.",
               "topics": ["social-media"],
               "audiences": ["everyone"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -586,7 +597,7 @@
             {
               "slug": "social-media-emojis",
               "title": "Social Media: Emojis",
-              "description": "Emojis add personality and tone to messages, but for a screen reader user, they are read aloud as literal text descriptions.",
+              "description": "How screen readers read out emojis, and how to use them in posts and messages without making them hard to follow.",
               "topics": ["social-media"],
               "audiences": ["everyone"],
               "updated": "2026-11-11",
@@ -611,7 +622,7 @@
               "description": "Buttons and links should be big enough, with enough space around them, to press without touching something else by mistake.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -630,7 +641,7 @@
             {
               "slug": "text-alternatives-for-complex-images",
               "title": "Text Alternatives for Complex Images",
-              "description": "Standard 'alt text' is great for simple photos, but it often fails for complex data like charts, graphs, flowcharts, or infographics.",
+              "description": "How to describe charts, graphs, and diagrams, with short alt text and the full information as text nearby.",
               "topics": ["content", "documents"],
               "audiences": ["content-writers", "designers"],
               "updated": "2026-11-11",
@@ -652,7 +663,7 @@
             {
               "slug": "tooltips-and-popovers",
               "title": "Tooltips & Popovers",
-              "description": "Tooltips and popovers give users extra information when they need it (like for an icon button).",
+              "description": "How to make tooltips and popovers accessible for keyboard, screen reader, and mouse users.",
               "topics": ["design", "development"],
               "audiences": ["designers", "developers"],
               "updated": "2026-11-11",
@@ -674,13 +685,57 @@
             {
               "slug": "zooming",
               "title": "Zooming",
-              "description": "Some people need to make the text and images on a website bigger to see them clearly.",
+              "description": "How to make sure a website still works when people zoom in to 200% or 400%, without scrolling sideways.",
               "topics": ["design", "development", "testing"],
               "audiences": ["designers", "developers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
+            },
+            {
+              "slug": "cancer-and-digital-accessibility",
+              "title": "Cancer & Digital Accessibility",
+              "description": "How cancer and its treatment can affect the way people use websites and apps, and the design changes that help.",
+              "topics": ["health-conditions", "design", "content"],
+              "audiences": ["designers", "content-writers", "product-managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "deafblindness",
+              "title": "Deafblindness",
+              "description": "What deafblindness is, why captions or a screen reader alone aren’t enough, and how to design for it.",
+              "topics": ["health-conditions", "design", "development", "content"],
+              "audiences": ["designers", "developers", "content-writers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "plain-language",
+              "title": "Plain Language",
+              "description": "What plain language is, who it helps, and simple ways to make your writing clearer.",
+              "topics": ["content"],
+              "audiences": ["everyone", "content-writers", "designers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "skip-links",
+              "title": "Skip Links",
+              "description": "What skip links are, who needs them, and how to make a good one.",
+              "topics": ["development", "design"],
+              "audiences": ["developers", "designers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
             }
           ]
         },
@@ -696,7 +751,7 @@
               "description": "Every accessibility infographic in one file, each covering a condition’s symptoms, myths, diagnosis, treatment, and support.",
               "topics": [],
               "audiences": [],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -705,10 +760,10 @@
             {
               "slug": "arthritis",
               "title": "Arthritis",
-              "description": "The symptoms of arthritis, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Arthritis: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -717,7 +772,7 @@
             {
               "slug": "asthma",
               "title": "Asthma",
-              "description": "The symptoms of asthma, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Asthma: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -729,7 +784,7 @@
             {
               "slug": "cancer",
               "title": "Cancer",
-              "description": "The symptoms of cancer, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Cancer: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -741,7 +796,7 @@
             {
               "slug": "cerebral-palsy",
               "title": "Cerebral Palsy",
-              "description": "The symptoms of cerebral palsy, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Cerebral Palsy: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -753,10 +808,10 @@
             {
               "slug": "colour-blindness",
               "title": "Colour Blindness",
-              "description": "The symptoms of colour blindness, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Colour Blindness: its symptoms, common myths, how it’s diagnosed, what can help, and how to support someone with it at work.",
               "topics": ["health-conditions", "colour-and-vision"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -765,10 +820,10 @@
             {
               "slug": "crohns-disease",
               "title": "Crohn’s Disease",
-              "description": "The symptoms of Crohn’s disease, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Crohn’s Disease: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -777,10 +832,10 @@
             {
               "slug": "dementia",
               "title": "Dementia",
-              "description": "The symptoms of dementia, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Dementia: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -789,7 +844,7 @@
             {
               "slug": "diabetes",
               "title": "Diabetes",
-              "description": "The symptoms of diabetes, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Diabetes: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -801,10 +856,10 @@
             {
               "slug": "endometriosis",
               "title": "Endometriosis",
-              "description": "The symptoms of endometriosis, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Endometriosis: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -813,7 +868,7 @@
             {
               "slug": "epilepsy",
               "title": "Epilepsy",
-              "description": "The symptoms of epilepsy, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Epilepsy: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -825,10 +880,10 @@
             {
               "slug": "fibromyalgia",
               "title": "Fibromyalgia",
-              "description": "The symptoms of fibromyalgia, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Fibromyalgia: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -837,10 +892,10 @@
             {
               "slug": "hearing-impairment",
               "title": "Hearing Impairment",
-              "description": "The symptoms of hearing impairment, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Hearing Impairment: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -849,10 +904,10 @@
             {
               "slug": "lupus",
               "title": "Lupus",
-              "description": "The symptoms of lupus, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Lupus: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -861,7 +916,7 @@
             {
               "slug": "migraine",
               "title": "Migraine",
-              "description": "The symptoms of migraine, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Migraine: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -873,7 +928,7 @@
             {
               "slug": "multiple-sclerosis",
               "title": "Multiple Sclerosis (MS)",
-              "description": "The symptoms of multiple sclerosis (MS), common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Multiple Sclerosis (MS): its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -885,10 +940,10 @@
             {
               "slug": "parkinsons",
               "title": "Parkinson’s",
-              "description": "The symptoms of Parkinson’s, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Parkinson’s: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -897,10 +952,10 @@
             {
               "slug": "thyroid-conditions",
               "title": "Thyroid Conditions",
-              "description": "The symptoms of thyroid conditions, common myths about them, how they’re diagnosed and treated, and how to support someone with them.",
+              "description": "Thyroid conditions: their symptoms, common myths, how they’re diagnosed and treated, and how to support someone with one at work.",
               "topics": ["health-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -909,10 +964,10 @@
             {
               "slug": "visual-impairment",
               "title": "Visual Impairment",
-              "description": "The symptoms of visual impairment, common myths about it, how it’s diagnosed and treated, and how to support someone with it.",
+              "description": "Visual Impairment: its symptoms, common myths, how it’s diagnosed and treated, and how to support someone with it at work.",
               "topics": ["health-conditions", "colour-and-vision"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -940,7 +995,7 @@
               "description": "Every neurodiversity highlight in one file, each explaining a topic and how to support people, with useful links.",
               "topics": [],
               "audiences": [],
-              "updated": "2026-11-17",
+              "updated": "2026-12-04",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -951,7 +1006,18 @@
               "description": "Body doubling is working alongside someone else, to help you focus and get started on tasks.",
               "topics": ["ways-of-working"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
+              "slides": true,
+              "text": "checked",
+              "todo": []
+            },
+            {
+              "slug": "developmental-language-disorder",
+              "title": "Developmental Language Disorder",
+              "description": "What developmental language disorder is, how it can affect work, and the small changes that help.",
+              "topics": ["neurodivergent-conditions", "ways-of-working", "meetings"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-11-25",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -962,7 +1028,7 @@
               "description": "What dyscalculia is, how it can affect work, and the small changes that help.",
               "topics": ["neurodivergent-conditions", "ways-of-working"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-17",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -973,7 +1039,7 @@
               "description": "What the sunflower lanyard means, and how to support someone who wears one.",
               "topics": ["language"],
               "audiences": ["everyone"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -1003,10 +1069,10 @@
             {
               "slug": "masking",
               "title": "Masking",
-              "description": "Masking is when neurodivergent people hide their natural traits to fit in, which can be exhausting.",
+              "description": "What masking is, why neurodivergent people do it, and how to make a workplace where they don’t feel they have to.",
               "topics": ["ways-of-working"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -1047,7 +1113,7 @@
             {
               "slug": "sensory-series-light",
               "title": "Sensory Series: Light",
-              "description": "How harsh lighting affects neurodivergent people, and how to make workspaces easier on the eyes.",
+              "description": "How harsh lighting affects neurodivergent people, and how to make workspaces more comfortable.",
               "topics": ["ways-of-working"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-11",
@@ -1094,7 +1160,7 @@
               "description": "Spoon theory explains living with limited energy, and how to support colleagues who are 'low on spoons'.",
               "topics": ["ways-of-working"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
@@ -1116,10 +1182,120 @@
               "description": "What Tourette's Syndrome is, beyond the myths, and how to be a good ally to someone with tics.",
               "topics": ["neurodivergent-conditions", "ways-of-working"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-11",
+              "updated": "2026-11-20",
               "slides": true,
               "text": "checked",
               "todo": []
+            },
+            {
+              "slug": "alexithymia",
+              "title": "Alexithymia",
+              "description": "What alexithymia is, how it can affect someone at work, and the small changes that help.",
+              "topics": ["neurodivergent-conditions", "ways-of-working"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "dysgraphia",
+              "title": "Dysgraphia",
+              "description": "What dysgraphia is, how it can affect work, and the small changes that help.",
+              "topics": ["neurodivergent-conditions", "ways-of-working"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "dyspraxia",
+              "title": "Dyspraxia",
+              "description": "What dyspraxia is, how it can affect work, and the small changes that help.",
+              "topics": ["neurodivergent-conditions", "ways-of-working"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "overwhelm",
+              "title": "Overwhelm",
+              "description": "What overwhelm is, why it happens, and how to help a colleague before and after it does.",
+              "topics": ["neurodivergent-conditions", "ways-of-working"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "pathological-demand-avoidance",
+              "title": "Pathological Demand Avoidance",
+              "description": "What pathological demand avoidance is, why it comes from anxiety, and the changes that help at work.",
+              "topics": ["neurodivergent-conditions", "ways-of-working"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "sensory-series-smell",
+              "title": "Sensory Series: Smell",
+              "description": "How everyday workplace smells can overwhelm neurodivergent people, and how colleagues can help.",
+              "topics": ["neurodivergent-conditions", "ways-of-working"],
+              "audiences": ["everyone"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "sensory-series-taste",
+              "title": "Sensory Series: Taste",
+              "description": "How taste and texture can be too much for some neurodivergent people, and how to make food at work easier.",
+              "topics": ["neurodivergent-conditions", "ways-of-working", "meetings"],
+              "audiences": ["everyone"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "stimming",
+              "title": "Stimming",
+              "description": "What stimming is, why it helps, and why the best response at work is to say nothing.",
+              "topics": ["neurodivergent-conditions", "ways-of-working"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "synaesthesia",
+              "title": "Synaesthesia",
+              "description": "What synaesthesia is, the strengths it can bring, and how to support someone who has it.",
+              "topics": ["neurodivergent-conditions", "ways-of-working"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
+            },
+            {
+              "slug": "time-blindness",
+              "title": "Time Blindness",
+              "description": "What time blindness is, how it can affect work, and the small changes that help.",
+              "topics": ["neurodivergent-conditions", "ways-of-working", "planning"],
+              "audiences": ["everyone", "managers"],
+              "updated": "2026-12-04",
+              "slides": true,
+              "text": "draft",
+              "todo": ["Check the text, Word file, PDF and slides"]
             }
           ]
         },
@@ -1135,7 +1311,7 @@
               "description": "Every neurodiversity infographic in one file, each covering a condition’s signs, myths, diagnosis, and support.",
               "topics": [],
               "audiences": [],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -1144,10 +1320,10 @@
             {
               "slug": "adhd",
               "title": "ADHD",
-              "description": "The signs of ADHD, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "ADHD: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -1156,7 +1332,7 @@
             {
               "slug": "anxiety",
               "title": "Anxiety",
-              "description": "The signs of anxiety, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Anxiety: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -1168,10 +1344,10 @@
             {
               "slug": "auditory-processing-disorder",
               "title": "Auditory Processing Disorder",
-              "description": "The signs of auditory processing disorder, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Auditory Processing Disorder: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -1180,10 +1356,10 @@
             {
               "slug": "autism",
               "title": "Autism",
-              "description": "The signs of autism, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Autism: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -1192,10 +1368,10 @@
             {
               "slug": "dyscalculia",
               "title": "Dyscalculia",
-              "description": "The signs of dyscalculia, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Dyscalculia: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -1204,7 +1380,7 @@
             {
               "slug": "dysgraphia",
               "title": "Dysgraphia",
-              "description": "The signs of dysgraphia, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Dysgraphia: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -1216,7 +1392,7 @@
             {
               "slug": "dyslexia",
               "title": "Dyslexia",
-              "description": "The signs of dyslexia, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Dyslexia: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -1228,10 +1404,10 @@
             {
               "slug": "dyspraxia",
               "title": "Dyspraxia",
-              "description": "The signs of dyspraxia, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Dyspraxia: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -1240,7 +1416,7 @@
             {
               "slug": "ocd",
               "title": "OCD",
-              "description": "The signs of OCD, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "OCD: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
               "updated": "2026-11-16",
@@ -1252,10 +1428,10 @@
             {
               "slug": "sensory-processing-disorder",
               "title": "Sensory Processing Disorder",
-              "description": "The signs of sensory processing disorder, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Sensory Processing Disorder: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -1264,10 +1440,10 @@
             {
               "slug": "tourettes-syndrome",
               "title": "Tourette’s Syndrome",
-              "description": "The signs of Tourette’s Syndrome, common myths about it, how it’s diagnosed, and how to support someone with it.",
+              "description": "Tourette’s Syndrome: its signs, common myths, how it’s diagnosed, and how to support someone with it at work.",
               "topics": ["neurodivergent-conditions"],
               "audiences": ["everyone", "managers"],
-              "updated": "2026-11-16",
+              "updated": "2026-11-20",
               "slides": false,
               "infographic": true,
               "text": "checked",
@@ -1283,7 +1459,7 @@
     {
       "slug": "accessible-meeting-checklist",
       "title": "Accessible Meeting Checklist",
-      "description": "A checklist of things to ensure meetings are accessible to all attendees.",
+      "description": "A checklist to make meetings accessible for everyone, before, during, and after the meeting.",
       "topics": ["meetings"],
       "audiences": ["everyone", "managers"],
       "updated": "2026-11-11",
@@ -1294,7 +1470,7 @@
     {
       "slug": "email-signature-additions",
       "title": "Email Signature Additions",
-      "description": "Some template examples that can be added to an email signature to share information about accessibility, neurodiversity, and working differences.",
+      "description": "Example lines for your email signature, to share information about accessibility, neurodiversity, and how you work.",
       "topics": ["ways-of-working"],
       "audiences": ["everyone"],
       "updated": "2026-11-11",
@@ -1305,7 +1481,7 @@
     {
       "slug": "meeting-invite-template",
       "title": "Meeting Invite Template",
-      "description": "A meeting invite template, created so that no information gets missed when setting up meetings.",
+      "description": "A meeting invite template, so every invite includes the information people need to prepare.",
       "topics": ["meetings"],
       "audiences": ["everyone", "managers"],
       "updated": "2026-11-11",

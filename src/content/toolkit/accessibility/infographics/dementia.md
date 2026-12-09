@@ -1,6 +1,6 @@
 ### In short
 
-Dementia is a brain disease that affects memory, mood, and personality. It isn’t a natural part of getting older. Speak in short, clear sentences, keep a steady routine, and focus on their feelings.
+Dementia is a group of symptoms caused by diseases that damage the brain. It affects memory, mood, and personality. It isn’t a natural part of getting older. Speak in short, clear sentences, keep a steady routine, and focus on their feelings. The most common type of dementia is Alzheimer’s disease.
 
 ### Symptoms
 
@@ -15,9 +15,9 @@ Dementia is a brain disease that affects memory, mood, and personality. It isn�
 
 ### Common myths
 
-- It’s not a natural part of ageing. It’s a brain disease.
+- It’s not a natural part of ageing. It’s caused by diseases of the brain.
 - It’s not just 'forgetfulness'. It affects mood and personality too.
-- It’s not the same for everyone. There are over 100 different types.
+- It’s not the same for everyone. There are many different types, like Alzheimer’s disease and vascular dementia.
 
 ### Diagnosis
 

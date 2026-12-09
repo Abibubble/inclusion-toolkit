@@ -4,11 +4,11 @@ With protanopia, red can look very dark or almost black, and it’s hard to tell
 
 ### What is it for?
 
-Protanopia is a form of colour blindness that affects the ability to see red. People with protanopia cannot distinguish between red and green, and red tones can appear very dark or almost black. It's one of two types of colour blindness that belong to the 'red-green colour blind' group. The other, Deuteranopia, affects green-sensitive cells instead. Both cause difficulty telling red from green, but through different mechanisms.
+Protanopia is a form of colour blindness that affects the ability to see red. People with protanopia find it very hard to tell red and green apart, and red tones can appear very dark or almost black. It's one of two types of colour blindness that belong to the 'red-green colour blind' group. The other, deuteranopia, affects green-sensitive cells instead. Both cause difficulty telling red from green, but through different mechanisms.
 
 This matters in digital products, because colour is often used to share important information. A form that highlights errors in red, or a chart using red and green bars side by side, becomes very difficult to interpret. For someone with protanopia, that colour information disappears entirely, and the meaning goes with it.
 
-Protanopia is part of a broader family of colour vision deficiencies, and this Colour-blind Series looks at each of the main types, starting with protanopia. Each type affects a different part of the colour range, but they all teach the same lesson: never rely on colour alone to share something important.
+Protanopia is part of a broader family of colour vision deficiencies, and this Colour-blind Series looks at each of the main types. Each type affects a different part of the colour range, but they all teach the same lesson: never rely on colour alone to share something important.
 
 ### How to support it
 
@@ -20,6 +20,6 @@ The key principle is that colour should always be paired with another visual cue
 
 ### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)

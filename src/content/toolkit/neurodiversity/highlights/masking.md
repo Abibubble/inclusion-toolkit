@@ -1,6 +1,6 @@
 ### In short
 
-Hiding natural traits to fit in is called masking, and many neurodivergent people do it. It’s very tiring and can lead to burnout. Don’t judge habits like fidgeting, and focus on the quality of someone’s work.
+Hiding natural traits to fit in is called masking, and many neurodivergent people do it. It’s very tiring and can lead to burnout. Don’t judge habits like fidgeting, and focus on the quality of someone’s work. Masking is also called camouflaging.
 
 ### Overview
 

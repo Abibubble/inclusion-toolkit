@@ -1,6 +1,6 @@
 ### In short
 
-Around 1 in 12 men and 1 in 200 women are colour blind. Red for error and green for success can look the same to some of them. Never rely on colour alone, and add a text label, icon, or pattern.
+Around 1 in 12 men and 1 in 200 women are colour blind. Red for error and green for success can look the same to some of them. Never rely on colour alone, and add a text label, icon, or pattern. Colour blindness is also called colour vision deficiency, and is spelt ‘color blindness’ in American English.
 
 ### What is it for?
 
@@ -20,6 +20,6 @@ To make your work accessible, never rely on colour alone. Always add a text labe
 
 ### Useful links
 
-- [Coblis - Color Blindness Simulator](https://www.color-blindness.com/coblis-color-blindness-simulator/)
+- [Coblis: Color Blindness Simulator](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [We are Colorblind](https://wearecolorblind.com/)
-- [World Wide Web Consortium (W3C) - Use of Color](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [World Wide Web Consortium (W3C): Use of Color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)

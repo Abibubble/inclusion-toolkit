@@ -10,14 +10,14 @@ Asthma makes breathing hard and can cause wheezing and coughing. Attacks can put
 
 ### Age & Gender
 
-- It can start at any time. Adult-onset asthma is very common.
+- It can start at any time. Many people get it for the first time as adults.
 - It's more common in males during childhood, but more common in females as adults.
 
 ### Common myths
 
 - It's not just a childhood condition. It can develop at any age.
 - It's not 'just a bit of panting'. Attacks can be life-threatening.
-- It’s not always triggered by exercise. Stress or cold air can also cause it.
+- It’s not always triggered by exercise. Stress or cold air can also trigger symptoms.
 
 ### Diagnosis
 

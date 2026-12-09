@@ -18,5 +18,5 @@ It needs 2 steps, because a short description is not enough:
 
 ### Useful links
 
-- [WAI - Complex Images](https://www.w3.org/WAI/tutorials/images/complex/)
-- [WebAIM - Accessible Images](https://webaim.org/techniques/images/)
+- [WAI: Complex Images](https://www.w3.org/WAI/tutorials/images/complex/)
+- [WebAIM: Accessible Images](https://webaim.org/techniques/images/)

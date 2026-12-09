@@ -11,7 +11,7 @@ Dyslexia makes reading, spelling, and working with the sounds in words harder. I
 ### Age & Gender
 
 - Often identified in primary school when children begin to learn to read and write.
-- Historically diagnosed more in males, but current research suggests it affects all genders equally.
+- Diagnosed more often in males, and research suggests it is a little more common in males. Girls are often missed.
 
 ### Common myths
 
@@ -25,7 +25,7 @@ Dyslexia makes reading, spelling, and working with the sounds in words harder. I
 
 ### Professional support
 
-- Assistive technology like text-to-speech software, screen readers, or coloured overlays (see-through coloured sheets placed over text).
+- Assistive technology like text-to-speech software or screen readers.
 - Structured teaching that uses several senses at once, like sight, sound, and touch, helps improve reading and writing skills.
 
 ### How to help

@@ -1,6 +1,6 @@
 ### In short
 
-ADHD affects focus, memory, time, and sitting still. It isn’t bad behaviour, and many adults have it. Clear written instructions and movement breaks help.
+ADHD affects focus, memory, time, and sitting still. It isn’t bad behaviour, and many adults have it. Clear written instructions and movement breaks help. ADHD was once called attention deficit disorder, and some people still use that name.
 
 ### Symptoms
 
@@ -10,7 +10,7 @@ ADHD affects focus, memory, time, and sitting still. It isn’t bad behaviour, a
 
 ### Age & Gender
 
-- Symptoms usually appear before age 12, but persist into adulthood.
+- Symptoms usually appear before age 12, and often continue into adulthood.
 - Diagnosed more often in males.
 - Females are often missed as they tend to have inattentive type ADHD, rather than hyperactive-impulsive type.
 
@@ -22,7 +22,7 @@ ADHD affects focus, memory, time, and sitting still. It isn’t bad behaviour, a
 
 ### Diagnosis
 
-- Requires a referral from a GP to a specialist (usually a psychiatrist).
+- Usually needs a referral, often from a GP, to a specialist such as a psychiatrist.
 - The assessment involves interviews, questionnaires, and reviewing childhood history to see if symptoms impact daily life.
 
 ### Professional support

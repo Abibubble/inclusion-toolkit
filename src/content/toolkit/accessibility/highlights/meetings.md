@@ -17,8 +17,8 @@ Start with an inclusive meeting invite, such as this [inclusive meeting invite t
 Some other things you can consider are:
 
 - Give a short visual description of yourself for anyone who might be visually impaired. This is especially important for any meetings that will be recorded for future use
-- Let everyone know your pronouns (you can also add them to your display name)
-- Shorten your meetings by 5-10 minutes, to avoid anyone having no gaps between meetings
+- If you’re comfortable, let everyone know your pronouns (you can also add them to your display name)
+- Shorten your meetings by 5 to 10 minutes, so everyone has a break between meetings
 - Allow for people to move, doodle, fidget, or stand during the meeting
 - Let your attendees know that they can turn on closed captions or the meeting transcript (this is often hidden under 'More' in the meeting controls)
 - Include breaks for meetings longer than an hour

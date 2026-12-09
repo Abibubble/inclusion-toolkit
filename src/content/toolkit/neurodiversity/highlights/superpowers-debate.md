@@ -8,7 +8,7 @@ You might hear people say that being neurodivergent is a 'superpower'. While thi
 
 Here are a few reasons why this word can be tricky:
 
-- It can hide the hard parts. Focusing only on special talents risks ignoring the practical support, adjustments, and accommodations that people actually need
+- It can hide the hard parts. Focusing only on special talents risks ignoring the practical support and adjustments that people actually need
 - It creates pressure to be amazing. People can feel like they have to be a 'genius' or 'extraordinary' just to be accepted
 - It doesn't fit everyone. Many people feel that their neurodivergence is a disability, not a special power
 
@@ -22,4 +22,4 @@ Recognising strengths is great, but it's also important to acknowledge the barri
 
 - [From Deficit To Superpowers: Is It Ableist To Focus On Neurodivergent Strengths?](https://www.forbes.com/sites/drnancydoyle/2021/03/04/from-deficit-to-superpowers-is-it-ableist-to-focus-on-neurodivergent-strengths/)
 - [Beyond Stigmas and Superpowers: A Balanced Neurodivergence Narrative](https://us.specialisterne.com/beyond-stigmas-and-superpowers-a-balanced-neurodivergence-narrative/)
-- [Musing on ableism, neurodiversity, shame and superpowers](https://www.markredwood.co.uk/counselling-blog-articles/musing-on-ableism-neurodiversity-shame-and-superpowers)
+- [Musing on ableism, neurodiversity, shame and superpowers](https://markredwoodcounselling.substack.com/p/musing-on-ableism-neurodiversity-shame-and-superpowers)

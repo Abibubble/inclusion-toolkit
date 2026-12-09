@@ -1,6 +1,6 @@
 ### In short
 
-Multiple sclerosis can cause tiredness, numbness, blurred sight, and problems with balance and walking. Most people with it can expect to live a normal length of life. Keep spaces cool, as heat often makes symptoms worse, and be patient with changes in energy.
+Multiple sclerosis can cause tiredness, numbness, blurred sight, and problems with balance and walking. Most people with it can expect to live a near-normal length of life. Keep spaces cool, as heat often makes symptoms worse, and be patient with changes in energy.
 
 ### Symptoms
 
@@ -15,7 +15,7 @@ Multiple sclerosis can cause tiredness, numbness, blurred sight, and problems wi
 
 ### Common myths
 
-- Most people with MS have a normal life expectancy.
+- Most people with MS have a near-normal life expectancy.
 - It’s not contagious and cannot be passed to others.
 - It doesn’t always require a wheelchair.
 

@@ -1,6 +1,6 @@
 ### In short
 
-Pain all over the body and tiredness that sleep doesn’t fix are the main signs of fibromyalgia. It’s a physical condition, not something people imagine. Believe them when they say they’re in pain, even if they look well.
+Pain all over the body and tiredness that sleep doesn’t fix are the main signs of fibromyalgia. It’s a physical condition, not something people imagine. Believe them when they say they’re in pain, even if they look well. Fibromyalgia is also called fibromyalgia syndrome.
 
 ### Symptoms
 
@@ -16,13 +16,13 @@ Pain all over the body and tiredness that sleep doesn’t fix are the main signs
 ### Common myths
 
 - It’s a physical condition, not something people imagine.
-- It’s not a form of arthritis, as it affects soft tissues rather than joints.
+- It’s not a form of arthritis. It’s linked to how the brain and nerves process pain.
 - People with fibromyalgia aren’t 'just lazy'. The fatigue and pain are often debilitating.
 
 ### Diagnosis
 
-- There is no specific scan or blood test for Fibromyalgia.
-- Diagnosed by a GP or Rheumatologist after checking it isn’t another condition.
+- There is no specific scan or blood test for fibromyalgia.
+- Diagnosed by a GP or rheumatologist after checking it isn’t another condition.
 - Based on widespread pain in specific areas of the body for a long period.
 
 ### Treatment

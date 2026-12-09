@@ -1,6 +1,6 @@
 ### In short
 
-Everyone’s brain works differently, including people with autism, ADHD, or dyslexia. Clear, calm design that works the same way each time helps them. Use plain words, keep layouts the same, and don’t play videos by themselves.
+Everyone’s brain works differently, including autistic people and people with ADHD or dyslexia. Clear, calm design that works the same way each time helps them. Use plain words, keep layouts the same, and don’t play videos by themselves.
 
 ### What is it for?
 

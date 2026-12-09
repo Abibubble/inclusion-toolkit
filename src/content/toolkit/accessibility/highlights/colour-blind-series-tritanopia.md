@@ -1,6 +1,6 @@
 ### In short
 
-People with tritanopia find it hard to tell blue from green, or yellow from pink or red. It’s rare, but colours that are safe for red-green colour blindness can still cause problems. Never use colour alone, and add icons, labels, patterns, or words.
+People with tritanopia find it hard to tell blue from green, or yellow from pink or red. It’s rare, but colours that are safe for red-green colour blindness can still cause problems. Never use colour alone, and add icons, labels, patterns, or words. Tritanopia is also called blue-yellow colour blindness.
 
 ### What is it for?
 
@@ -20,6 +20,6 @@ The key principle is that colour should always be paired with another visual cue
 
 ### Useful links
 
-- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
+- [Web Content Accessibility Guidelines (WCAG) 1.4.1: Use of Colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
 - [Colour Blindness Simulator (Coblis)](https://www.color-blindness.com/coblis-color-blindness-simulator/)
 - [Colour and Accessibility (WebAIM)](https://webaim.org/articles/visual/colorblind)

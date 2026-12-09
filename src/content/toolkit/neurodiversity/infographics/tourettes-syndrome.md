@@ -1,6 +1,6 @@
 ### In short
 
-Tics are movements or sounds that people with Tourette’s syndrome can’t control. Most people with it don’t swear, and they can’t simply stop their tics. Ignore the tics, and don’t stare, laugh, or tell them to stop.
+Tics are movements or sounds that people with Tourette’s syndrome can’t control. Most people with it don’t swear, and they can’t simply stop their tics. Ignore the tics, and don’t stare, laugh, or tell them to stop. Tourette’s syndrome is also called Tourette syndrome, or Tourette’s for short.
 
 ### Symptoms
 
@@ -22,7 +22,7 @@ Tics are movements or sounds that people with Tourette’s syndrome can’t cont
 ### Diagnosis
 
 - Diagnosed when a person has multiple motor tics and at least one vocal tic.
-- Symptoms must have lasted for more than a year.
+- Tics must have started before age 18, and lasted for more than a year.
 
 ### Professional support
 

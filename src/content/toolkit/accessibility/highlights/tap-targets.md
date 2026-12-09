@@ -1,6 +1,6 @@
 ### In short
 
-Buttons and links need to be big enough to press without touching something else by mistake. This helps people with shaky hands, or using a phone on a bus or train. Aim for at least 48 by 48 pixels, with a gap of 8 pixels between them.
+Buttons and links need to be big enough to press without touching something else by mistake. This helps people with shaky hands, or using a phone on a bus or train. Aim for at least 48 by 48 pixels, with a gap of 8 pixels between them. Tap targets are also called touch targets, and their size is called target size.
 
 ### What is it for?
 
@@ -20,7 +20,7 @@ You don't need any special code for this. Just make sure your tap targets are la
 
 ### How to support it
 
-Web Content Accessibility Guidelines (WCAG) 2.2 requires tap targets to be at least 24 by 24 CSS pixels at Level AA, unless there's enough space around them. This is SC 2.5.8 Target Size (Minimum). At Level AAA, they must be at least 44 by 44 CSS pixels. This is SC 2.5.5 Target Size (Enhanced). These sizes mean that a user's finger pressing on one tap target does not touch another tap target by mistake.
+Web Content Accessibility Guidelines (WCAG) 2.2 requires tap targets to be at least 24 by 24 CSS pixels at Level AA, unless there's enough space around them. This is SC 2.5.8 Target Size (Minimum). At Level AAA, they must be at least 44 by 44 CSS pixels. This is SC 2.5.5 Target Size (Enhanced). These sizes make it less likely that a user's finger touches another tap target by mistake.
 
 _Note:_ `px` _means_ `pixels`
 
@@ -41,7 +41,7 @@ button {
 An icon inside a link may only be 24 by 24 pixels. You can add padding to the link to bring the tap target size up to 48 by 48 pixels.
 
 ```
-a {
+.icon-link {
     display: inline-block;
     margin: 8px;
     padding: 12px;
