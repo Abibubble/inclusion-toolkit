@@ -77,14 +77,12 @@
       width: var(--spacer-4);
       content: '';
       background: var(--color-action);
-    }
-  }
-}
 
-@media (forced-colors: active) {
-  .link[aria-current]::after {
-    forced-color-adjust: none;
-    background: CanvasText;
+      @media (forced-colors: active) {
+        forced-color-adjust: none;
+        background: CanvasText;
+      }
+    }
   }
 }
 
@@ -102,7 +100,8 @@
   display: none;
 }
 
-/* Should match SiteHeader.module.css */
+/* The wide layout. Kept together, as it changes several parts at once. Should match
+   SiteHeader.module.css */
 @container site-header (width >= 79em) {
   :global(:root[data-js]) .toggle {
     display: none;

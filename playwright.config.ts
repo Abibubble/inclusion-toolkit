@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 
-const PORT = 4173;
+const PORT = 4273;
 const isCI = Boolean(process.env.CI);
 
 export default defineConfig({

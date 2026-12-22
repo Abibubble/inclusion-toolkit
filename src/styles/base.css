@@ -78,11 +78,11 @@ a {
   text-decoration-line: underline;
   text-decoration-thickness: max(1px, 0.0625em);
   text-underline-offset: 0.15em;
-}
 
-a:hover {
-  color: var(--color-action-hover);
-  text-decoration-thickness: max(3px, 0.1875em);
+  &:hover {
+    color: var(--color-action-hover);
+    text-decoration-thickness: max(3px, 0.1875em);
+  }
 }
 
 :focus-visible {

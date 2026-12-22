@@ -35,6 +35,12 @@
   &:focus-visible {
     outline-color: var(--color-header-text);
   }
+
+  /* On the narrowest screens, a smaller name leaves room for the menu button on the same line,
+     rather than the button sitting on a line of its own. With larger text, they still wrap */
+  @container site-header (width < 23em) {
+    font-size: var(--font-size-1);
+  }
 }
 
 /* Sized in em, so it grows with the name when the text size setting changes */
@@ -60,15 +66,8 @@
   padding-block: var(--spacer-4);
 }
 
-/* On the narrowest screens, a smaller name leaves room for the menu button on the same line, rather
-   than the button sitting on a line of its own. With larger text, they still wrap */
-@container site-header (width < 23em) {
-  .siteName {
-    font-size: var(--font-size-1);
-  }
-}
-
-/* Should match SiteNav.module.css */
+/* The wide layout. Kept together, as it changes several parts at once. Should match
+   SiteNav.module.css */
 @container site-header (width >= 79em) {
   .inner {
     flex-wrap: nowrap;

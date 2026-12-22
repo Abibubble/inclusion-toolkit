@@ -21,7 +21,7 @@
   "scripts": {
     "dev": "react-router dev",
     "build": "react-router build",
-    "preview": "serve build/client --listen 4173 --no-clipboard",
+    "preview": "serve build/client --listen 4273 --no-clipboard",
     "typecheck": "react-router typegen && tsc --noEmit",
     "lint": "eslint . --max-warnings 0",
     "lint:css": "stylelint \"src/**/*.css\" --allow-empty-input",

@@ -8,7 +8,7 @@ describe('websiteSchema', () => {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: 'Inclusion Toolkit',
-      url: 'http://localhost:4173/',
+      url: 'http://localhost:4273/',
       description: 'Free resources about accessibility and neurodiversity.',
       inLanguage: 'en-GB',
     });
@@ -33,18 +33,18 @@ describe('breadcrumbSchema', () => {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'http://localhost:4173/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'http://localhost:4273/' },
         {
           '@type': 'ListItem',
           position: 2,
           name: 'Neurodiversity',
-          item: 'http://localhost:4173/neurodiversity/',
+          item: 'http://localhost:4273/neurodiversity/',
         },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'ADHD',
-          item: 'http://localhost:4173/neurodiversity/infographics/adhd/',
+          item: 'http://localhost:4273/neurodiversity/infographics/adhd/',
         },
       ],
     });

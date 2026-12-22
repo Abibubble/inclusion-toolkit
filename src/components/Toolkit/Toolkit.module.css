@@ -1,5 +1,7 @@
-.versionTitle > * {
-  margin-block: 0;
+.versionTitle {
+  > * {
+    margin-block: 0;
+  }
 }
 
 .cards {
@@ -37,32 +39,36 @@
   }
 }
 
-.cardLink::after {
-  position: absolute;
-  inset: 0;
-  content: '';
-  border-radius: var(--radius-medium);
-}
-
-/* The focus ring goes round the whole card, as that's what the link covers (WCAG 2.4.7 and
-   2.4.13) */
-.cardLink:focus-visible {
-  outline: none;
-
+.cardLink {
   &::after {
-    outline: var(--focus-ring-width) solid var(--color-focus);
-    outline-offset: var(--focus-ring-offset);
+    position: absolute;
+    inset: 0;
+    content: '';
+    border-radius: var(--radius-medium);
+  }
+
+  /* The focus ring goes round the whole card, as that's what the link covers (WCAG 2.4.7 and
+     2.4.13) */
+  &:focus-visible {
+    outline: none;
+
+    &::after {
+      outline: var(--focus-ring-width) solid var(--color-focus);
+      outline-offset: var(--focus-ring-offset);
+    }
   }
 }
 
-/* Stands on its own, so it needs a full size target (WCAG 2.5.5). max-width lets long words wrap
-   (WCAG 1.4.10) */
-.title a {
-  display: inline-block;
-  max-width: 100%;
-  overflow-wrap: anywhere;
-  min-height: var(--size-target-min);
-  padding-block: var(--spacer-8);
+.title {
+  /* Stands on its own, so it needs a full size target (WCAG 2.5.5). max-width lets long words
+     wrap (WCAG 1.4.10) */
+  a {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    min-height: var(--size-target-min);
+    padding-block: var(--spacer-8);
+  }
 }
 
 /* Links that stand on their own, rather than in a sentence, need a full size target (WCAG 2.5.5) */
@@ -76,10 +82,12 @@
   min-height: var(--size-target-min);
 }
 
-/* Links in a line of text don't need a full size target (WCAG 2.5.5), so lines sit close
-   together */
-.file + .file {
-  margin-block-start: var(--spacer-4);
+.file {
+  /* Links in a line of text don't need a full size target (WCAG 2.5.5), so lines sit close
+     together */
+  & + & {
+    margin-block-start: var(--spacer-4);
+  }
 }
 
 .versions {
@@ -87,10 +95,10 @@
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
   gap: var(--spacer-16);
   max-width: calc(var(--spacer-96) * 10);
-}
 
-.versions > .versionCard {
-  padding: var(--spacer-16) var(--spacer-24);
+  > .versionCard {
+    padding: var(--spacer-16) var(--spacer-24);
+  }
 }
 
 .text {
@@ -117,8 +125,10 @@
   }
 }
 
-.tags > p {
-  margin: 0;
+.tags {
+  > p {
+    margin: 0;
+  }
 }
 
 .disclosure {

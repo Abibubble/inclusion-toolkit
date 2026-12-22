@@ -3,7 +3,7 @@ const { readFileSync } = require('node:fs');
 
 const { chromium } = require('playwright');
 
-const SITE = 'http://localhost:4173';
+const SITE = 'http://localhost:4273';
 
 // Resources in a folder's folders, such as each highlight, share one design, so only this sample
 // of them is tested. e2e/support/routes.ts uses the same sample
