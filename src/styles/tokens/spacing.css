@@ -1,4 +1,15 @@
 /*
+ * Breakpoints. CSS variables don't work in media and container queries, so each file repeats the
+ * value it needs. Use one of these, rather than a new one:
+ *
+ * - 30rem (480px): phones. Cards and the glossary table have less padding below this
+ * - 40rem (640px): radio button descriptions go under their labels below this
+ * - 48rem (768px): tablets. Page padding, large gaps, heading sizes and contents columns change
+ * - 23em and 79em: the header only. These measure the header, not the screen, in SiteHeader and
+ *   SiteNav. The site name gets smaller below 23em, and the menu sits in a row from 79em
+ */
+
+/*
  * Every size comes from the 4, 8, 16, 24, 32, 48, 96 pixel scale, in rem so the layout scales with
  * the visitor's text size
  */
@@ -29,6 +40,19 @@
 
   /* 480px: wide enough for an email address */
   --size-input-max: calc(var(--spacer-96) * 5);
+
+  /* 960px: pictures, and the cards for each version of a resource */
+  --size-figure-max: calc(var(--spacer-96) * 10);
+
+  /* 768px */
+  --size-table-max: calc(var(--spacer-96) * 8);
+
+  /* The narrowest a grid's columns can be. The grid fits as many as it can in each row */
+  --size-card-min: calc(var(--spacer-96) * 3.5); /* 336px */
+  --size-card-wide-min: calc(var(--spacer-96) * 4.5); /* 432px */
+  --size-version-min: 20rem; /* 320px. Not from the scale, as the scale shrinks in print */
+  --size-filter-min: calc(var(--spacer-96) * 2.5); /* 240px */
+  --size-browse-link-min: calc(var(--spacer-96) * 2); /* 192px */
   --radius-small: var(--spacer-4);
   --radius-medium: var(--spacer-8);
 

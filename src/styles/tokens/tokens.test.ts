@@ -142,6 +142,7 @@ const ROOT_FONT_SIZE = 16;
 const AGREED_EXCEPTIONS = new Map([
   ['space-paragraph', 40],
   ['border-width', 2],
+  ['size-version-min', 320],
 ]);
 
 function remTokens(file: string, prefix = ''): Map<string, number> {

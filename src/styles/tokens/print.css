@@ -42,8 +42,19 @@
     --spacer-96: 20pt;
     --space-paragraph: 6pt;
 
-    /* Sizes built from the spacing scale would shrink with it, so paper uses its full width */
+    /* Sizes built from the spacing scale would shrink with it, so these are set for paper. Content,
+       pictures and tables use its full width */
     --size-content-max: 100%;
+    --size-figure-max: 100%;
+    --size-table-max: 100%;
+    --size-input-max: 240pt;
+
+    /* On upright A4, these give 2 columns of cards and 3 of filters */
+    --size-card-min: 200pt;
+    --size-card-wide-min: 200pt;
+    --size-version-min: 200pt;
+    --size-filter-min: 130pt;
+    --size-browse-link-min: 105pt;
   }
 
   @page {

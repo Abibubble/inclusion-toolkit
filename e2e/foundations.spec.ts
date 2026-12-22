@@ -159,4 +159,39 @@ test.describe('Print', () => {
     expect(await after('#external')).toContain('https://example.com/');
     expect(await after('#no-url')).toBe('none');
   });
+
+  for (const { name, path, selector } of [
+    { name: 'the glossary table', path: '/glossary/', selector: 'main table' },
+    {
+      name: 'pictures',
+      path: '/accessibility/infographics/arthritis/',
+      selector: 'main figure',
+    },
+  ]) {
+    test(`prints ${name} at the full width of the page`, async ({ page }) => {
+      await page.goto(path);
+      const widths = await page
+        .locator(selector)
+        .first()
+        .evaluate((element) => [
+          element.getBoundingClientRect().width,
+          element.parentElement?.getBoundingClientRect().width,
+        ]);
+
+      expect(widths[0]).toBe(widths[1]);
+    });
+  }
+
+  test('prints cards in 2 columns on A4 paper', async ({ page }) => {
+    // The width of upright A4, inside the printed margins
+    await page.setViewportSize({ width: 680, height: 1009 });
+    await page.goto('/accessibility/infographics/');
+    const columns = await page
+      .locator('main ul')
+      .filter({ has: page.locator('[data-print="keep-together"]') })
+      .first()
+      .evaluate((list) => getComputedStyle(list).gridTemplateColumns.split(' ').length);
+
+    expect(columns).toBe(2);
+  });
 });

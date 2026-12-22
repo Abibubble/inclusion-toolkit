@@ -2,7 +2,7 @@
    (WCAG 1.4.10) */
 .table {
   width: 100%;
-  max-width: calc(var(--spacer-96) * 8);
+  max-width: var(--size-table-max);
   table-layout: fixed;
   border-collapse: collapse;
 

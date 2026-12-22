@@ -6,7 +6,7 @@
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(var(--spacer-96) * 3.5)), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-card-min)), 1fr));
   gap: var(--spacer-24);
   padding: 0;
   margin: 0;
@@ -23,7 +23,7 @@
 }
 
 .wideCards {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(var(--spacer-96) * 4.5)), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--size-card-wide-min)), 1fr));
 }
 
 .meta {
@@ -92,9 +92,9 @@
 
 .versions {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-version-min)), 1fr));
   gap: var(--spacer-16);
-  max-width: calc(var(--spacer-96) * 10);
+  max-width: var(--size-figure-max);
 
   > .versionCard {
     padding: var(--spacer-16) var(--spacer-24);
@@ -170,7 +170,7 @@
 
 .filterOptions {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(var(--spacer-96) * 2.5)), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-filter-min)), 1fr));
   gap: 0 var(--spacer-24);
 }
 
@@ -202,7 +202,7 @@
 
 .browseLinks {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(var(--spacer-96) * 2)), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--size-browse-link-min)), 1fr));
   gap: 0 var(--spacer-24);
   padding: var(--spacer-8) 0;
   margin: 0;
@@ -219,7 +219,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--spacer-8);
-  max-width: calc(var(--spacer-96) * 10);
+  max-width: var(--size-figure-max);
   margin: 0;
 
   img {
