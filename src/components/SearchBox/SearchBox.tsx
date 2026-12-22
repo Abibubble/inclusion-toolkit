@@ -17,7 +17,7 @@ export function SearchBox({ label, value, onChange, onFocus, status, children }:
   const input = useRef<HTMLInputElement>(null);
 
   return (
-    <div role="search" className={styles.search}>
+    <div role="search" className={styles.search} data-needs-js>
       <label htmlFor={id} className={styles.label}>
         {label}
       </label>

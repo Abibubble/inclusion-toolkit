@@ -32,11 +32,11 @@ export function DisplaySettings() {
 
   return (
     <div className={styles.section}>
-      <p className={styles.withoutJavaScript}>
+      <p data-without-js>
         Display settings need JavaScript, which isn’t running in your browser. You can still make
         text bigger or smaller using your browser’s zoom.
       </p>
-      <div className={styles.controls}>
+      <div className={styles.controls} data-needs-js>
         <p>
           Changes apply straight away. They’re saved in this browser only, and never sent anywhere.
         </p>

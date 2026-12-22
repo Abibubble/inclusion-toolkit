@@ -8,11 +8,6 @@
   align-items: center;
 }
 
-/* Choosing a theme needs JavaScript, so the switcher is hidden without it */
-:global(:root:not([data-js])) .switcher {
-  display: none;
-}
-
 .stacked {
   flex-direction: column;
   align-items: flex-start;
@@ -31,8 +26,7 @@
 }
 
 .label {
-  font-weight: var(--font-weight-emphasis);
-  letter-spacing: var(--letter-spacing-emphasis);
+  composes: emphasis from '../../styles/text.module.css';
 }
 
 .selectWrap {

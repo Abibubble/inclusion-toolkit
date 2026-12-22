@@ -5,14 +5,8 @@
   max-width: var(--size-measure);
 }
 
-/* Search needs JavaScript, so without it the box is hidden */
-:global(:root:not([data-js])) .search {
-  display: none;
-}
-
 .label {
-  font-weight: var(--font-weight-emphasis);
-  letter-spacing: var(--letter-spacing-emphasis);
+  composes: emphasis from '../../styles/text.module.css';
 }
 
 .searchRow {

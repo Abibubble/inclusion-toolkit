@@ -17,7 +17,8 @@ interface BreadcrumbsProps {
 export function Breadcrumbs({ trail, current }: BreadcrumbsProps) {
   return (
     <nav aria-label="Breadcrumbs" data-print="hide">
-      <ol className={styles.list}>
+      {/* Safari drops the list role without bullets */}
+      <ol role="list" className={styles.list}>
         {trail.map((crumb) => (
           <li key={crumb.path} className={styles.item}>
             <Link to={crumb.path}>{crumb.title}</Link>

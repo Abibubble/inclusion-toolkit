@@ -125,7 +125,7 @@ export function ToolkitFilters({ section, resources }: ToolkitFiltersProps) {
         All resources
       </Heading>
       {/* Open if the address has filters in it */}
-      <details open={hydrated && openAtFirst} className={styles.disclosure}>
+      <details open={hydrated && openAtFirst} className={styles.disclosure} data-needs-js>
         <summary className={styles.disclosureSummary}>
           Filter by type, topic, or who it’s for
           {ticked > 0 && ` (${String(ticked)} ticked)`}

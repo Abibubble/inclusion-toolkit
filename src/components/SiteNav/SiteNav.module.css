@@ -1,4 +1,5 @@
 .toggle {
+  composes: emphasis from '../../styles/text.module.css';
   display: none;
   gap: var(--spacer-8);
   align-items: center;
@@ -6,9 +7,7 @@
   min-height: var(--size-target-min);
   padding-inline: var(--spacer-16);
   margin-inline-start: auto;
-  font-weight: var(--font-weight-emphasis);
   color: var(--color-text);
-  letter-spacing: var(--letter-spacing-emphasis);
   cursor: pointer;
   background: var(--color-bg);
   border: var(--border-width) solid var(--color-border);

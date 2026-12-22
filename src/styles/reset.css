@@ -32,6 +32,8 @@ select {
   word-spacing: inherit;
 }
 
+/* Lists that shouldn't look like one, such as cards. Safari drops the list role without bullets, so
+   the role is needed anyway */
 ul[role='list'],
 ol[role='list'] {
   padding: 0;

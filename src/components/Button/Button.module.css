@@ -1,4 +1,5 @@
 .button {
+  composes: emphasis from '../../styles/text.module.css';
   display: inline-flex;
   gap: var(--spacer-8);
   align-items: center;
@@ -6,9 +7,7 @@
   min-width: var(--size-target-min);
   min-height: var(--size-target-min);
   padding-inline: var(--spacer-24);
-  font-weight: var(--font-weight-emphasis);
   line-height: var(--line-height-heading);
-  letter-spacing: var(--letter-spacing-emphasis);
   text-decoration-line: none;
   cursor: pointer;
 

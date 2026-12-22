@@ -1,0 +1,13 @@
+/*
+ * What shows with and without JavaScript. Components opt in with data attributes:
+ *
+ *   data-needs-js    Hidden without JavaScript, for example the search box and filters
+ *   data-without-js  Hidden with JavaScript, for example a message saying a page needs it
+ *
+ * beforePaintScript.ts adds data-js to the root element before the page is drawn. These need
+ * !important, as component styles aren't in a layer, so they'd win otherwise
+ */
+:root:not([data-js]) [data-needs-js],
+:root[data-js] [data-without-js] {
+  display: none !important;
+}

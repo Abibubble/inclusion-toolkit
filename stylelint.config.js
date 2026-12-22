@@ -47,6 +47,8 @@ export default {
       { message: 'Use camelCase class names in CSS Modules' },
     ],
     'selector-pseudo-class-no-unknown': [true, { ignorePseudoClasses: ['global'] }],
+    // CSS Modules use composes to share a class between files
+    'property-no-unknown': [true, { ignoreProperties: ['composes'] }],
   },
   overrides: [
     {

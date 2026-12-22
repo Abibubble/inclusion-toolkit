@@ -1,0 +1,14 @@
+/*
+ * Text styles that components share. To use one in a component's CSS Module:
+ *
+ *   composes: emphasis from '../../styles/text.module.css';
+ *
+ * This only works in a class on its own, not in a nested selector such as .table th
+ */
+
+/* For body-size text, such as buttons and labels. See typography.css for why it's semi bold with
+   extra letter spacing */
+.emphasis {
+  font-weight: var(--font-weight-emphasis);
+  letter-spacing: var(--letter-spacing-emphasis);
+}

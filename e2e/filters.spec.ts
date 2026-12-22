@@ -92,4 +92,12 @@ test.describe('Without JavaScript', () => {
     await expect(page.getByText('Filter by type, topic, or who it’s for')).toBeHidden();
     await expect(page.getByRole('status')).toHaveText(/^Showing all \d+ resources\.$/);
   });
+
+  test('hides the search box and the links to filtered lists on Home', async ({ page }) => {
+    await page.goto('/');
+
+    await expect(page.locator('[role="search"]')).toBeHidden();
+    await expect(page.locator('main details')).not.toHaveCount(0);
+    await expect(page.locator('main details:visible')).toHaveCount(0);
+  });
 });

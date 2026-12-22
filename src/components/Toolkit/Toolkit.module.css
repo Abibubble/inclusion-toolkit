@@ -107,18 +107,14 @@
 }
 
 .files {
-  padding: 0;
   margin: 0;
-  list-style: none;
 }
 
 .results {
   display: flex;
   flex-direction: column;
   gap: var(--spacer-16);
-  padding: 0;
   margin: 0;
-  list-style: none;
 
   p {
     margin: 0;
@@ -137,16 +133,10 @@
   border-radius: var(--radius-medium);
 }
 
-/* The filters need JavaScript, so without it these are hidden and every resource shows */
-:global(:root:not([data-js])) .disclosure {
-  display: none;
-}
-
 .disclosureSummary {
+  composes: emphasis from '../../styles/text.module.css';
   align-content: center;
   min-height: var(--size-target-min);
-  font-weight: var(--font-weight-emphasis);
-  letter-spacing: var(--letter-spacing-emphasis);
   cursor: pointer;
 }
 
@@ -162,10 +152,9 @@
 }
 
 .filterLegend {
+  composes: emphasis from '../../styles/text.module.css';
   padding: 0;
   margin-block-end: var(--spacer-8);
-  font-weight: var(--font-weight-emphasis);
-  letter-spacing: var(--letter-spacing-emphasis);
 }
 
 .filterOptions {

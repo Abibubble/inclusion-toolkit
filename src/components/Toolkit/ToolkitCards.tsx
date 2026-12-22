@@ -161,7 +161,7 @@ interface BrowseListProps {
 /** Links to a section's list with one box ticked. Hidden without JavaScript, like the filters */
 function BrowseList({ summary, sectionTitle, path, resources, links }: BrowseListProps) {
   return (
-    <details className={styles.disclosure}>
+    <details className={styles.disclosure} data-needs-js>
       <summary className={styles.disclosureSummary}>{summary}</summary>
       {/* Safari drops the list role without bullets */}
       <ul role="list" className={styles.browseLinks}>

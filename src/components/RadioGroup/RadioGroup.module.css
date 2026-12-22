@@ -6,10 +6,9 @@
 }
 
 .legend {
+  composes: emphasis from '../../styles/text.module.css';
   padding: 0;
   margin-block-end: var(--spacer-8);
-  font-weight: var(--font-weight-emphasis);
-  letter-spacing: var(--letter-spacing-emphasis);
 }
 
 /* The option's wrapper is left out of the layout, so every option's name and description line up

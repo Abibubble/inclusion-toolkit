@@ -13,4 +13,5 @@
 @import url('./tokens/typography.css') layer(tokens);
 @import url('./tokens/print.css') layer(tokens);
 @import url('./base.css') layer(base);
+@import url('./needs-js.css') layer(base);
 @import url('./print.css') layer(print);

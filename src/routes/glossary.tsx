@@ -98,7 +98,8 @@ function GlossaryList({ rows, headings, empty, smallScreen }: GlossaryListProps)
 
   if (smallScreen) {
     return (
-      <ul className={styles.terms}>
+      // Safari drops the list role without bullets
+      <ul role="list" className={styles.terms}>
         {rows.map(({ term, definition, id }) => (
           <li key={term}>
             {/* Each toolkit page links its first use of the term here */}

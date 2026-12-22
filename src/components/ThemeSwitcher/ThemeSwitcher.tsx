@@ -16,7 +16,7 @@ export function ThemeSwitcher({ layout = 'inline' }: ThemeSwitcherProps) {
   const id = useId();
 
   return (
-    <div className={cx(styles.switcher, styles[layout])} data-print="hide">
+    <div className={cx(styles.switcher, styles[layout])} data-needs-js data-print="hide">
       <div className={styles.field}>
         <label htmlFor={id} className={styles.label}>
           Theme
